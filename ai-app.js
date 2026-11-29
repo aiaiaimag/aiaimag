@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-11-28
+ * 최신 업데이트: 2026-11-29
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "McKinsey에 따르면, AI가 업무 방식을 변화시키면서 흑인 및 라틴계 근로자가 새로운 직업을 필요로 할 가능성이 20% 더 높다고 합니다.",
-        "enTitle": "As AI reshapes work, Black and Latino workers are 20% likelier to need a new career, McKinsey says",
-        "date": "2026-11-28",
-        "originalDate": "2026-11-27",
-        "sourceName": "Fortune",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUExN0JOakJfbWQzNFAtckNBaW85VVI3ZFJsMU1ZWE5RVHgxZW1abEVsQjduMzFFcXY3TGxQdkh3NElvTi1VLXBVN19vekNfbUJ0YkhJSloyV2UtaE1fYmxKMDhuR1l2dGM3S3QwaTMyNGJvMXoxWkpQX09KQnFmNnFzc1RhX0FEcElUT19pbFgtLWFvTzdSdTBEVi1MRjNMalE?oc=5",
-        "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "글로벌 AI 트렌드 체크! McKinsey에 따르면, AI가 업무 방식을 변화시키면서 흑인 및 라틴계 근로자가 새로운 직업을 필요로 할 가능성이 20% 더 높다고 합니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
-        "isTopPick": true
-    },
-    {
-        "rank": 2,
-        "koTitle": "미국 사무직 일자리는 이전 추세보다 150만 개 뒤처져",
+        "koTitle": "미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져",
         "enTitle": "U.S. white-collar jobs trail old path by 1.5 million",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "originalDate": "2026-11-27",
         "sourceName": "Quasa.io",
         "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnBkTWVkaGVjTnpIQ0JWb3h2VmdGMmtLaExpLWhBcHJSTmYxUUlZb2FpMzhVem9hSDk3OEpnZER4NGViTFRocExKOHgxbG5wQlBycGdSTWc2dXoxYndQV0tqM0NoV0hpbVczU0FWUTE1ckdoU0RYX0ZwZncyYnkzbXFSa29ORFNTeUkxeW9La2ZzWEVZQXc?oc=5",
         "isRepublished": false,
-        "viralRate": "96%",
-        "analysis": "글로벌 AI 트렌드 체크! 미국 사무직 일자리는 이전 추세보다 150만 개 뒤처져 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "90%",
+        "analysis": "글로벌 AI 트렌드 체크! 미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "isTopPick": true
     },
     {
-        "rank": 3,
+        "rank": 2,
         "koTitle": "AI 기술에 대한 수요가 계속 증가하면서 호주의 구인 광고가 3.9% 감소했습니다.",
         "enTitle": "Australia’s job ads fell 3.9% as demand for AI skills kept rising",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "originalDate": "2026-11-27",
         "sourceName": "Quasa.io",
         "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFRWRnNSYnlVeER3T3dtZ0JzY19OYmZlV2VNS1ZuMVBqZzQ5ZFo5MlN4cUctX2FKZmtpNW5fbjRkRUplSUdIMG4xSG81cC1JY3dDX3BKUFJtZ1FISkxfOXQwNGRaNE12OXp5LWR0a1pHb2QwZGU5czZUa2xGQlQ4aUpzZEhPejE1NEJfaDJKQ1UxSTQ?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
+        "viralRate": "90%",
         "analysis": "글로벌 AI 트렌드 체크! AI 기술에 대한 수요가 계속 증가하면서 호주의 구인 광고가 3.9% 감소했습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+    },
+    {
+        "rank": 3,
+        "koTitle": "AI와 커리어의 미래: 2030년을 위한 새로운 일자리 기회와 갖춰야 할 기술",
+        "enTitle": "AI and the Future of Careers: Emerging Job Opportunities and Skills to Build for 2030",
+        "date": "2026-11-29",
+        "originalDate": "2026-11-26",
+        "sourceName": "ETHRWorld.com",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSFhNNkFJWW1HZjhzMUJRcEx4QTNTQzBfa2RyNVlsOEViQnZmT0pDVUJFTENMNDRTaDltc2VnanpsSGdVTlhZMzdwaFdpZ1EtaF9OaUh6c0dNTmZKaWo0TnNFNDlKUUZjRDlONzc2X1BKMEdpNnh4RzB6cXp2YmNHMmNYbmVZa2dxVEwxZE9WTGJ4UjQyQ2VKbDNYSnd3aTdNcGkyaG92cUFBcFlDZ2lqeTA1b2huX2pwcjNOWkl4Y1R5cGEwWC1WZFh5RHVyWG1CUVRUQ0ZB0gHbAUFVX3lxTE5CWlV6NnlMbGFxN2d1RzRkRFVHSmdjSUVsTm5EQi1iYkJFZV9MbjVzelJPM04zSGlzbzhfQzBHMWpoTVQ3anM1eU9JeXRIVTJTRktfY0IzQmhpY09LRUJOZ0M1YUZOUUpSQ0FPczViY0hwUDEyQkZNUmxDbGVmN3VUUG1DU3doVXhGVWpTajZNWHo5Z0E5X2E4a1dVUk1kQ2xOSkhJWDc4ZGxsRkN0MENkMVJmWWpPOExvenJsODI0YUEyaHo2aks0bXJreEJJb0ZtS3lMY0xGejYxaw?oc=5",
+        "isRepublished": false,
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! AI와 커리어의 미래: 2030년을 위한 새로운 일자리 기회와 갖춰야 할 기술 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "래블업, 로컬 AI 앱 'AI:GO 2.0' 출시…PC서 에이전트 실행",
-        "enTitle": "래블업, 로컬 AI 앱 'AI:GO 2.0' 출시…PC서 에이전트 실행",
-        "date": "2026-11-28",
-        "originalDate": "2026-11-27",
+        "koTitle": "KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성",
+        "enTitle": "KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성",
+        "date": "2026-11-29",
+        "originalDate": "2026-11-29",
         "sourceName": "전자신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBeHVOeWZOelpPZkJ4Nl8zeVl2R3cwMTU2aFByVkEtNkpHR2hPRDJGbEd4ZUpXVW1sNVFzRnZsdFdsMHctOXRsMUt5NEZzQQ?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pOU40MGJCV3ZWYThaN3hMUHBDQ1ljQWZJOWZhUF9sQ1FreDFXaVBXb05nRUtXbGhEVjRQYll6VVZCTFljdGFOOWY4VWJHdw?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 래블업, 로컬 AI 앱 'AI:GO 2.0' 출시…PC서 에이전트 실행 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시",
-        "enTitle": "래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시",
-        "date": "2026-11-28",
-        "originalDate": "2026-11-27",
-        "sourceName": "AI타임스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Xb1hCaTYyeU1DOENud1lIMzIyNlE2YzJNVDl6RXJDdW1wRzBaVU5mZl9pM1lyaE9WS1RnM0pqa1ltbHBkZ1hWYmcwZmRMZkNvUHBtU2psZG51UXZTRFdoUUJzdnVONlMyT3c?oc=5",
+        "koTitle": "AI 경쟁력, 인프라 넘어 수익 내는 서비스로…K-AI 얼라이언스 100개사 확대 추진",
+        "enTitle": "AI 경쟁력, 인프라 넘어 수익 내는 서비스로…K-AI 얼라이언스 100개사 확대 추진",
+        "date": "2026-11-29",
+        "originalDate": "2026-11-29",
+        "sourceName": "스트레이트뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIbW5EWEduaW9rLXJzaXFPaW5NMFpvWk1kY2h2RkJjMnJXci1mV1hhVVRsRVhFbVdsdG5XOGliRFBySk1zazBCV1RydVVmVk9tazJvZzdQenIzV1prZVZuU3VYel9mTk42X2tReTdUVG9rVmvSAXdBVV95cUxOVlhYZ0RkM0N0S2JITi1feHpFNFYxa1pTXzRhQUN2X05ObVgxeEtJaUxKakxCenhXR3RPcTUwU0E0UmZMczYxSEdRazhKZlZYeDMwS2JlTnZYenVQX0RkRWl2QVRHdVVySklMdlltNnN0U0x6S0pXcw?oc=5",
         "isRepublished": false,
         "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 래블업, 로컬AI PC 앱 '에이아이고 2.0' 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! AI 경쟁력, 인프라 넘어 수익 내는 서비스로…K-AI 얼라이언스 100개사 확대 추진 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "\"코딩은 클로드, 일상 업무는 딥시크\"…美 기업들의 반전 [차이나 워치]",
-        "enTitle": "\"코딩은 클로드, 일상 업무는 딥시크\"…美 기업들의 반전 [차이나 워치]",
-        "date": "2026-11-28",
-        "originalDate": "2026-11-28",
-        "sourceName": "한국경제",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WWGFWOU80ckNVeW8xMzNzN1dkOTFqRE9GVlA4TzBxVGRCQVU4d3RHOWZiRkNhYkpOOUEwLXRZay1iRmdJWS1yb29DN2N3QlBqYVNnQVVUaVFZZw?oc=5",
+        "koTitle": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지",
+        "enTitle": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지",
+        "date": "2026-11-29",
+        "originalDate": "2026-11-29",
+        "sourceName": "인공지능신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SYXAzWXZWOHVxZ2Y2Rk1iN0NLXzAwc0l6QWlkRHNqcFlGRGVvcGtMQVZLdXRFSkR3OUVtUm54ZWRWUTYtNzRvcWp0RHdpOGhoeHg3a0Q0NHJoQXlhVWd5X3praU1PVkE?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! \"코딩은 클로드, 일상 업무는 딥시크\"…美 기업들의 반전 [차이나 워치] 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
