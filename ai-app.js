@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-11-29
+ * 최신 업데이트: 2026-11-30
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져",
-        "enTitle": "U.S. white-collar jobs trail old path by 1.5 million",
-        "date": "2026-11-29",
+        "koTitle": "McKinsey에 따르면, AI가 업무 방식을 변화시키면서 흑인 및 라틴계 근로자가 새로운 직업을 필요로 할 가능성이 20% 더 높다고 합니다.",
+        "enTitle": "As AI reshapes work, Black and Latino workers are 20% likelier to need a new career, McKinsey says",
+        "date": "2026-11-30",
         "originalDate": "2026-11-27",
-        "sourceName": "Quasa.io",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnBkTWVkaGVjTnpIQ0JWb3h2VmdGMmtLaExpLWhBcHJSTmYxUUlZb2FpMzhVem9hSDk3OEpnZER4NGViTFRocExKOHgxbG5wQlBycGdSTWc2dXoxYndQV0tqM0NoV0hpbVczU0FWUTE1ckdoU0RYX0ZwZncyYnkzbXFSa29ORFNTeUkxeW9La2ZzWEVZQXc?oc=5",
+        "sourceName": "Fortune",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUExN0JOakJfbWQzNFAtckNBaW85VVI3ZFJsMU1ZWE5RVHgxZW1abEVsQjduMzFFcXY3TGxQdkh3NElvTi1VLXBVN19vekNfbUJ0YkhJSloyV2UtaE1fYmxKMDhuR1l2dGM3S3QwaTMyNGJvMXoxWkpQX09KQnFmNnFzc1RhX0FEcElUT19pbFgtLWFvTzdSdTBEVi1MRjNMalE?oc=5",
         "isRepublished": false,
-        "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! 미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "97%",
+        "analysis": "글로벌 AI 트렌드 체크! McKinsey에 따르면, AI가 업무 방식을 변화시키면서 흑인 및 라틴계 근로자가 새로운 직업을 필요로 할 가능성이 20% 더 높다고 합니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "AI 기술에 대한 수요가 계속 증가하면서 호주의 구인 광고가 3.9% 감소했습니다.",
-        "enTitle": "Australia’s job ads fell 3.9% as demand for AI skills kept rising",
-        "date": "2026-11-29",
+        "koTitle": "미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져",
+        "enTitle": "U.S. white-collar jobs trail old path by 1.5 million",
+        "date": "2026-11-30",
         "originalDate": "2026-11-27",
         "sourceName": "Quasa.io",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFRWRnNSYnlVeER3T3dtZ0JzY19OYmZlV2VNS1ZuMVBqZzQ5ZFo5MlN4cUctX2FKZmtpNW5fbjRkRUplSUdIMG4xSG81cC1JY3dDX3BKUFJtZ1FISkxfOXQwNGRaNE12OXp5LWR0a1pHb2QwZGU5czZUa2xGQlQ4aUpzZEhPejE1NEJfaDJKQ1UxSTQ?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnBkTWVkaGVjTnpIQ0JWb3h2VmdGMmtLaExpLWhBcHJSTmYxUUlZb2FpMzhVem9hSDk3OEpnZER4NGViTFRocExKOHgxbG5wQlBycGdSTWc2dXoxYndQV0tqM0NoV0hpbVczU0FWUTE1ckdoU0RYX0ZwZncyYnkzbXFSa29ORFNTeUkxeW9La2ZzWEVZQXc?oc=5",
         "isRepublished": false,
-        "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! AI 기술에 대한 수요가 계속 증가하면서 호주의 구인 광고가 3.9% 감소했습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! 미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "AI와 커리어의 미래: 2030년을 위한 새로운 일자리 기회와 갖춰야 할 기술",
-        "enTitle": "AI and the Future of Careers: Emerging Job Opportunities and Skills to Build for 2030",
-        "date": "2026-11-29",
-        "originalDate": "2026-11-26",
-        "sourceName": "ETHRWorld.com",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSFhNNkFJWW1HZjhzMUJRcEx4QTNTQzBfa2RyNVlsOEViQnZmT0pDVUJFTENMNDRTaDltc2VnanpsSGdVTlhZMzdwaFdpZ1EtaF9OaUh6c0dNTmZKaWo0TnNFNDlKUUZjRDlONzc2X1BKMEdpNnh4RzB6cXp2YmNHMmNYbmVZa2dxVEwxZE9WTGJ4UjQyQ2VKbDNYSnd3aTdNcGkyaG92cUFBcFlDZ2lqeTA1b2huX2pwcjNOWkl4Y1R5cGEwWC1WZFh5RHVyWG1CUVRUQ0ZB0gHbAUFVX3lxTE5CWlV6NnlMbGFxN2d1RzRkRFVHSmdjSUVsTm5EQi1iYkJFZV9MbjVzelJPM04zSGlzbzhfQzBHMWpoTVQ3anM1eU9JeXRIVTJTRktfY0IzQmhpY09LRUJOZ0M1YUZOUUpSQ0FPczViY0hwUDEyQkZNUmxDbGVmN3VUUG1DU3doVXhGVWpTajZNWHo5Z0E5X2E4a1dVUk1kQ2xOSkhJWDc4ZGxsRkN0MENkMVJmWWpPOExvenJsODI0YUEyaHo2aks0bXJreEJJb0ZtS3lMY0xGejYxaw?oc=5",
+        "koTitle": "AI가 새로운 일자리 혁명을 일으킬 수 있을까요? | 수닐 마투르가 말하는 일의 미래",
+        "enTitle": "Can AI Create A New Jobs Revolution? | Sunil Mathur On The Future Of Work",
+        "date": "2026-11-30",
+        "originalDate": "2026-11-27",
+        "sourceName": "Business Today",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWF4MXQzQm5mYnlOY0JEVzhmcWZGekllOS1IRnNrTHpMOEM2bGk4bE9kUVQwQ2hqLVB3emJsQldQQmtwTncyMmdSbll6RFJNbUZyTklmaDZUdWk4SWFyeTh2NlVidE92ZG5qSnlFamh5Y0FsRzFCNlFnYnl4c1U5NEIxTU9jOVIyYUU4dFE3T1Z0ZXY4ajBjQ0JMdFZVdXFWR29aSUY2TjZTcU8weXN4ZGRITGhheENBeUI1RlZJaEQwN0xtNF9FUGtzaVpsQ0M3M3ppWC1n0gHbAUFVX3lxTE1JbWJrSC1QaGhER29keDVGWWp0ZVE1YUljRFZYcjBGWkpZeE5FUFJyR3ZwdEgwWjdqWnJZVnR1TW1BdGtUNk9NZEdnYnNsU1VscDdCZEFhUkJackJtN1FTWUdGNXB4YThmUlQwT2EtekhRcUNRb0xMcHhXVUFHQlhqdlRZdDUydGI5bTZYam52dGVzcERkSzRkSTIxVm1NQzZkOHhwb1JKbW43VnNSalFCXzRHaWxiQnNkNHhOcVdwS2pvNERTOGVpNnBLNlQ4eWx0TWdJVlhVSzZlMA?oc=5",
         "isRepublished": false,
         "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! AI와 커리어의 미래: 2030년을 위한 새로운 일자리 기회와 갖춰야 할 기술 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! AI가 새로운 일자리 혁명을 일으킬 수 있을까요? | 수닐 마투르가 말하는 일의 미래 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성",
-        "enTitle": "KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성",
-        "date": "2026-11-29",
+        "koTitle": "EBS \"챗GPT·제미나이·클로드, 온 국민 무료로 써보세요”",
+        "enTitle": "EBS \"챗GPT·제미나이·클로드, 온 국민 무료로 써보세요”",
+        "date": "2026-11-30",
         "originalDate": "2026-11-29",
-        "sourceName": "전자신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pOU40MGJCV3ZWYThaN3hMUHBDQ1ljQWZJOWZhUF9sQ1FreDFXaVBXb05nRUtXbGhEVjRQYll6VVZCTFljdGFOOWY4VWJHdw?oc=5",
+        "sourceName": "아세안익스프레스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40V3oxT1YwTEtvNmlkQzlxdFB3WFluLVhVS3RybzZrMGdMMmpfeUk4TFVZclNMMUpScXRKeUZRZmJ0UE5XcDFIZ25qSnpHRHRsZTVlbmlWWWtLLWlQRjNsWjBIZFlFd1hq?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! KT, 소상공인 AI 마케팅 서비스 출시…홍보 문구부터 이미지까지 생성 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! EBS \"챗GPT·제미나이·클로드, 온 국민 무료로 써보세요” 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "AI 경쟁력, 인프라 넘어 수익 내는 서비스로…K-AI 얼라이언스 100개사 확대 추진",
-        "enTitle": "AI 경쟁력, 인프라 넘어 수익 내는 서비스로…K-AI 얼라이언스 100개사 확대 추진",
-        "date": "2026-11-29",
+        "koTitle": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+        "enTitle": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+        "date": "2026-11-30",
         "originalDate": "2026-11-29",
-        "sourceName": "스트레이트뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIbW5EWEduaW9rLXJzaXFPaW5NMFpvWk1kY2h2RkJjMnJXci1mV1hhVVRsRVhFbVdsdG5XOGliRFBySk1zazBCV1RydVVmVk9tazJvZzdQenIzV1prZVZuU3VYel9mTk42X2tReTdUVG9rVmvSAXdBVV95cUxOVlhYZ0RkM0N0S2JITi1feHpFNFYxa1pTXzRhQUN2X05ObVgxeEtJaUxKakxCenhXR3RPcTUwU0E0UmZMczYxSEdRazhKZlZYeDMwS2JlTnZYenVQX0RkRWl2QVRHdVVySklMdlltNnN0U0x6S0pXcw?oc=5",
+        "sourceName": "AI타임스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HMlBZSHVYZGRBd3pRRUJKSWxRV3Q3RFRuMUp6RlFSanZTUHgxZGdEM2JHYzBqYXREMXVPdjI0YkxPZEsyZGk2d0toNWQxRnJHdktuMUZLSENPNWFQOGIteHgzMFFkeElXaHc?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! AI 경쟁력, 인프라 넘어 수익 내는 서비스로…K-AI 얼라이언스 100개사 확대 추진 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "99%",
+        "analysis": "2030을 위한 AI 실무 팁! [AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지",
-        "enTitle": "KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지",
-        "date": "2026-11-29",
-        "originalDate": "2026-11-29",
-        "sourceName": "인공지능신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SYXAzWXZWOHVxZ2Y2Rk1iN0NLXzAwc0l6QWlkRHNqcFlGRGVvcGtMQVZLdXRFSkR3OUVtUm54ZWRWUTYtNzRvcWp0RHdpOGhoeHg3a0Q0NHJoQXlhVWd5X3praU1PVkE?oc=5",
+        "koTitle": "보이스아이, AI 앱 ‘SGA VE Code’ 출시",
+        "enTitle": "보이스아이, AI 앱 ‘SGA VE Code’ 출시",
+        "date": "2026-11-30",
+        "originalDate": "2026-11-30",
+        "sourceName": "디지털포용뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42N0tSUDhvak5BSkFKUWdWYUpYdFo5SWFBejUtdG8xTGQxQXpERFBGN1o1Y21sckFtaWRDNXdaUFk4WjVnX3FSMXJJSjR6Zw?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "99%",
+        "analysis": "2030을 위한 AI 실무 팁! 보이스아이, AI 앱 ‘SGA VE Code’ 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
