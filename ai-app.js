@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-11-30
+ * 최신 업데이트: 2026-12-01
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "McKinsey에 따르면, AI가 업무 방식을 변화시키면서 흑인 및 라틴계 근로자가 새로운 직업을 필요로 할 가능성이 20% 더 높다고 합니다.",
-        "enTitle": "As AI reshapes work, Black and Latino workers are 20% likelier to need a new career, McKinsey says",
-        "date": "2026-11-30",
-        "originalDate": "2026-11-27",
-        "sourceName": "Fortune",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbUExN0JOakJfbWQzNFAtckNBaW85VVI3ZFJsMU1ZWE5RVHgxZW1abEVsQjduMzFFcXY3TGxQdkh3NElvTi1VLXBVN19vekNfbUJ0YkhJSloyV2UtaE1fYmxKMDhuR1l2dGM3S3QwaTMyNGJvMXoxWkpQX09KQnFmNnFzc1RhX0FEcElUT19pbFgtLWFvTzdSdTBEVi1MRjNMalE?oc=5",
+        "koTitle": "AI, 일자리, 기업: 일의 미래에 대한 7가지 통찰",
+        "enTitle": "AI, Jobs, and the Firm: Seven Insights on the Future of Work",
+        "date": "2026-12-01",
+        "originalDate": "2026-11-30",
+        "sourceName": "The Official Microsoft Blog",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDZZSVMwM0I3NTZPVzA2OGg0Tnluc1FHZGFmelhoWnBsVGd3XzdpVmdUQl9icHpnVElwZm95WkJ2QnZaZ0d3WXREUHhCQTZMNXcxVDJoRXZwX2NPUWFRWVp2RUVrYWhRMnVnTTlfdXRoZS16ZEQybXRObml3UEdrRHh0bDA0QjdkNHF5UGZtYjRNaDNVRVJ0eFhqd1pMQW51cklvbEpyZU5SbzdqUXlLTkhKVQ?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "글로벌 AI 트렌드 체크! McKinsey에 따르면, AI가 업무 방식을 변화시키면서 흑인 및 라틴계 근로자가 새로운 직업을 필요로 할 가능성이 20% 더 높다고 합니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "99%",
+        "analysis": "글로벌 AI 트렌드 체크! AI, 일자리, 기업: 일의 미래에 대한 7가지 통찰 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져",
-        "enTitle": "U.S. white-collar jobs trail old path by 1.5 million",
-        "date": "2026-11-30",
-        "originalDate": "2026-11-27",
-        "sourceName": "Quasa.io",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnBkTWVkaGVjTnpIQ0JWb3h2VmdGMmtLaExpLWhBcHJSTmYxUUlZb2FpMzhVem9hSDk3OEpnZER4NGViTFRocExKOHgxbG5wQlBycGdSTWc2dXoxYndQV0tqM0NoV0hpbVczU0FWUTE1ckdoU0RYX0ZwZncyYnkzbXFSa29ORFNTeUkxeW9La2ZzWEVZQXc?oc=5",
+        "koTitle": "CEO와 커리어 코치들이 말하는 2026년에도 여전히 채용이 이뤄질 사무직 일자리",
+        "enTitle": "CEOs and career coaches say these are the white-collar jobs that are still hiring in 2026",
+        "date": "2026-12-01",
+        "originalDate": "2026-11-30",
+        "sourceName": "Business Insider",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmE5QjFVcXMwSm5wbVN6aHFHUy0xcHdmbUZ1c29VOGJCLVcyWi1oVnpTaWVPZEZaaDVONnJRbnlDQTctMWo3b3ZjM1BQWWtNMENncDc5c1BQM0J4ek1KTkVJOG5YTm9ZQm0wMVY4R2lfSVpCaWFjZll0Nzl2eDZpemRrNkhfSTRwc0JQVjBuSDF5X1I4QURONlNpVjNzNU0?oc=5",
         "isRepublished": false,
-        "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! 미국 사무직 일자리, 이전 추세보다 150만 개 뒤처져 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "98%",
+        "analysis": "글로벌 AI 트렌드 체크! CEO와 커리어 코치들이 말하는 2026년에도 여전히 채용이 이뤄질 사무직 일자리 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "AI가 새로운 일자리 혁명을 일으킬 수 있을까요? | 수닐 마투르가 말하는 일의 미래",
-        "enTitle": "Can AI Create A New Jobs Revolution? | Sunil Mathur On The Future Of Work",
-        "date": "2026-11-30",
-        "originalDate": "2026-11-27",
-        "sourceName": "Business Today",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUWF4MXQzQm5mYnlOY0JEVzhmcWZGekllOS1IRnNrTHpMOEM2bGk4bE9kUVQwQ2hqLVB3emJsQldQQmtwTncyMmdSbll6RFJNbUZyTklmaDZUdWk4SWFyeTh2NlVidE92ZG5qSnlFamh5Y0FsRzFCNlFnYnl4c1U5NEIxTU9jOVIyYUU4dFE3T1Z0ZXY4ajBjQ0JMdFZVdXFWR29aSUY2TjZTcU8weXN4ZGRITGhheENBeUI1RlZJaEQwN0xtNF9FUGtzaVpsQ0M3M3ppWC1n0gHbAUFVX3lxTE1JbWJrSC1QaGhER29keDVGWWp0ZVE1YUljRFZYcjBGWkpZeE5FUFJyR3ZwdEgwWjdqWnJZVnR1TW1BdGtUNk9NZEdnYnNsU1VscDdCZEFhUkJackJtN1FTWUdGNXB4YThmUlQwT2EtekhRcUNRb0xMcHhXVUFHQlhqdlRZdDUydGI5bTZYam52dGVzcERkSzRkSTIxVm1NQzZkOHhwb1JKbW43VnNSalFCXzRHaWxiQnNkNHhOcVdwS2pvNERTOGVpNnBLNlQ4eWx0TWdJVlhVSzZlMA?oc=5",
+        "koTitle": "미래의 일자리 키노트 연사 아이디어 고용 #1 스콧 스타인버그",
+        "enTitle": "Future of Work Keynote Speaker Ideas Hire #1 Scott Steinberg",
+        "date": "2026-12-01",
+        "originalDate": "2026-11-30",
+        "sourceName": "https://www.futuristsspeakers.com/",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXF6MG5ja1Z3RDM5R3M4WUI5aEp1Ull5UTJkUXUwWWVSeVp2Z1dzaFljemN0NHluVnBITVBaclRpaldwY0h5ZUVDd1JyQk42LXFkekpwSjNqLWphMXdZeDV2YjlIcE94R1VxMllxbzZXSDg2Y2poY0k5ZllDQkx2NjlTZGs?oc=5",
         "isRepublished": false,
         "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! AI가 새로운 일자리 혁명을 일으킬 수 있을까요? | 수닐 마투르가 말하는 일의 미래 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 미래의 일자리 키노트 연사 아이디어 고용 #1 스콧 스타인버그 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "EBS \"챗GPT·제미나이·클로드, 온 국민 무료로 써보세요”",
-        "enTitle": "EBS \"챗GPT·제미나이·클로드, 온 국민 무료로 써보세요”",
-        "date": "2026-11-30",
-        "originalDate": "2026-11-29",
-        "sourceName": "아세안익스프레스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40V3oxT1YwTEtvNmlkQzlxdFB3WFluLVhVS3RybzZrMGdMMmpfeUk4TFVZclNMMUpScXRKeUZRZmJ0UE5XcDFIZ25qSnpHRHRsZTVlbmlWWWtLLWlQRjNsWjBIZFlFd1hq?oc=5",
+        "koTitle": "베이컨, 대학생활 AI비서 '아카메이트' 정식 출시… 앱스토어·구글플레이 동시 공개",
+        "enTitle": "베이컨, 대학생활 AI비서 '아카메이트' 정식 출시… 앱스토어·구글플레이 동시 공개",
+        "date": "2026-12-01",
+        "originalDate": "2026-12-01",
+        "sourceName": "베이비뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdWthMVRDZTVoRlMxdkZRbDBNRkFLM0dzTGY2OEo2MG9JTzU3NTRINVZQTElfOFNZbnNHcEphaDExQ1E4OC1ZVkRDMnNUYkE2MUpXUEkxSVk0SmZXTURNenZ1Q1NrRHhjWnhCWQ?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! EBS \"챗GPT·제미나이·클로드, 온 국민 무료로 써보세요” 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 베이컨, 대학생활 AI비서 '아카메이트' 정식 출시… 앱스토어·구글플레이 동시 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
-        "enTitle": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
-        "date": "2026-11-30",
-        "originalDate": "2026-11-29",
-        "sourceName": "AI타임스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HMlBZSHVYZGRBd3pRRUJKSWxRV3Q3RFRuMUp6RlFSanZTUHgxZGdEM2JHYzBqYXREMXVPdjI0YkxPZEsyZGk2d0toNWQxRnJHdktuMUZLSENPNWFQOGIteHgzMFFkeElXaHc?oc=5",
+        "koTitle": "AI가 공기가 된 시대, '트렌드 코리아 2027'이 건네는 질문",
+        "enTitle": "AI가 공기가 된 시대, '트렌드 코리아 2027'이 건네는 질문",
+        "date": "2026-12-01",
+        "originalDate": "2026-12-01",
+        "sourceName": "OhmyNews",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1MTduV21yaEdxejllYXluTG1ocl8xbDVCT0dNWlFNVV82U2pwcTBEby05UTBCSW9jaHFrUDkxbl9PWEFFUS14VVQyV3dSa2NCVkFxYTRZOEU1Yl9NSVVTVGhsUHhCSnhRb0xEdGtMWmRjcjBab3E40gF0QVVfeXFMUDVKR011QWtmTmcwV3d3RTJiWGlkRXRPV1h5XzFpcHBZR0htb2k0U0xtejByd0VaUTQ2Ui1rMDZpRmZybVpNX3pPZEdOU2JTYmZsalZ1SkZ2TXFvSXNseElTUV9USHNBZmEtY2dlN1FmOXp5ekk?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! [AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! AI가 공기가 된 시대, '트렌드 코리아 2027'이 건네는 질문 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "보이스아이, AI 앱 ‘SGA VE Code’ 출시",
-        "enTitle": "보이스아이, AI 앱 ‘SGA VE Code’ 출시",
-        "date": "2026-11-30",
-        "originalDate": "2026-11-30",
-        "sourceName": "디지털포용뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42N0tSUDhvak5BSkFKUWdWYUpYdFo5SWFBejUtdG8xTGQxQXpERFBGN1o1Y21sckFtaWRDNXdaUFk4WjVnX3FSMXJJSjR6Zw?oc=5",
+        "koTitle": "GS샵, PC 온라인몰 모바일 방식 적용…AI 추천 기능",
+        "enTitle": "GS샵, PC 온라인몰 모바일 방식 적용…AI 추천 기능",
+        "date": "2026-12-01",
+        "originalDate": "2026-12-01",
+        "sourceName": "라이센스뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4weENBcXhuZ21nUUhrZ1NLSE5jR0g4RGhVclFkdmFjTkNxMFgtTDRpZ2t6R05IZEJJbk93c1hjT01nMURRdjJGU3FWVEpjT1k2c3BRdnBYQ1FTejVkbldfb2hIMzFNQU5ucC1v?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 보이스아이, AI 앱 ‘SGA VE Code’ 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! GS샵, PC 온라인몰 모바일 방식 적용…AI 추천 기능 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
