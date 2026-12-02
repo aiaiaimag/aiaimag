@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-01
+ * 최신 업데이트: 2026-12-03
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "AI, 일자리, 기업: 일의 미래에 대한 7가지 통찰",
-        "enTitle": "AI, Jobs, and the Firm: Seven Insights on the Future of Work",
-        "date": "2026-12-01",
-        "originalDate": "2026-11-30",
-        "sourceName": "The Official Microsoft Blog",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDZZSVMwM0I3NTZPVzA2OGg0Tnluc1FHZGFmelhoWnBsVGd3XzdpVmdUQl9icHpnVElwZm95WkJ2QnZaZ0d3WXREUHhCQTZMNXcxVDJoRXZwX2NPUWFRWVp2RUVrYWhRMnVnTTlfdXRoZS16ZEQybXRObml3UEdrRHh0bDA0QjdkNHF5UGZtYjRNaDNVRVJ0eFhqd1pMQW51cklvbEpyZU5SbzdqUXlLTkhKVQ?oc=5",
+        "koTitle": "알아두어야 할 사항: 미래의 일터에도 여전히 사람이 필요합니다",
+        "enTitle": "In the Know: The future of work still needs people",
+        "date": "2026-12-03",
+        "originalDate": "2026-12-02",
+        "sourceName": "Alexandria Echo Press",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVRtcG5TNzRCam1FSkZUaE9GLWJkT2h5RkZYcHdJc05nNjc4TWd6VVpMYlVtNXBaWXhFcnJYZTBYV1BWeXBTQy1sVkoweDM3SFptTkN3SjRFZjRhNmZxZkg5YjlwMk5ERVRUUW50aGxjTTB0V2ZJMG9QY3dxczR5LUQ3elNvMlRXZWdja2txQVpJaE85UFE?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "글로벌 AI 트렌드 체크! AI, 일자리, 기업: 일의 미래에 대한 7가지 통찰 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! 알아두어야 할 사항: 미래의 일터에도 여전히 사람이 필요합니다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "CEO와 커리어 코치들이 말하는 2026년에도 여전히 채용이 이뤄질 사무직 일자리",
-        "enTitle": "CEOs and career coaches say these are the white-collar jobs that are still hiring in 2026",
-        "date": "2026-12-01",
-        "originalDate": "2026-11-30",
-        "sourceName": "Business Insider",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmE5QjFVcXMwSm5wbVN6aHFHUy0xcHdmbUZ1c29VOGJCLVcyWi1oVnpTaWVPZEZaaDVONnJRbnlDQTctMWo3b3ZjM1BQWWtNMENncDc5c1BQM0J4ek1KTkVJOG5YTm9ZQm0wMVY4R2lfSVpCaWFjZll0Nzl2eDZpemRrNkhfSTRwc0JQVjBuSDF5X1I4QURONlNpVjNzNU0?oc=5",
+        "koTitle": "아일랜드 EU 의장국, AI 일자리 및 기술 연구에 관한 '더블린 미래의 일자리 콘퍼런스' 개최",
+        "enTitle": "Irish EU Presidency Hosts Dublin Future of Work Conference on AI Jobs and Skills Research",
+        "date": "2026-12-03",
+        "originalDate": "2026-12-01",
+        "sourceName": "CASRAI",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUQwbDJ1UVV1akNySTl3d2Z1WFRKTU5GY3ZDTTNJVDU5RHNxNkQzWUJib2laSld5R3VwalF6RWgxem5YQW9TWnFYZXE0TkJLNjl0SkZWTzhjMjNtTTNwNTVsWDdRaHp4LUs5OTZxS0Y3dnd3LXp2TGc4emFCS01SRjJXVQ?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "글로벌 AI 트렌드 체크! CEO와 커리어 코치들이 말하는 2026년에도 여전히 채용이 이뤄질 사무직 일자리 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! 아일랜드 EU 의장국, AI 일자리 및 기술 연구에 관한 '더블린 미래의 일자리 콘퍼런스' 개최 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "미래의 일자리 키노트 연사 아이디어 고용 #1 스콧 스타인버그",
-        "enTitle": "Future of Work Keynote Speaker Ideas Hire #1 Scott Steinberg",
-        "date": "2026-12-01",
-        "originalDate": "2026-11-30",
-        "sourceName": "https://www.futuristsspeakers.com/",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTXF6MG5ja1Z3RDM5R3M4WUI5aEp1Ull5UTJkUXUwWWVSeVp2Z1dzaFljemN0NHluVnBITVBaclRpaldwY0h5ZUVDd1JyQk42LXFkekpwSjNqLWphMXdZeDV2YjlIcE94R1VxMllxbzZXSDg2Y2poY0k5ZllDQkx2NjlTZGs?oc=5",
+        "koTitle": "고려해 볼 만한 AI 및 ML 분야의 미래 지향적인 직업 대부분",
+        "enTitle": "Most Future-Proof careers in AI and ML to Consider",
+        "date": "2026-12-03",
+        "originalDate": "2026-12-01",
+        "sourceName": "Simplilearn.com",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DWDRNNDcycGhfTS1zVXdJYUJMa2l6OVpxR3M2R1ZRQXlocFMyNkZDUGZBRkFIRm4yVk1vVHpnX1JFUE0tZFVlZE93emZxWjlCcDlVUTA5Z1FFelNvNEoyZnl3cDByZFlaSTZTLWFWcGYzQ19HZlUxTQ?oc=5",
         "isRepublished": false,
         "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 미래의 일자리 키노트 연사 아이디어 고용 #1 스콧 스타인버그 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 고려해 볼 만한 AI 및 ML 분야의 미래 지향적인 직업 대부분 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "베이컨, 대학생활 AI비서 '아카메이트' 정식 출시… 앱스토어·구글플레이 동시 공개",
-        "enTitle": "베이컨, 대학생활 AI비서 '아카메이트' 정식 출시… 앱스토어·구글플레이 동시 공개",
-        "date": "2026-12-01",
-        "originalDate": "2026-12-01",
-        "sourceName": "베이비뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdWthMVRDZTVoRlMxdkZRbDBNRkFLM0dzTGY2OEo2MG9JTzU3NTRINVZQTElfOFNZbnNHcEphaDExQ1E4OC1ZVkRDMnNUYkE2MUpXUEkxSVk0SmZXTURNenZ1Q1NrRHhjWnhCWQ?oc=5",
+        "koTitle": "[AI 트렌드] 네이버클라우드, '보안 AI' 로드맵 공개…내년 7월 최종본 공개",
+        "enTitle": "[AI 트렌드] 네이버클라우드, '보안 AI' 로드맵 공개…내년 7월 최종본 공개",
+        "date": "2026-12-03",
+        "originalDate": "2026-12-02",
+        "sourceName": "파이낸셜포스트",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzLTZDVF9oaUFYdzljMGxJOWEwaS1yNExQVGY3YVZaTjMxX0lmUGJhQXh0bnlJN0hSYm9MQm1sWWVFZWVSdGgzR1dndnJhZ1UtdjJldUtSNVhXMFJfREx3YTBWSDk0Zi1MeEN2SFRGd0FNZ0E5?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 베이컨, 대학생활 AI비서 '아카메이트' 정식 출시… 앱스토어·구글플레이 동시 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! [AI 트렌드] 네이버클라우드, '보안 AI' 로드맵 공개…내년 7월 최종본 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "AI가 공기가 된 시대, '트렌드 코리아 2027'이 건네는 질문",
-        "enTitle": "AI가 공기가 된 시대, '트렌드 코리아 2027'이 건네는 질문",
-        "date": "2026-12-01",
-        "originalDate": "2026-12-01",
-        "sourceName": "OhmyNews",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1MTduV21yaEdxejllYXluTG1ocl8xbDVCT0dNWlFNVV82U2pwcTBEby05UTBCSW9jaHFrUDkxbl9PWEFFUS14VVQyV3dSa2NCVkFxYTRZOEU1Yl9NSVVTVGhsUHhCSnhRb0xEdGtMWmRjcjBab3E40gF0QVVfeXFMUDVKR011QWtmTmcwV3d3RTJiWGlkRXRPV1h5XzFpcHBZR0htb2k0U0xtejByd0VaUTQ2Ui1rMDZpRmZybVpNX3pPZEdOU2JTYmZsalZ1SkZ2TXFvSXNseElTUV9USHNBZmEtY2dlN1FmOXp5ekk?oc=5",
+        "koTitle": "대국민 서비스 '모두의 AI' 15일 출시…대화로 열차 승차권 예매도",
+        "enTitle": "대국민 서비스 '모두의 AI' 15일 출시…대화로 열차 승차권 예매도",
+        "date": "2026-12-03",
+        "originalDate": "2026-12-02",
+        "sourceName": "대한민국 정책브리핑",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGFlRjBKU1VNaUlZdzZGTmRsU3pvbXhrNkwta01VMmM1dzdqTHREb1JUejRuVGc0eGdrM3ZRTy03bW5RRndkZEJpQXBMSF82cG4wc2JUbjBrTXRvR3JPeENCd2tHNnFnN2NEbktWNE5KdlNQckdNSXZjaFFhNzVSMnpteS1WR0JhUHc?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! AI가 공기가 된 시대, '트렌드 코리아 2027'이 건네는 질문 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 대국민 서비스 '모두의 AI' 15일 출시…대화로 열차 승차권 예매도 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "GS샵, PC 온라인몰 모바일 방식 적용…AI 추천 기능",
-        "enTitle": "GS샵, PC 온라인몰 모바일 방식 적용…AI 추천 기능",
-        "date": "2026-12-01",
-        "originalDate": "2026-12-01",
-        "sourceName": "라이센스뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4weENBcXhuZ21nUUhrZ1NLSE5jR0g4RGhVclFkdmFjTkNxMFgtTDRpZ2t6R05IZEJJbk93c1hjT01nMURRdjJGU3FWVEpjT1k2c3BRdnBYQ1FTejVkbldfb2hIMzFNQU5ucC1v?oc=5",
+        "koTitle": "공공 서비스 대전환 '모두의 AI' 출시, '데이터 배당'도 주목",
+        "enTitle": "공공 서비스 대전환 '모두의 AI' 출시, '데이터 배당'도 주목",
+        "date": "2026-12-03",
+        "originalDate": "2026-12-02",
+        "sourceName": "이코리아",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQXEwLUR2dkF4QkhFVFhBbFptZHVFdzdsXy1OaElPZmt4QW83TFB1d1RDNS1oN1Z0UE9rbU40QW0tOFl5WVY1SzYxY2JnQWhLbmg2aEdFRmkwODVWSHlfSE1kVXRuV0pFMzltV20tdw?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! GS샵, PC 온라인몰 모바일 방식 적용…AI 추천 기능 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! 공공 서비스 대전환 '모두의 AI' 출시, '데이터 배당'도 주목 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
