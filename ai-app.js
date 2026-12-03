@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-03
+ * 최신 업데이트: 2026-12-04
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "알아두어야 할 사항: 미래의 일터에도 여전히 사람이 필요합니다",
-        "enTitle": "In the Know: The future of work still needs people",
-        "date": "2026-12-03",
-        "originalDate": "2026-12-02",
-        "sourceName": "Alexandria Echo Press",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNVRtcG5TNzRCam1FSkZUaE9GLWJkT2h5RkZYcHdJc05nNjc4TWd6VVpMYlVtNXBaWXhFcnJYZTBYV1BWeXBTQy1sVkoweDM3SFptTkN3SjRFZjRhNmZxZkg5YjlwMk5ERVRUUW50aGxjTTB0V2ZJMG9QY3dxczR5LUQ3elNvMlRXZWdja2txQVpJaE85UFE?oc=5",
+        "koTitle": "2027년 일자리의 미래 보고서: 새로운 일자리가 등장하고 있지만, 근로자들이 이를 얻을 수 있을까요?",
+        "enTitle": "Future of Jobs Report 2027: New jobs are emerging but are they within workers’ reach?",
+        "date": "2026-12-04",
+        "originalDate": "2026-12-03",
+        "sourceName": "World Economic Forum",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDVzcWhfXzhkaXpSOWZqMVBuZEcxOWJZOVRJQlhlTDRoTXltb1BqSDFkNDVVd1hTS3FtRnJ0YkhHQzhiRHVHWjgzNnkxal9wNmpJQUt5X29UWkM5YXM4eGxYN3VfbzZmRDd0VnIyNUs1YktZTmtNZmZwZ0g5RHNmdkNkTjI5SkFlYUtTamc3ZENaY1hEMUJHUzgyeGF5M1dTakdJanBtQ2dWT1NiNjhLMQ?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! 알아두어야 할 사항: 미래의 일터에도 여전히 사람이 필요합니다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "99%",
+        "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래 보고서: 새로운 일자리가 등장하고 있지만, 근로자들이 이를 얻을 수 있을까요? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "아일랜드 EU 의장국, AI 일자리 및 기술 연구에 관한 '더블린 미래의 일자리 콘퍼런스' 개최",
-        "enTitle": "Irish EU Presidency Hosts Dublin Future of Work Conference on AI Jobs and Skills Research",
-        "date": "2026-12-03",
-        "originalDate": "2026-12-01",
-        "sourceName": "CASRAI",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUQwbDJ1UVV1akNySTl3d2Z1WFRKTU5GY3ZDTTNJVDU5RHNxNkQzWUJib2laSld5R3VwalF6RWgxem5YQW9TWnFYZXE0TkJLNjl0SkZWTzhjMjNtTTNwNTVsWDdRaHp4LUs5OTZxS0Y3dnd3LXp2TGc4emFCS01SRjJXVQ?oc=5",
+        "koTitle": "2050년까지 AI가 우리의 모든 일자리를 빼앗아갈까요? 미래의 일자리가 실제로 어떻게 될지 알아보겠습니다.",
+        "enTitle": "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
+        "date": "2026-12-04",
+        "originalDate": "2026-12-03",
+        "sourceName": "Opportunity Desk",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3RDT2VNTC0tNW9La1MtLVM5X0xkay1LQWVrc2puV2JPSVR2N2pfQ0hMRlVIbjdSQzdZQXFUTXc4cE1jWmFiUlc4emxoWDcwZ0ZKd0FwNDF2bUg2X2h0RFlrQXpQS3pjNWZKeFhsXzh0Mi1CUUg3ZmVwalJrTl9jb01wR0R1S21KcFduQkQ4REpidk5wQUNTMXI2NFBpajVtR0dON0JGZTBVYnh0RTdUYm14VkhrYnBoY1pMSTlJNDhoUQ?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! 아일랜드 EU 의장국, AI 일자리 및 기술 연구에 관한 '더블린 미래의 일자리 콘퍼런스' 개최 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "96%",
+        "analysis": "글로벌 AI 트렌드 체크! 2050년까지 AI가 우리의 모든 일자리를 빼앗아갈까요? 미래의 일자리가 실제로 어떻게 될지 알아보겠습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "고려해 볼 만한 AI 및 ML 분야의 미래 지향적인 직업 대부분",
-        "enTitle": "Most Future-Proof careers in AI and ML to Consider",
-        "date": "2026-12-03",
-        "originalDate": "2026-12-01",
-        "sourceName": "Simplilearn.com",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DWDRNNDcycGhfTS1zVXdJYUJMa2l6OVpxR3M2R1ZRQXlocFMyNkZDUGZBRkFIRm4yVk1vVHpnX1JFUE0tZFVlZE93emZxWjlCcDlVUTA5Z1FFelNvNEoyZnl3cDByZFlaSTZTLWFWcGYzQ19HZlUxTQ?oc=5",
+        "koTitle": "2032년까지 8,900만 개의 순 신규 일자리 창출이 예상되지만, 근로자 7명 중 1명이 뒤처질 위험에 처해 있습니다.",
+        "enTitle": "89 Million Net New Jobs Expected by 2032, but One in Seven Workers Risk Being Left Behind",
+        "date": "2026-12-04",
+        "originalDate": "2026-12-03",
+        "sourceName": "Fair Play Talks",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSzBkUDJDSWtRVXl2QUUtVW8xWmp4c2VlWkNpcklqTDE4YXhldVRHcDVvbUU3LXhZejhaSWhKMGJlSFJjYzktWk5XLTRFXzVoU1c3blZJWkpHWWVrWlIyYVM5alI5dDBVTWFUdGZDUmQ4ZEtQckJLSk5xNFhXRWx5SDVKTjJHc0hCc2tWZDlQN2h5bHl4T0U4czYzRlRmZW5zc0JLMEIwcERPNlg5WVN2NS1TTElWTVpMbmppVDFUSnJnOWl6S0JNX1hB?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 고려해 볼 만한 AI 및 ML 분야의 미래 지향적인 직업 대부분 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 8,900만 개의 순 신규 일자리 창출이 예상되지만, 근로자 7명 중 1명이 뒤처질 위험에 처해 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "[AI 트렌드] 네이버클라우드, '보안 AI' 로드맵 공개…내년 7월 최종본 공개",
-        "enTitle": "[AI 트렌드] 네이버클라우드, '보안 AI' 로드맵 공개…내년 7월 최종본 공개",
-        "date": "2026-12-03",
-        "originalDate": "2026-12-02",
-        "sourceName": "파이낸셜포스트",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzLTZDVF9oaUFYdzljMGxJOWEwaS1yNExQVGY3YVZaTjMxX0lmUGJhQXh0bnlJN0hSYm9MQm1sWWVFZWVSdGgzR1dndnJhZ1UtdjJldUtSNVhXMFJfREx3YTBWSDk0Zi1MeEN2SFRGd0FNZ0E5?oc=5",
+        "koTitle": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
+        "enTitle": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
+        "date": "2026-12-04",
+        "originalDate": "2026-12-03",
+        "sourceName": "요즘IT",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdkM0U1JBLWpfZS1YeHdMSFI0Nm1nWEdFV0hsQ2h6ZjF3THlOTC1GRk1sbEQyWnh1Y2ZYc2RPSWplSXNxcmFwSEgySFFKVVZVV2Y0dEVuTDJ0QQ?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! [AI 트렌드] 네이버클라우드, '보안 AI' 로드맵 공개…내년 7월 최종본 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "대국민 서비스 '모두의 AI' 15일 출시…대화로 열차 승차권 예매도",
-        "enTitle": "대국민 서비스 '모두의 AI' 15일 출시…대화로 열차 승차권 예매도",
-        "date": "2026-12-03",
-        "originalDate": "2026-12-02",
-        "sourceName": "대한민국 정책브리핑",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGFlRjBKU1VNaUlZdzZGTmRsU3pvbXhrNkwta01VMmM1dzdqTHREb1JUejRuVGc0eGdrM3ZRTy03bW5RRndkZEJpQXBMSF82cG4wc2JUbjBrTXRvR3JPeENCd2tHNnFnN2NEbktWNE5KdlNQckdNSXZjaFFhNzVSMnpteS1WR0JhUHc?oc=5",
+        "koTitle": "출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제",
+        "enTitle": "출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제",
+        "date": "2026-12-04",
+        "originalDate": "2026-12-03",
+        "sourceName": "아시아투데이",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEQkEycW1DUE1ZeV9vMUpoZVJKSGFjbHY2TVFoYkh5dVBReWk1N3ZLbG4tOU01ajVKcTVGZlZEX3BwaDBhcjYyWjBZcEVvcDVNYXJNNENZYS1YTnY3bzFBQjNGN1BjWmVXU3ZqQ1Nn?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 대국민 서비스 '모두의 AI' 15일 출시…대화로 열차 승차권 예매도 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! 출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "공공 서비스 대전환 '모두의 AI' 출시, '데이터 배당'도 주목",
-        "enTitle": "공공 서비스 대전환 '모두의 AI' 출시, '데이터 배당'도 주목",
-        "date": "2026-12-03",
-        "originalDate": "2026-12-02",
-        "sourceName": "이코리아",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9nQXEwLUR2dkF4QkhFVFhBbFptZHVFdzdsXy1OaElPZmt4QW83TFB1d1RDNS1oN1Z0UE9rbU40QW0tOFl5WVY1SzYxY2JnQWhLbmg2aEdFRmkwODVWSHlfSE1kVXRuV0pFMzltV20tdw?oc=5",
+        "koTitle": "세일즈포스, 사용량 과금으로 AI 수익화 추진…AI 에이전트 `닷츠` 사례 공개",
+        "enTitle": "세일즈포스, 사용량 과금으로 AI 수익화 추진…AI 에이전트 `닷츠` 사례 공개",
+        "date": "2026-12-04",
+        "originalDate": "2026-12-03",
+        "sourceName": "디지털데일리",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xOUltRmxEcFBra09haVY4Q2dyRU9CS0RkSmVqczREYVhfWmt5azdEcVNuZFZpQ1lqS2tBMlExb3NqemlPTkVHdWhKdlJ5TUk3YkozNXpCQk11NmM2YXg0ZzB3?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 공공 서비스 대전환 '모두의 AI' 출시, '데이터 배당'도 주목 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! 세일즈포스, 사용량 과금으로 AI 수익화 추진…AI 에이전트 `닷츠` 사례 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
