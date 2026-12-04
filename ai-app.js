@@ -8,19 +8,6 @@
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "2027년 일자리의 미래 보고서: 새로운 일자리가 등장하고 있지만, 근로자들이 이를 얻을 수 있을까요?",
-        "enTitle": "Future of Jobs Report 2027: New jobs are emerging but are they within workers’ reach?",
-        "date": "2026-12-04",
-        "originalDate": "2026-12-03",
-        "sourceName": "World Economic Forum",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDVzcWhfXzhkaXpSOWZqMVBuZEcxOWJZOVRJQlhlTDRoTXltb1BqSDFkNDVVd1hTS3FtRnJ0YkhHQzhiRHVHWjgzNnkxal9wNmpJQUt5X29UWkM5YXM4eGxYN3VfbzZmRDd0VnIyNUs1YktZTmtNZmZwZ0g5RHNmdkNkTjI5SkFlYUtTamc3ZENaY1hEMUJHUzgyeGF5M1dTakdJanBtQ2dWT1NiNjhLMQ?oc=5",
-        "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래 보고서: 새로운 일자리가 등장하고 있지만, 근로자들이 이를 얻을 수 있을까요? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
-        "isTopPick": true
-    },
-    {
-        "rank": 2,
         "koTitle": "2050년까지 AI가 우리의 모든 일자리를 빼앗아갈까요? 미래의 일자리가 실제로 어떻게 될지 알아보겠습니다.",
         "enTitle": "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
         "date": "2026-12-04",
@@ -29,19 +16,32 @@ const aiNewsData = [
         "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3RDT2VNTC0tNW9La1MtLVM5X0xkay1LQWVrc2puV2JPSVR2N2pfQ0hMRlVIbjdSQzdZQXFUTXc4cE1jWmFiUlc4emxoWDcwZ0ZKd0FwNDF2bUg2X2h0RFlrQXpQS3pjNWZKeFhsXzh0Mi1CUUg3ZmVwalJrTl9jb01wR0R1S21KcFduQkQ4REpidk5wQUNTMXI2NFBpajVtR0dON0JGZTBVYnh0RTdUYm14VkhrYnBoY1pMSTlJNDhoUQ?oc=5",
         "isRepublished": false,
         "viralRate": "96%",
-        "analysis": "글로벌 AI 트렌드 체크! 2050년까지 AI가 우리의 모든 일자리를 빼앗아갈까요? 미래의 일자리가 실제로 어떻게 될지 알아보겠습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 2050년까지 AI가 우리의 모든 일자리를 빼앗아갈까요? 미래의 일자리가 실제로 어떻게 될지 알아보겠습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "isTopPick": true
+    },
+    {
+        "rank": 2,
+        "koTitle": "SAP의 자체 조사에 따르면 기업들이 업무의 미래를 잘못 판단했다고 합니다. 이제 2,500억 달러 규모의 이 기술 대기업은 10,000명의 인력 감축을 고려하고 있는 것으로 알려졌습니다.",
+        "enTitle": "SAP’s own research said companies have misjudged the future of work. Now, the $250 billion tech giant is reportedly weighing 10,000 job cuts",
+        "date": "2026-12-04",
+        "originalDate": "2026-12-03",
+        "sourceName": "Fortune",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGRHYm5qVzhEbldKa0JjNGFKMDVmaXZIOHREUy1wRkdHamdRTXM4LWotNzl5YWsySW1aeHpCZzF3SlB3ZC1vUTQ3ZTAxeW9kRkh0azRYd1ZpejJINXVQYlJydE5pRXlFZnRNdVNFTGg0WjFPT25MbGR6dDk0ZWIxcG1UeVFJSmF3TG1KSUVfR0Y5UmNCUFA3bEd1TWJJbUZhbnY4U1owa1ZzMWpITmZpN1FGNDVMTzhTaEh0SE9oX3BiTWZEM3Y4?oc=5",
+        "isRepublished": false,
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! SAP의 자체 조사에 따르면 기업들이 업무의 미래를 잘못 판단했다고 합니다. 이제 2,500억 달러 규모의 이 기술 대기업은 10,000명의 인력 감축을 고려하고 있는 것으로 알려졌습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "2032년까지 8,900만 개의 순 신규 일자리 창출이 예상되지만, 근로자 7명 중 1명이 뒤처질 위험에 처해 있습니다.",
-        "enTitle": "89 Million Net New Jobs Expected by 2032, but One in Seven Workers Risk Being Left Behind",
+        "koTitle": "2027년 비즈니스 소유자를 위한 생산성 팁 8가지",
+        "enTitle": "8 Productivity Tips for Business Owners in 2027",
         "date": "2026-12-04",
         "originalDate": "2026-12-03",
-        "sourceName": "Fair Play Talks",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSzBkUDJDSWtRVXl2QUUtVW8xWmp4c2VlWkNpcklqTDE4YXhldVRHcDVvbUU3LXhZejhaSWhKMGJlSFJjYzktWk5XLTRFXzVoU1c3blZJWkpHWWVrWlIyYVM5alI5dDBVTWFUdGZDUmQ4ZEtQckJLSk5xNFhXRWx5SDVKTjJHc0hCc2tWZDlQN2h5bHl4T0U4czYzRlRmZW5zc0JLMEIwcERPNlg5WVN2NS1TTElWTVpMbmppVDFUSnJnOWl6S0JNX1hB?oc=5",
+        "sourceName": "London Daily News",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1B6bWh4cGctNXBQc2xta2ljd2htdkwyYndwUEtBZkRDTTJqRkJOVDNzZTFtWmNRbVJ0UGlydHRKcDBpb1VrS2pPVDNpNm03UUJub2dENkpabWt2UkE5WTktNERvTDI0MVUxVlI4emFqRGhkeGpaR0l2aWpiRjdzNV9wOTJtSk0wQ19sTmtKRmJCeHA1cmh4Wk9GWHgzbmZGR1NDVnkxeGt0MWtESy0zZzJNZ29ZX1RhbXc?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 8,900만 개의 순 신규 일자리 창출이 예상되지만, 근로자 7명 중 1명이 뒤처질 위험에 처해 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! 2027년 비즈니스 소유자를 위한 생산성 팁 8가지 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
-        "enTitle": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
+        "koTitle": "[공간정보혁신]LX공간정보아카데미, AI 융합 생활밀착형 서비스 공개",
+        "enTitle": "[공간정보혁신]LX공간정보아카데미, AI 융합 생활밀착형 서비스 공개",
         "date": "2026-12-04",
-        "originalDate": "2026-12-03",
-        "sourceName": "요즘IT",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdkM0U1JBLWpfZS1YeHdMSFI0Nm1nWEdFV0hsQ2h6ZjF3THlOTC1GRk1sbEQyWnh1Y2ZYc2RPSWplSXNxcmFwSEgySFFKVVZVV2Y0dEVuTDJ0QQ?oc=5",
+        "originalDate": "2026-12-04",
+        "sourceName": "전국뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zUzluVkhIX3FaamIweFZQSmNfcHRlV0NHOFo3dFR1cUdmNmVYZ2d4dHdsRTI5TDVfZHpFX3ZNMlNobW5uVnZZWEJDdWJvY0hqNGRmaGs1MFA1bjI2WXBJVWE3UWdvZlVibllRUGc5c04?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! [공간정보혁신]LX공간정보아카데미, AI 융합 생활밀착형 서비스 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제",
-        "enTitle": "출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제",
+        "koTitle": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
+        "enTitle": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
         "date": "2026-12-04",
-        "originalDate": "2026-12-03",
-        "sourceName": "아시아투데이",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEQkEycW1DUE1ZeV9vMUpoZVJKSGFjbHY2TVFoYkh5dVBReWk1N3ZLbG4tOU01ajVKcTVGZlZEX3BwaDBhcjYyWjBZcEVvcDVNYXJNNENZYS1YTnY3bzFBQjNGN1BjWmVXU3ZqQ1Nn?oc=5",
+        "originalDate": "2026-12-04",
+        "sourceName": "인공지능신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12OWV5SGljYkNUZEN4d19Wb2g1dnptX3A5d3dsblVKLVd2YlNrQ2YxRXNoYzEtcnpXcUhiMjFEVXhZU3hwUGFfQ1pCOWJQTWtCMkwzNlJGY1dWZ2ZjQlYxQWxJemljOGc?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 출시 앞둔 ‘모두의 AI’…서비스 경쟁력은 넘어야 할 과제 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! 유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "세일즈포스, 사용량 과금으로 AI 수익화 추진…AI 에이전트 `닷츠` 사례 공개",
-        "enTitle": "세일즈포스, 사용량 과금으로 AI 수익화 추진…AI 에이전트 `닷츠` 사례 공개",
+        "koTitle": "국가AI전략위, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동",
+        "enTitle": "국가AI전략위, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동",
         "date": "2026-12-04",
-        "originalDate": "2026-12-03",
-        "sourceName": "디지털데일리",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xOUltRmxEcFBra09haVY4Q2dyRU9CS0RkSmVqczREYVhfWmt5azdEcVNuZFZpQ1lqS2tBMlExb3NqemlPTkVHdWhKdlJ5TUk3YkozNXpCQk11NmM2YXg0ZzB3?oc=5",
+        "originalDate": "2026-12-04",
+        "sourceName": "지디넷코리아",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5McDYxcEhadHF2VUhwX3g5ZjFhVHRiUEY4T1IyVC1PZ3BDMmhTNjNtd2pIWDBtM0tpTWVpYXA5MTFTaHIwUEI0U3VBdWF1WkpJMXFiVVp3?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 세일즈포스, 사용량 과금으로 AI 수익화 추진…AI 에이전트 `닷츠` 사례 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 국가AI전략위, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
