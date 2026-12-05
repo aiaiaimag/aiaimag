@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-04
+ * 최신 업데이트: 2026-12-05
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "2050년까지 AI가 우리의 모든 일자리를 빼앗아갈까요? 미래의 일자리가 실제로 어떻게 될지 알아보겠습니다.",
-        "enTitle": "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
-        "date": "2026-12-04",
-        "originalDate": "2026-12-03",
-        "sourceName": "Opportunity Desk",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3RDT2VNTC0tNW9La1MtLVM5X0xkay1LQWVrc2puV2JPSVR2N2pfQ0hMRlVIbjdSQzdZQXFUTXc4cE1jWmFiUlc4emxoWDcwZ0ZKd0FwNDF2bUg2X2h0RFlrQXpQS3pjNWZKeFhsXzh0Mi1CUUg3ZmVwalJrTl9jb01wR0R1S21KcFduQkQ4REpidk5wQUNTMXI2NFBpajVtR0dON0JGZTBVYnh0RTdUYm14VkhrYnBoY1pMSTlJNDhoUQ?oc=5",
+        "koTitle": "AI 활용 능력만으로는 영국 근로자들이 다가오는 고용 시장의 변화에 대비할 수 없을 수 있습니다.",
+        "enTitle": "AI literacy alone may not prepare UK workers for coming job market shifts",
+        "date": "2026-12-05",
+        "originalDate": "2026-12-04",
+        "sourceName": "Phys.org",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OTHhKaEhaMW5oSkppb0VlYkJ1RGFtZnJzZVVfcWYwcHdPczZQOEV3cmFmd2QtMEVXZ2hKRk1ONGI3T3VPRFk2QS1ldWlSclB5Y016ZDhNWDFfYkNQRndCeFhCcVgxdGJCOF9BY0x3?oc=5",
         "isRepublished": false,
-        "viralRate": "96%",
-        "analysis": "글로벌 AI 트렌드 체크! 2050년까지 AI가 우리의 모든 일자리를 빼앗아갈까요? 미래의 일자리가 실제로 어떻게 될지 알아보겠습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "97%",
+        "analysis": "글로벌 AI 트렌드 체크! AI 활용 능력만으로는 영국 근로자들이 다가오는 고용 시장의 변화에 대비할 수 없을 수 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "SAP의 자체 조사에 따르면 기업들이 업무의 미래를 잘못 판단했다고 합니다. 이제 2,500억 달러 규모의 이 기술 대기업은 10,000명의 인력 감축을 고려하고 있는 것으로 알려졌습니다.",
-        "enTitle": "SAP’s own research said companies have misjudged the future of work. Now, the $250 billion tech giant is reportedly weighing 10,000 job cuts",
-        "date": "2026-12-04",
-        "originalDate": "2026-12-03",
-        "sourceName": "Fortune",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGRHYm5qVzhEbldKa0JjNGFKMDVmaXZIOHREUy1wRkdHamdRTXM4LWotNzl5YWsySW1aeHpCZzF3SlB3ZC1vUTQ3ZTAxeW9kRkh0azRYd1ZpejJINXVQYlJydE5pRXlFZnRNdVNFTGg0WjFPT25MbGR6dDk0ZWIxcG1UeVFJSmF3TG1KSUVfR0Y5UmNCUFA3bEd1TWJJbUZhbnY4U1owa1ZzMWpITmZpN1FGNDVMTzhTaEh0SE9oX3BiTWZEM3Y4?oc=5",
+        "koTitle": "불확실한 AI 일자리 증거 속에서 진로를 선택하는 젊은 호주인들",
+        "enTitle": "Young Australians choose careers amid uncertain AI job evidence",
+        "date": "2026-12-05",
+        "originalDate": "2026-12-04",
+        "sourceName": "Quasa.io",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTFtOWlQUWZwc0lZRlJxMFRzWFRoTjZSMWJiU3Q5RzIzNVRhRFNuOWhMSDhOMUhrNk0zcWJkRE9YdWdoTnR3aTBEMkh1NVl0dmNlZ0xMRWxLRHZMdTZ5SmJVckNKYjlWWFFYZHN6eHVPcFBra21zUU9RTEI5RnJ3cDNINUptNzRWMWY5UXJxYnpUUW5fOUJNZXRHNklSUlJYOGVN?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! SAP의 자체 조사에 따르면 기업들이 업무의 미래를 잘못 판단했다고 합니다. 이제 2,500억 달러 규모의 이 기술 대기업은 10,000명의 인력 감축을 고려하고 있는 것으로 알려졌습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! 불확실한 AI 일자리 증거 속에서 진로를 선택하는 젊은 호주인들 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "2027년 비즈니스 소유자를 위한 생산성 팁 8가지",
-        "enTitle": "8 Productivity Tips for Business Owners in 2027",
-        "date": "2026-12-04",
-        "originalDate": "2026-12-03",
-        "sourceName": "London Daily News",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1B6bWh4cGctNXBQc2xta2ljd2htdkwyYndwUEtBZkRDTTJqRkJOVDNzZTFtWmNRbVJ0UGlydHRKcDBpb1VrS2pPVDNpNm03UUJub2dENkpabWt2UkE5WTktNERvTDI0MVUxVlI4emFqRGhkeGpaR0l2aWpiRjdzNV9wOTJtSk0wQ19sTmtKRmJCeHA1cmh4Wk9GWHgzbmZGR1NDVnkxeGt0MWtESy0zZzJNZ29ZX1RhbXc?oc=5",
+        "koTitle": "AI가 10명 중 9명의 전문가의 업무를 변화시켰습니다 – CWC 설문조사",
+        "enTitle": "AI has changed jobs of 9 in 10 professionals – CWC Poll",
+        "date": "2026-12-05",
+        "originalDate": "2026-12-04",
+        "sourceName": "Vanguard News",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemRrN0R4OFdnSGxid1dZcUs3WFlQYUREMGFPcXJsd00xZ2hNZHVERDh1c3ZULWhNTVVTTXBoWlA5SU5nSVFoS0plbUFpMmZuZWRKNWRGbFlVZllYZzk3NE1WU0Z2OHRWeVlBQzNJeGRnTEw3OFhhSzh0YVJzSmlFWWhPS040TFUzcS1MT0NSaGxuZHFT0gGaAUFVX3lxTE9ScXdJNHZsOWdqcnAyN0dtRmJva0dYTnB6WXJuYkE3Sjk5bEk3QUt6TGlwd3hvX1hmWHBra0lqN19lWlJEUy1GbU11dFpMcllwMmI4MzJROThhOS1YZWJHazVwRmVRdE96bEV5WXpXd3FZN3IzUU1sa1FXbWI3QTlqLVlTVzhVdTJOaUdmUDlFbUJJV19ZV1dBWlE?oc=5",
         "isRepublished": false,
         "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! 2027년 비즈니스 소유자를 위한 생산성 팁 8가지 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! AI가 10명 중 9명의 전문가의 업무를 변화시켰습니다 – CWC 설문조사 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,22 +51,22 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "[공간정보혁신]LX공간정보아카데미, AI 융합 생활밀착형 서비스 공개",
-        "enTitle": "[공간정보혁신]LX공간정보아카데미, AI 융합 생활밀착형 서비스 공개",
-        "date": "2026-12-04",
+        "koTitle": "과기정통부, AI 에이전트 장터 개방…여행 서비스도 출시",
+        "enTitle": "과기정통부, AI 에이전트 장터 개방…여행 서비스도 출시",
+        "date": "2026-12-05",
         "originalDate": "2026-12-04",
-        "sourceName": "전국뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zUzluVkhIX3FaamIweFZQSmNfcHRlV0NHOFo3dFR1cUdmNmVYZ2d4dHdsRTI5TDVfZHpFX3ZNMlNobW5uVnZZWEJDdWJvY0hqNGRmaGs1MFA1bjI2WXBJVWE3UWdvZlVibllRUGc5c04?oc=5",
+        "sourceName": "이데일리",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkMwTks2R19WV2oyRVdRdzNBWG8yZURRYkZrSmMwTkZlTmJBcDJVbzZEUGxlTG1PS2Z1b0p0QzdUeW1PRXRJM2JRalp3QlFfLTNhYkxnR1hSMTUtbVdqUDBoQWVqSERQbFk1MDlXNGNnekNRYU5tNmg1UzBoanRtQw?oc=5",
         "isRepublished": false,
         "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! [공간정보혁신]LX공간정보아카데미, AI 융합 생활밀착형 서비스 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 과기정통부, AI 에이전트 장터 개방…여행 서비스도 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
         "koTitle": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
         "enTitle": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "originalDate": "2026-12-04",
         "sourceName": "인공지능신문",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12OWV5SGljYkNUZEN4d19Wb2g1dnptX3A5d3dsblVKLVd2YlNrQ2YxRXNoYzEtcnpXcUhiMjFEVXhZU3hwUGFfQ1pCOWJQTWtCMkwzNlJGY1dWZ2ZjQlYxQWxJemljOGc?oc=5",
@@ -77,15 +77,15 @@ const generalTrendingData = [
     },
     {
         "rank": 3,
-        "koTitle": "국가AI전략위, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동",
-        "enTitle": "국가AI전략위, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동",
-        "date": "2026-12-04",
-        "originalDate": "2026-12-04",
-        "sourceName": "지디넷코리아",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5McDYxcEhadHF2VUhwX3g5ZjFhVHRiUEY4T1IyVC1PZ3BDMmhTNjNtd2pIWDBtM0tpTWVpYXA5MTFTaHIwUEI0U3VBdWF1WkpJMXFiVVp3?oc=5",
+        "koTitle": "'AI 부정행위, 자격 박탈 넘어 범죄수익 환수까지'…경실련 “교육평가 체계 전면 개편해야”",
+        "enTitle": "'AI 부정행위, 자격 박탈 넘어 범죄수익 환수까지'…경실련 “교육평가 체계 전면 개편해야”",
+        "date": "2026-12-05",
+        "originalDate": "2026-12-05",
+        "sourceName": "한국NGO신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3bktZWmhkdC1SU3RPcllBYVFRRnRuNWFka21Dd2xFQTE3THJfdVZCbWR0NmQyNmFlcHNYNnBTQ1EzNUFxNDEyeUdzZTd2Vnh6dGJmNzJHbDlNenYxVmFtZTBjelBNcWVs?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 국가AI전략위, AI 사업과 청년 취업 연계…'청년 도약 TF' 가동 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 'AI 부정행위, 자격 박탈 넘어 범죄수익 환수까지'…경실련 “교육평가 체계 전면 개편해야” 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
