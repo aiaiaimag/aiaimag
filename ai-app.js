@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-05
+ * 최신 업데이트: 2026-12-06
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "AI 활용 능력만으로는 영국 근로자들이 다가오는 고용 시장의 변화에 대비할 수 없을 수 있습니다.",
+        "koTitle": "AI 리터러시만으로는 영국 근로자를 다가오는 고용 시장의 변화에 대비시킬 수 없을 수 있습니다.",
         "enTitle": "AI literacy alone may not prepare UK workers for coming job market shifts",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "originalDate": "2026-12-04",
         "sourceName": "Phys.org",
         "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OTHhKaEhaMW5oSkppb0VlYkJ1RGFtZnJzZVVfcWYwcHdPczZQOEV3cmFmd2QtMEVXZ2hKRk1ONGI3T3VPRFk2QS1ldWlSclB5Y016ZDhNWDFfYkNQRndCeFhCcVgxdGJCOF9BY0x3?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "글로벌 AI 트렌드 체크! AI 활용 능력만으로는 영국 근로자들이 다가오는 고용 시장의 변화에 대비할 수 없을 수 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! AI 리터러시만으로는 영국 근로자를 다가오는 고용 시장의 변화에 대비시킬 수 없을 수 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
+        "koTitle": "2032년까지 8,900만 개의 새로운 일자리가 순증할 것으로 예상되지만, 기술 격차가 인력 전환을 위협: WEF",
+        "enTitle": "89 million net new jobs expected by 2032, but skills gap threatens workforce transition: WEF",
+        "date": "2026-12-06",
+        "originalDate": "2026-12-04",
+        "sourceName": "People Matters Global",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnNETGc1Zk5DUDE3Vm5ORHJUcDVHQUV1ZHlCVksyQ1JzVTFJV3RoY1JIY25ZUy1wRHJ2cktKdXJLUmgxdU9ZcnRIQ08zTWVaSk1uQWdGNHZZTWhIZnFySDloc1JIN2dNQ3Nrckhfb2lfMWViU1BXVlFvY1RRQS02bF9RdGdoN01PM2JEd2N6NXQ2U0p4SmtJVG1zSGRmNmFmX3RITGhlUy1TQ3ZVX1l6c2dnS0J1V0hqUVQzQXFXeFg3OHJKN2FPVTZzeTFxWE9Oa1ZqcnBBUUlvVGQ0Z3pWN1pTaTFQTG9CbExvWEZlWQ?oc=5",
+        "isRepublished": false,
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 8,900만 개의 새로운 일자리가 순증할 것으로 예상되지만, 기술 격차가 인력 전환을 위협: WEF 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+    },
+    {
+        "rank": 3,
         "koTitle": "불확실한 AI 일자리 증거 속에서 진로를 선택하는 젊은 호주인들",
         "enTitle": "Young Australians choose careers amid uncertain AI job evidence",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "originalDate": "2026-12-04",
         "sourceName": "Quasa.io",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeTFtOWlQUWZwc0lZRlJxMFRzWFRoTjZSMWJiU3Q5RzIzNVRhRFNuOWhMSDhOMUhrNk0zcWJkRE9YdWdoTnR3aTBEMkh1NVl0dmNlZ0xMRWxLRHZMdTZ5SmJVckNKYjlWWFFYZHN6eHVPcFBra21zUU9RTEI5RnJ3cDNINUptNzRWMWY5UXJxYnpUUW5fOUJNZXRHNklSUlJYOGVN?oc=5",
         "isRepublished": false,
-        "viralRate": "94%",
+        "viralRate": "92%",
         "analysis": "글로벌 AI 트렌드 체크! 불확실한 AI 일자리 증거 속에서 진로를 선택하는 젊은 호주인들 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
-    },
-    {
-        "rank": 3,
-        "koTitle": "AI가 10명 중 9명의 전문가의 업무를 변화시켰습니다 – CWC 설문조사",
-        "enTitle": "AI has changed jobs of 9 in 10 professionals – CWC Poll",
-        "date": "2026-12-05",
-        "originalDate": "2026-12-04",
-        "sourceName": "Vanguard News",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOemRrN0R4OFdnSGxid1dZcUs3WFlQYUREMGFPcXJsd00xZ2hNZHVERDh1c3ZULWhNTVVTTXBoWlA5SU5nSVFoS0plbUFpMmZuZWRKNWRGbFlVZllYZzk3NE1WU0Z2OHRWeVlBQzNJeGRnTEw3OFhhSzh0YVJzSmlFWWhPS040TFUzcS1MT0NSaGxuZHFT0gGaAUFVX3lxTE9ScXdJNHZsOWdqcnAyN0dtRmJva0dYTnB6WXJuYkE3Sjk5bEk3QUt6TGlwd3hvX1hmWHBra0lqN19lWlJEUy1GbU11dFpMcllwMmI4MzJROThhOS1YZWJHazVwRmVRdE96bEV5WXpXd3FZN3IzUU1sa1FXbWI3QTlqLVlTVzhVdTJOaUdmUDlFbUJJV19ZV1dBWlE?oc=5",
-        "isRepublished": false,
-        "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! AI가 10명 중 9명의 전문가의 업무를 변화시켰습니다 – CWC 설문조사 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "과기정통부, AI 에이전트 장터 개방…여행 서비스도 출시",
-        "enTitle": "과기정통부, AI 에이전트 장터 개방…여행 서비스도 출시",
-        "date": "2026-12-05",
-        "originalDate": "2026-12-04",
-        "sourceName": "이데일리",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkMwTks2R19WV2oyRVdRdzNBWG8yZURRYkZrSmMwTkZlTmJBcDJVbzZEUGxlTG1PS2Z1b0p0QzdUeW1PRXRJM2JRalp3QlFfLTNhYkxnR1hSMTUtbVdqUDBoQWVqSERQbFk1MDlXNGNnekNRYU5tNmg1UzBoanRtQw?oc=5",
+        "koTitle": "챗GPT·클로드에 밀린 국산 AI 앱…네카오도 전략 바꿨다",
+        "enTitle": "챗GPT·클로드에 밀린 국산 AI 앱…네카오도 전략 바꿨다",
+        "date": "2026-12-06",
+        "originalDate": "2026-12-05",
+        "sourceName": "뉴스1",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByVWlVUHp2ZmJYaHVaN1pyMWkyTk9QZjRJS2dxU0ZoVWZUaHhUSS1kU2lNVnVPaHZ3V3lOeUNLeUQ0bHFjNEZGTENvRnJnbXhWazJLcEs3WVFvVlhlYmppZnpxX1pwV1Js?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 과기정통부, AI 에이전트 장터 개방…여행 서비스도 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "99%",
+        "analysis": "2030을 위한 AI 실무 팁! 챗GPT·클로드에 밀린 국산 AI 앱…네카오도 전략 바꿨다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
-        "enTitle": "유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고",
-        "date": "2026-12-05",
-        "originalDate": "2026-12-04",
-        "sourceName": "인공지능신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12OWV5SGljYkNUZEN4d19Wb2g1dnptX3A5d3dsblVKLVd2YlNrQ2YxRXNoYzEtcnpXcUhiMjFEVXhZU3hwUGFfQ1pCOWJQTWtCMkwzNlJGY1dWZ2ZjQlYxQWxJemljOGc?oc=5",
+        "koTitle": "앤트로픽 클로드, 다른 AI 연구 방해했나?",
+        "enTitle": "앤트로픽 클로드, 다른 AI 연구 방해했나?",
+        "date": "2026-12-06",
+        "originalDate": "2026-12-05",
+        "sourceName": "더구루",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MTTFsMTY0b3BydXBWWU1yZjNSMjg0Z2FHRG5fR3U1NUxRZ0FfWnJqSFF6bnpnaUVqdjRDN0JyYUY0TmJCM000NTRZeWNjYkFOX2hzOFBsLW1sUmRqM3RwLW1OSQ?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 유럽 은행 99%가 인공지능 쓴다…유럽은행감독청, 특정 AI 기술 공급업체 의존에 경고 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽 클로드, 다른 AI 연구 방해했나? 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "'AI 부정행위, 자격 박탈 넘어 범죄수익 환수까지'…경실련 “교육평가 체계 전면 개편해야”",
-        "enTitle": "'AI 부정행위, 자격 박탈 넘어 범죄수익 환수까지'…경실련 “교육평가 체계 전면 개편해야”",
-        "date": "2026-12-05",
-        "originalDate": "2026-12-05",
-        "sourceName": "한국NGO신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3bktZWmhkdC1SU3RPcllBYVFRRnRuNWFka21Dd2xFQTE3THJfdVZCbWR0NmQyNmFlcHNYNnBTQ1EzNUFxNDEyeUdzZTd2Vnh6dGJmNzJHbDlNenYxVmFtZTBjelBNcWVs?oc=5",
+        "koTitle": "AI 확산에 좁아지는 취업문…대기업 절반 \"청년·신입 채용 줄 것\"",
+        "enTitle": "AI 확산에 좁아지는 취업문…대기업 절반 \"청년·신입 채용 줄 것\"",
+        "date": "2026-12-06",
+        "originalDate": "2026-12-06",
+        "sourceName": "머니투데이",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PenVmeFh4RnI2OWVYamNPMTNqOTNHeG00NllUZTRqRHJaamFoVzN2R0tuazFoRjdfUjV2WUhLdEV1MnBGMHl4bU9fTTF1Uk9zZkJMbEpsdzZFMUVqcTdKVzBXRmxuR2FZTEE0RdIBckFVX3lxTE1jdXo1N0hKS05PdzFyZzlWcmVja1BENE1jd0JQNGhKWUtvMy11U3lQYlZwU3g5QUpNMEJsS1pZNDY4M2Z6c0ZBb2YwLTdpZ3FpU0lHeUl1ODBrTl84REVPWGNBeFRBR1Y3TXF1WUMwRWdMUQ?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 'AI 부정행위, 자격 박탈 넘어 범죄수익 환수까지'…경실련 “교육평가 체계 전면 개편해야” 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! AI 확산에 좁아지는 취업문…대기업 절반 \"청년·신입 채용 줄 것\" 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
