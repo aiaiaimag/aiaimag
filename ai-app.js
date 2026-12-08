@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-07
+ * 최신 업데이트: 2026-12-08
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "AI는 1,900만 개의 일자리를 창출할 것이지만, 누가 뒤처질까요?",
-        "enTitle": "AI will create 19 million jobs, but who will be left behind?",
-        "date": "2026-12-07",
+        "koTitle": "일의 미래: 인간의 강점",
+        "enTitle": "The future of work: The human advantage",
+        "date": "2026-12-08",
         "originalDate": "2026-12-07",
-        "sourceName": "Vietnam.vn",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHp6eWJYNWpnUnMwVy1tU1VlVTV2YWYtMEpsQzQtSFJTOEljTm1HRmNuQ1JuMDItZzJuNEVBLWxvbE10eXNxMmNyNjBGajRjNDVtc0l0ZTRFRnlJa0RhT1JLWDZETDNtOEpYNDJ1VmNVSllMNUxkVXYwZE9oeTRCOW5fZllmdUJUN3YzVjJQbw?oc=5",
+        "sourceName": "Harvard Kennedy School",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVZjZIZy05NlkxcGt4eG1OMGFBOXFySERFMVdpdDRzbjBBUlVvLTZRQjJNTE5IMmJNMmRNYWtoUUVBY2ZRTkFwbnB4T0k5Y0kzOWV6dlFzN2NPNkY0aXhKbmhMQkdWenZTTm5FcVY2TUdDVHI5TUxKc3RGWHpsZw?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! AI는 1,900만 개의 일자리를 창출할 것이지만, 누가 뒤처질까요? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! 일의 미래: 인간의 강점 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "AI 활용 능력만으로는 영국 근로자들이 다가오는 고용 시장의 변화에 대비할 수 없을 수 있습니다.",
-        "enTitle": "AI literacy alone may not prepare UK workers for coming job market shifts",
-        "date": "2026-12-07",
-        "originalDate": "2026-12-04",
-        "sourceName": "Phys.org",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OTHhKaEhaMW5oSkppb0VlYkJ1RGFtZnJzZVVfcWYwcHdPczZQOEV3cmFmd2QtMEVXZ2hKRk1ONGI3T3VPRFk2QS1ldWlSclB5Y016ZDhNWDFfYkNQRndCeFhCcVgxdGJCOF9BY0x3?oc=5",
+        "koTitle": "AI를 넘어: 일의 미래를 형성하는 인간의 기술",
+        "enTitle": "Beyond AI: The human skills shaping the future of work",
+        "date": "2026-12-08",
+        "originalDate": "2026-12-07",
+        "sourceName": "The Business Journals",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZVFZUHZYdlpHNUpwaE53QWJCTW45X24wejMtWFNuYzJ2WENqRXFTd3ZYVE9rTFJ3T3lmUE9EVVJtY1BRTmltV1RrVzZ1VHFLc2tnYkdxU3Y5UVZpUmdiSFZfWlpMUkdrOEh2UXhjU0dBenhTbXowUF9HdHNLS0ppLTVVSXJFNDhBdWZnbXJRMG5id05UX2tsYUp0MWVVeDd2bU9uSQ?oc=5",
         "isRepublished": false,
-        "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! AI 활용 능력만으로는 영국 근로자들이 다가오는 고용 시장의 변화에 대비할 수 없을 수 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "93%",
+        "analysis": "글로벌 AI 트렌드 체크! AI를 넘어: 일의 미래를 형성하는 인간의 기술 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "2032년까지 8,900만 개의 신규 일자리(순)가 창출될 것으로 예상되지만, 기술 격차가 인력 전환을 위협: WEF",
-        "enTitle": "89 million net new jobs expected by 2032, but skills gap threatens workforce transition: WEF",
-        "date": "2026-12-07",
-        "originalDate": "2026-12-04",
-        "sourceName": "People Matters Global",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVnNETGc1Zk5DUDE3Vm5ORHJUcDVHQUV1ZHlCVksyQ1JzVTFJV3RoY1JIY25ZUy1wRHJ2cktKdXJLUmgxdU9ZcnRIQ08zTWVaSk1uQWdGNHZZTWhIZnFySDloc1JIN2dNQ3Nrckhfb2lfMWViU1BXVlFvY1RRQS02bF9RdGdoN01PM2JEd2N6NXQ2U0p4SmtJVG1zSGRmNmFmX3RITGhlUy1TQ3ZVX1l6c2dnS0J1V0hqUVQzQXFXeFg3OHJKN2FPVTZzeTFxWE9Oa1ZqcnBBUUlvVGQ0Z3pWN1pTaTFQTG9CbExvWEZlWQ?oc=5",
+        "koTitle": "WEF 2027년 일자리의 미래: AI, 순일자리 및 교육 격차",
+        "enTitle": "WEF Future of Jobs 2027: AI, net jobs and the training gap",
+        "date": "2026-12-08",
+        "originalDate": "2026-12-07",
+        "sourceName": "businessnewssouthafrica.co.za",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTZaNTl3Z3RMTTZseE5mYzYwckhseDdZNXNoMW1NZkFFd2pITzVtNWllUU5wbUpFNzNzT3BvZXF0b1p4dTZLTzFHZFNvclNSNE00dWhfZlVvM1ZBTEdIcENJMFV0SkhtNWZ3VV9CMjBpRUZRV2FVMDZac3ppc2R3V05wMWU2TjRIemMyZjVSeVE1bm1GNXJPODZza0RKMHdhNVFhZ0pzNHJiZlBsZVV0ZjdzaW42VVBSY01FUGN6bFVWdWZY?oc=5",
         "isRepublished": false,
         "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 8,900만 개의 신규 일자리(순)가 창출될 것으로 예상되지만, 기술 격차가 인력 전환을 위협: WEF 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! WEF 2027년 일자리의 미래: AI, 순일자리 및 교육 격차 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "구글, 제미나이 실시간 통역 개선하고 암 연구·의료 AI 모델 공개",
-        "enTitle": "구글, 제미나이 실시간 통역 개선하고 암 연구·의료 AI 모델 공개",
-        "date": "2026-12-07",
-        "originalDate": "2026-12-06",
-        "sourceName": "테크월드",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53TFRyUlJKNldIVmtCMURES3JpOXNnemhtVmhoajVDejAyVGo5UTZxZ3EyZUc2NzdnRHhvemFlSk5DYlhkaXFlUUxQajB5RFJwWS1JYkpzMnRpUkVSZl9FdTFRdlhBaDNy?oc=5",
+        "koTitle": "[AI 트렌드] 국내 보안의 다음 과제...클로드 암호 연구가 던진 ‘전환과 검증’",
+        "enTitle": "[AI 트렌드] 국내 보안의 다음 과제...클로드 암호 연구가 던진 ‘전환과 검증’",
+        "date": "2026-12-08",
+        "originalDate": "2026-12-07",
+        "sourceName": "AI라이프경제",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DdVQ2Y21kdWdLNVR1NDZRNTdDN2w0SnZXWkVoRjBoQzNxZkFxVERMZnY3ZlBPMmpuOFh0aUpjbUpiNUhRNjJZQzRXZG8tR3dKc3hYeUFGZE5mUlF1YjZ0TEZJWDZMcE9jbzlV0gFvQVVfeXFMTm1RcnNnTDRxaU8zb05wbFprY3hobEs3OE8wWlpvbXoySzY3bEJfYm1UNVQwV2FVQm9ySHg2ejI1TEdBTjRiQm5ERlE1dUJ4V3Y0c0NrTElZbmZSQW9hbUpZVm51TENPRE5JTWg1WjJn?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 구글, 제미나이 실시간 통역 개선하고 암 연구·의료 AI 모델 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! [AI 트렌드] 국내 보안의 다음 과제...클로드 암호 연구가 던진 ‘전환과 검증’ 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "\"AI 트렌드 한눈에\" KB운용, '미리보는 CES2027 관전지도' 공개",
-        "enTitle": "\"AI 트렌드 한눈에\" KB운용, '미리보는 CES2027 관전지도' 공개",
-        "date": "2026-12-07",
-        "originalDate": "2026-12-07",
+        "koTitle": "카카오뱅크, AI가 지출관리 돕는 'AI 소비분석' 서비스 출시",
+        "enTitle": "카카오뱅크, AI가 지출관리 돕는 'AI 소비분석' 서비스 출시",
+        "date": "2026-12-08",
+        "originalDate": "2026-12-08",
         "sourceName": "연합뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PdG9xdC0wdlBfXzIwQ2d4YlZ6ZGFTcHNXQ3BWS1piWk15UlEzOWZ3R2YydktDTDl2SnFqY2xVc0xFZkdud0dXQ2J6WDh2TU12a1VVTE1xallyM03SAWBBVV95cUxPdWhOVFprbDlqZW50eElBU3I3alloSTZfR3UzdmJzTDFBZkZZc0VzSVJTekhVWDRidnNrWnk2MTRmWDJKWXFzeGg4amhRUXZ6aE9jTzczRnpmSVJoZzRLY2w?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VWG5rd3NYYnBtTTlpMV96NV9nTVlpUXFPUEV2V196T1BidlZ6V0tvcnkyUDktTWNDZXZ0WklNM2tJQjZoNURhQTJ5SEp0VlJLRThPbTdMNml1YnfSAWBBVV95cUxOUV9MUW5GWFR5aEUtNm9tbHh5OUM5UHo0VmRRR2F4aklNZ0pfRlV4ZUh3RG8zRjJCX0hydEVhd05lcWotZHI4emZ1WThsNkpJOUNSWXF4b1NLZmx3YThaSEM?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! \"AI 트렌드 한눈에\" KB운용, '미리보는 CES2027 관전지도' 공개 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 카카오뱅크, AI가 지출관리 돕는 'AI 소비분석' 서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "LG유플러스, AI 개발·배포 체계 혁신…서비스 출시 속도 높인다",
-        "enTitle": "LG유플러스, AI 개발·배포 체계 혁신…서비스 출시 속도 높인다",
-        "date": "2026-12-07",
-        "originalDate": "2026-12-07",
-        "sourceName": "워크투데이",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGek9pVkk3MDVFck9DN2VHblczLUJzQlJTSm4xRHlJdTFrVlFEQlZvVlNKTWQ3YWp4VzZwWDRRc0dSbG9pemg2RFlZMEY2Mmt2UHh2YnBJeXRHZzl1QmRqSUpXbWkzbU5LaHFFRA?oc=5",
+        "koTitle": "KT, 신규 디지털 통신 브랜드 '냅냅' 앱 출시···엔비디아와 AI 기반 6G 핵심 기술 개발",
+        "enTitle": "KT, 신규 디지털 통신 브랜드 '냅냅' 앱 출시···엔비디아와 AI 기반 6G 핵심 기술 개발",
+        "date": "2026-12-08",
+        "originalDate": "2026-12-08",
+        "sourceName": "한국NGO신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XaVhHOWxlN25uNWV1a21EV2IzajQ5WFZzajBYYmpibF9Sd2twamtPbUZ0aTZTUi1CY3o0bFJLdTFoWWtCN21MMWVSTS13MVdadlRMWXV6REZyZ2Z4YnpoSXJxdHhzNXZr?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! LG유플러스, AI 개발·배포 체계 혁신…서비스 출시 속도 높인다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! KT, 신규 디지털 통신 브랜드 '냅냅' 앱 출시···엔비디아와 AI 기반 6G 핵심 기술 개발 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
