@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-09
+ * 최신 업데이트: 2026-12-10
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "교육대학원, AI, 진로 교육 및 미래의 일자리에 관한 심포지엄 개최",
-        "enTitle": "School of Education Hosts Symposium on AI, Career Education and the Future of Work",
-        "date": "2026-12-09",
-        "originalDate": "2026-12-08",
-        "sourceName": "Trinity College Dublin",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN0tFR25zbkFtbm5IaU5rMXpjbUg3TjhVOWZ1dlFLRTNIM1plSWRLdGxaZXpaUGxfLUlJN2FSR2xQQ251UE1RdFcwTS1FSzVmUGNXNmE2enpjWTl0cjgzVVBibHBGc2Q5YkJkVjdaeTk2RU1QQ0x2U2hwb1hTdXR4MXFoX2QzdUpWTlpVQkIxTTNvWWRoMkE?oc=5",
+        "koTitle": "최고의 경제학자이자 미래학자인 제이슨 쉥커(Jason Schenker)의 '로봇을 위한 일자리'가 아마존 베스트셀러 1위에 올랐습니다.",
+        "enTitle": "Top-Ranked Economist and Futurist Jason Schenker’s Jobs for Robots Becomes a #1 Amazon Bestseller",
+        "date": "2026-12-10",
+        "originalDate": "2026-12-10",
+        "sourceName": "The Detroit News",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeWF3Z01uWWhZa05sN3I1OEh0X1dCc2tlMlE2MFJmQ3BZMHNoa3NvRlJNYzdhVnpCeHE0UHZ0UGkxRE9xSGZIb1dXQnYtTmgxNUU0ZHBXNjVFZmlKeDNrb0dUU0JmR2cwQm5ldE9UaVZSZFcxWmxhTXlLWlZscEZ4TTFEWEh3N1d0RUR3MTBfV2wza1dCd2kyc201aUo0NXNBYlh4aVFmQnluVldrUmNybmdZMWpBelRTX3FzeE1XdFVBcmFYQjZYZ2lsYms2QVpRRU40ME9BOUNfY0dNSXI2d3dGVnUxdw?oc=5",
         "isRepublished": false,
-        "viralRate": "96%",
-        "analysis": "글로벌 AI 트렌드 체크! 교육대학원, AI, 진로 교육 및 미래의 일자리에 관한 심포지엄 개최 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "99%",
+        "analysis": "글로벌 AI 트렌드 체크! 최고의 경제학자이자 미래학자인 제이슨 쉥커(Jason Schenker)의 '로봇을 위한 일자리'가 아마존 베스트셀러 1위에 올랐습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "미래의 업무 환경에는 새로운 인재 전략이 필요합니다",
-        "enTitle": "The Future Of Work Demands A New Talent Strategy",
-        "date": "2026-12-09",
-        "originalDate": "2026-12-08",
-        "sourceName": "Forbes",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0pLOENTUXplMl92Y2tyVDNsQjkweEhrY3VESVY5N2JnNU9PcE1wMHl3ejBtRHl2OGM4RUNfbXY1RkhkekZpRXlmUEJuWkRZTDJSUGYxMkFXako5VmtGWTNsRlFmU0J5RUJQYUNOMTNQM21HandnTS1IVDhPb21wSVRqVThEck84THJVeUdvbXRRS0h3Z3VEUkZlRlVyLUxwMTQwNGtwYU5Ydw?oc=5",
+        "koTitle": "OECD, AI 관련 일자리 감소로 인해 경력 초기의 근로자가 가장 큰 타격을 받고 향후 인재 파이프라인에 대한 우려가 커지고 있다고 밝혀",
+        "enTitle": "AI-Related Job Cuts Hit Early-Career Workers Hardest, Raising Concerns Over Future Talent Pipelines, OECD Finds",
+        "date": "2026-12-10",
+        "originalDate": "2026-12-09",
+        "sourceName": "Fair Play Talks",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdlpDMC13aVBKS0kyaXlGX1BBLWtzZUR3QkZCYzkwQVVUSVJYZTVSVG1kVHF6RXlPTVNNSXY3M3NUSzJocW1wMmVsaFFjUGlhWTVVUldfZV9CR0dfRldWbXdvS1JYWTA4Sjh4OUdFRFJaMVBET1V2ZVc4SEZjOW42dl9yN3puZlJudFd5UXpGYWxQaXJFOXFjMndmaDgyWV9rc2h6QXlrVFBNT3VDMTVZSVJqbWVkSjVCMHlIa2RscXNZc0VvdFpyOU9xZjB2eVY1TFptUlF6eTkzalB6WGJycHppSG5DQQ?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! 미래의 업무 환경에는 새로운 인재 전략이 필요합니다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "97%",
+        "analysis": "글로벌 AI 트렌드 체크! OECD, AI 관련 일자리 감소로 인해 경력 초기의 근로자가 가장 큰 타격을 받고 향후 인재 파이프라인에 대한 우려가 커지고 있다고 밝혀 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "미래 일자리에 필수적인 AI 스킬. 고용주의 63%가 스킬 격차를 디지털 전환의 주요 장애물로 꼽음",
-        "enTitle": "AI skills crucial for future jobs; 63% of employers cite skills gaps as major barriers to transformation",
-        "date": "2026-12-09",
-        "originalDate": "2026-12-08",
-        "sourceName": "The Times of India",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZjlwdnYzdm9HNXN1a1FCZ2FkSFlTLUV3OS1LYzJrQU9uNGc4VDJhZlJtcFZLbUlJc240WlM2TjhjeDY4VHpkTDhuTHhnbG1NREdBcnBOWEhHaGpZQWN5RXhNWXRyNmtKRl9ZU2E4WmRDaTNnWGFTWU1YY0M1OXFVSWxuX2RkcTdjN1p3Z2JOZEJ4eEMzNUlUVmdla3pBZ3lDOVNJV1IyNWxCdXpTbW84QVR2T0Y3REZxMURsdzFxNmdiZkpMZnFIdHFNMmhMTGFDV2JPUnUzUUx2eHRYSVhjeUZlSTRlbm5fNnJTR1FNQjU3UlZNR1B0RkwtWU52ZENCWkJ3NFl5UTg5NVHSAZACQVVfeXFMT2ozUXF5ZXVMNVNXa21NWU5nVnJFWkpUa1BlaVFZeldwZkxwdDhFV1hrYWl1YlFwSzdDWXV6UDdfLXNxMkZsMUxRbTRIV2Y5M3RhR2tXaGNiRVZYRS1BZXRndGpmOWRTT3ZrNGQ0clFkcWpzVEsxT182b01Va01veGxuS0cwTW82eGcyUWEtT0Z4cktINGRGZ0doUmJRUmtjTzF3cjFxX09ZV1pCSFFHbFJqdURVQk1JZFVfT0Q4SGdXa2JuQVpTZjJZOWR3WmNpLXhHZ040QVN6enNOaGUyOEhLQ2Rsc2dud2Uxd3FqeHhMbUNVXzJyaGFsUWhJUThRdlFyMmx3WmxnSnJleHJyYUk?oc=5",
+        "koTitle": "트리니티 심포지엄, AI, 진로 교육 및 일자리의 미래 탐구",
+        "enTitle": "Trinity symposium explores AI, career education and the future of work",
+        "date": "2026-12-10",
+        "originalDate": "2026-12-09",
+        "sourceName": "Trinity College Dublin",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeE1MUjJJejh2OUxoSlhBQVZ3bEg1aEROeGkzc3YxbEpvYjMwUmN4SjVEeEVUQm5GR1R1bmcyeEhDZnZwZGlOVXZZUUVkSTMtQWtVV3I4SXZxUWMteU84N0dxeTdjZmphWWo2Z2xDQW1tcEpZMHdQeWktOFRlOFFWTC02X3BCb2I1TGFPdkQtbUVuQkdlZ21ZSlJNZl85YkV5MDFmb2h1TjJMZTRra19KNQ?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 미래 일자리에 필수적인 AI 스킬. 고용주의 63%가 스킬 격차를 디지털 전환의 주요 장애물로 꼽음 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! 트리니티 심포지엄, AI, 진로 교육 및 일자리의 미래 탐구 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "[IT라운지] '같이가치 연말 선물함'·미브 'AI 취업사진 무료'·'아기상어 게임' 출시·'사외연애 송년회",
-        "enTitle": "[IT라운지] '같이가치 연말 선물함'·미브 'AI 취업사진 무료'·'아기상어 게임' 출시·'사외연애 송년회",
-        "date": "2026-12-09",
+        "koTitle": "전국민 무료 인공지능 서비스 ‘모두의 AI’ 14일 첫 공개한다",
+        "enTitle": "전국민 무료 인공지능 서비스 ‘모두의 AI’ 14일 첫 공개한다",
+        "date": "2026-12-10",
         "originalDate": "2026-12-09",
-        "sourceName": "뉴스웍스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CU3FQNlpnZGhLZDhzX1hOeVNmY2ZqNjROT2JxcW1KXzlGZTN1RDNXU21KT3BVSC02Nm13MTJ3N1RoOVlxZmZyZUpkVkVBVlh2amFOanFaaHhlb0hWMlVEUVZJczI4UVJDR19PZGVvSdIBc0FVX3lxTE1WVkxCTmdBM3J6eTc2QjVqVURGYlV0eTQ3dDdJTEFOQWlKN3VmVlNxM0E4QVctVjdmUUJ6a0kweGFrRi1rT2ZHcV93eVRkLUxBNEJEWGtNM0ZCZ0lteDA0WHhuaHA0VDBISXhwWjBGRTJOa00?oc=5",
+        "sourceName": "중앙일보",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kbkZpQTFkVF9Rb2FSMmYtY0xsX0dMS0daY051WFZsWjhmWldVcklwM3l3UW1TSVNnMXNWcElnTWpjdjNYRXlpTDVmTFQxX0lGb0ZITXNB?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! [IT라운지] '같이가치 연말 선물함'·미브 'AI 취업사진 무료'·'아기상어 게임' 출시·'사외연애 송년회 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 전국민 무료 인공지능 서비스 ‘모두의 AI’ 14일 첫 공개한다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "아이즈비전, AI 중고폰 공정가 인증 플랫폼 '써클' 베타 서비스 출시",
-        "enTitle": "아이즈비전, AI 중고폰 공정가 인증 플랫폼 '써클' 베타 서비스 출시",
-        "date": "2026-12-09",
-        "originalDate": "2026-12-09",
-        "sourceName": "머니투데이",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EWV9XV3JtMElNcWE2WmhBQW1rdktNckxxbjJIaFRoSno2STN1MTNIbzJJMEdyRjhPT05QOHhfMmgyd2VDM1ZfcWs0NldYRWh4TU5wME9lWU5hQUY2ck52YjBqNzdoOHF30gFuQVVfeXFMT1JCdndtR1UzWDFubVdXeHBUN21MRGtHcjFtc0pFSnYzYUJXQVc2TTZNai1pcng5QWNMWDN5WWVHb1hBamJkTFd4TnZ5TUlTU2hHQVFENVA3WGJJejNSVnBVSWZuRDhDdjhpQWEyYlE?oc=5",
+        "koTitle": "앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용",
+        "enTitle": "앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용",
+        "date": "2026-12-10",
+        "originalDate": "2026-12-10",
+        "sourceName": "AI타임스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HWFVqNHF4WWFCQkxhMXN2alBFaHNTY3F1ZGFDcHctRDhJTXl0YnlfMXhiVDhDempsdnlRcW02NHdleFFiME5QZ05rSGc5NmtSSk1CcnpzRWpSSUtFTDBzTkJBTDNET2tSRlE?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 아이즈비전, AI 중고폰 공정가 인증 플랫폼 '써클' 베타 서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽, 클로드에 업무 도구 공유 기능…동료가 만든 앱 수정·재사용 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "AI 비서 他서비스 접근 어디까지 가능할까...‘모두의 AI’ 출시 앞두고 논란 가열",
-        "enTitle": "AI 비서 他서비스 접근 어디까지 가능할까...‘모두의 AI’ 출시 앞두고 논란 가열",
-        "date": "2026-12-09",
-        "originalDate": "2026-12-08",
-        "sourceName": "조선일보",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGhvUGM5QlEtajlLc0h4eUdhNXI0eHlRTHBzdm55cFlkQWg5WUlSOTlFenZsUkNFQUVkLTloR0ZJMGdwNTZyWnVjQmNxZHZobTlNTXR4VUxkVGFiVFNRUzIxTktQYWc0ZVJrSWgtWFlFYzY4WEJ1N3NZTURtYXBucXZVWQ?oc=5",
+        "koTitle": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
+        "enTitle": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
+        "date": "2026-12-10",
+        "originalDate": "2026-12-10",
+        "sourceName": "AI타임스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPR2NNNjJ4LTNkM0dtd3RVRkMtMXg5Ylh5VDRtT096LWFSX3B0aVF0RnVUTE1UUEV0alFnNWpnbXA2TzB0SHhmaFFJTHd6d2h5Qm9YcnplUHRmbHVucGd1TkJ6eHNMSmRMb1E?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! AI 비서 他서비스 접근 어디까지 가능할까...‘모두의 AI’ 출시 앞두고 논란 가열 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
