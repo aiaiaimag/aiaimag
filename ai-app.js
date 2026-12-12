@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-11
+ * 최신 업데이트: 2026-12-12
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "AI가 호주의 고용 시장을 변화시키고 있습니다. 여섯 개의 차트로 증명합니다.",
-        "enTitle": "AI is reshaping Australia’s job market. Here’s proof in six charts",
-        "date": "2026-12-11",
-        "originalDate": "2026-12-10",
-        "sourceName": "AFR",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMy14TUNMcHJQRFhWTU9hTEtZc3R5UGFjc0JGemZkdng2WDluVUl4MGVSLUdsbEp3LS03TGpkd1c1XzNFRDVjemFZdnEtdVFsblB6bnBzdE40QVNIRjJzNkVWMGdWTFFTQldja1g1U25MNkhyTzV5bHFnZmpGdXBZRWNSeEhrU1pCakQtcG9SNVdqNEhQbmplRi1IMnA5a3hHSUFlMWdzWklMcEFGVVJWVnVKQ1p2WTg?oc=5",
+        "koTitle": "일자리는 늘어나지만, 누가 그 일자리를 얻을까요? WEF 2027년 일자리의 미래 보고서가 밝히는 내용",
+        "enTitle": "More jobs, but who gets them? What the WEF 2027 Future of Jobs Report reveals",
+        "date": "2026-12-12",
+        "originalDate": "2026-12-12",
+        "sourceName": "Firstpost",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHBhQTd3UFpyRlVBM24tMENEcHpEcHhiMlhfd1ExbmZlNE4zQVNsSDhMaHFCa3JrT3IzdGNtcU5Ga2s5U1VWN1UzdVJOU1BIUXphd2ZBS0lLb25IRDRiNVVlbU5aaDRiWlMyREVmWkVEYmEyQ18wd3RrRkRkX3pkZWY3dXYxN2hfU2FlWnZoV1R1c09LbDFoUnAyaEFrU2xWVnVSNmRKaEJQV1VpcDNzS0JQU2hMUE1icE5zZnk5LXrSAcYBQVVfeXFMUF9NdTdKRnZKUHZyZ0d5NVR5TDRXQWt4MzdlRnZWd3pfZzd3bS1iTTJ4cXFZQklHTElIdjFkRnhBckJnT0pJMmxnZ0JqNHpBOW04VG5SVWIxYTZNRTlRcmthWGI4ODRvUlFuRGdZS2ZmaDFuSndkSWd6clpYOFBtQm1VVEpPNEx5RHRSMXlLbVVxVDJkSl9rZVV5Mjc3WWtuUXIxNDc5TC0yRlUwMU1ZakY1bDRhV2hqR1ZmZVBLbzFaeVJ4ZWFR?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! AI가 호주의 고용 시장을 변화시키고 있습니다. 여섯 개의 차트로 증명합니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "96%",
+        "analysis": "글로벌 AI 트렌드 체크! 일자리는 늘어나지만, 누가 그 일자리를 얻을까요? WEF 2027년 일자리의 미래 보고서가 밝히는 내용 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "트리니티 심포지엄, AI, 진로 교육 및 일자리의 미래 탐구",
-        "enTitle": "Trinity symposium explores AI, career education and the future of work",
-        "date": "2026-12-11",
-        "originalDate": "2026-12-09",
-        "sourceName": "Trinity College Dublin",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeE1MUjJJejh2OUxoSlhBQVZ3bEg1aEROeGkzc3YxbEpvYjMwUmN4SjVEeEVUQm5GR1R1bmcyeEhDZnZwZGlOVXZZUUVkSTMtQWtVV3I4SXZxUWMteU84N0dxeTdjZmphWWo2Z2xDQW1tcEpZMHdQeWktOFRlOFFWTC02X3BCb2I1TGFPdkQtbUVuQkdlZ21ZSlJNZl85YkV5MDFmb2h1TjJMZTRra19KNQ?oc=5",
+        "koTitle": "글로벌 구조조정: AI가 일의 미래를 재편하는 가운데 2027년 일자리의 미래는 어떤 모습일까요? | 스포트라이트",
+        "enTitle": "Global Layoffs: What Future of Jobs Will Look Like in 2027 as AI Reshapes Future of Work | Spotlight",
+        "date": "2026-12-12",
+        "originalDate": "2026-12-11",
+        "sourceName": "Firstpost",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaUtlM3ZmRGJYTDV6YVM3M1E2TEhTTDlSY2tPTmhnQzlNYmdlbW96SnlyTDFHYi1iNGJBUTBweVVaTlYybVpkcnNsTFBSZVFKemROQ3BEMktsd3VFUXU5aVpuMTZaeVl1SXphWjVJTlBRXzUzX1BEVnZoY1RNR0lnRGdEd3ZSVzdONjhKLWp3UTFXaTQ5V2RhVUgwdHVwOHloTWNoV0hpRjZCVUVYRG4wRE1sbDFXLUNvczF6Q2xUbWJINmpVczctbUlwRHVYZVVCM3hxT1BNMXA1eGYtQXFBcjA0Vlc5d9IB6wFBVV95cUxPU2VVbUN1NG5JX0VtbzV2UWYxQkk0dElRRlh4OFpEZndDRE43YXpyZkQ1YjgwM0R2TU5FeXB2TjJEWWh2M1VpLWxhMnFOMExvOENGS0NkWXhFWkgzaWNmVGd6MzN0aUROb2xQQ1Q3dU80RWdPS0JZZnhCc25peE45QWRweXAwSlE5ai1Yb3VuMlVOWFRtSGt2XzNMYTgyeUg1YmpsRWVlSkk1aGFPZ2VGR19xcjRGR0NnZVlYMnRWeV9qTkpDTkFQa3BjN0ozc1F4aDhSZllzUUNSanVQSlRaN01HX1pMWERJNkg0?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 트리니티 심포지엄, AI, 진로 교육 및 일자리의 미래 탐구 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! 글로벌 구조조정: AI가 일의 미래를 재편하는 가운데 2027년 일자리의 미래는 어떤 모습일까요? | 스포트라이트 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "AI는 초급 수준의 업무를 수행할 수 있지만, 직원들을 미래의 전문가로 양성할 수 있을까요?",
-        "enTitle": "AI may do entry-level work, but can it train employees to become tomorrow's experts?",
-        "date": "2026-12-11",
-        "originalDate": "2026-12-10",
-        "sourceName": "India Today",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdU02UnVPbjVSNEY5VVN3SDJCQmxpUFl4YjFBYkRDLUZIcks3U1hHbWctRExuRTZqdEg5enpid2pZdEpGSE84NzFNU0N6NXRiS1lEV21oWUZqWlNLYmtlYUd1SVIxcW9sVnlscUhYaDAxNWZsTHFLMzJXWGgtNGpJbjNNRnF6bEtILUl1OEpTUGJqS3o2S292YVZGaDN6c09vSGdLYmZmVExjSGNrQmdzV0pVU05HSEpUZTBzblpYZ0lJeThTNm9MQnJLMWNDVlBwb1VCbEVoaWkzN0ZwMUtIVkRWZTBrak9KYkZhMm5jckFTRUpKSktzeNIB_gFBVV95cUxQNFc4Si1KTXZhclFjVjRib0xMR0dQRjE3VlRaR0hhX0J0ellVcmo1aUt2WkdJV2JpOExxOHN1QWNZbXRIZVN3VktIQlJ0aFFhbWZabFBfQWQ3N1lsRVhyUk9PbW9RZV9IRnd2emNKXy1RMnRzZXBud19PZTE5WUZmYmxHcnhmck5ySVgtR3Vqa2ozZGlHZm9xVkwyczVjaXNuZlo1UnpIa0RqX21kS2w5NVl0UHFfQjFYN2ZCOTgyVnZyLWg2b2JzVV9Qamk4SEVFemFhT3VtN3BwOXl5MnVOUDlTcGFlWnJGLUJOaWJsblpmeTNMZmdVR3NqaGxuZw?oc=5",
+        "koTitle": "‘주니어는 어떻게 시니어가 될까요?’: Zerodha CTO 카일라시 나드(Kailash Nadh), AI, 일자리 및 소프트웨어의 미래에 대해 이야기하다",
+        "enTitle": "‘How will juniors become seniors?’: Zerodha CTO Kailash Nadh on AI, jobs and the future of software",
+        "date": "2026-12-12",
+        "originalDate": "2026-12-12",
+        "sourceName": "Moneycontrol.com",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcTJwZE0tTnhCZ0pidHBkTDA2bDlwLUtfbjE0alM4MVBqRVJzcXFjRWZKYnFTNDZlTlAtM0lDLXpFUVh4WnpaX2ZhbWJkWVVOdkk3VVFJZkFHZVMyWjA3by1wMkh2dTRqeXpjMEJVNXhLNWV5M1VsYlFFY055YVlQdG90OHFGSmNOREFsWkdHMExoUlpjOWZPUjhfWGhFUDZDc0d0YnRPUzFxUDE3My00MFNpeU40UUhLZ0lLM2N1eFVuazZ0b096YjVVXzBDWWN2YXoyd3pNOGdEN1NIcWdEOThqRXU1V09KNVI4Z9IB8gFBVV95cUxNZkZubzB4YlBrSUVMNW1abloydXBBN3doNEVqTnEwVXhJQkpvakFaYUE2Yy1SUHIyMHhnaXdTT1JOR3hkbVM4dlNPUXktbFVxRWhtQXlneUFMb0YtU1AweHdfUDlvVmlOek1NNFlJdVl5NS1IUlBnTGwyM2d3bjJsYjdFVkhpal9weGhyMURGLTZGRWVmUnNBV3FOd05WRHRobkVZaE15a0lXTENWLWFTZkJ3amZZakV0eFdsWUhjR21VSm9uWnhQT2ZQcDJSa3FCMml2TUhkSjc4TWg2NHljRGh3N1ZwaFJ4ekU5RGNEcldfZw?oc=5",
         "isRepublished": false,
-        "viralRate": "88%",
-        "analysis": "글로벌 AI 트렌드 체크! AI는 초급 수준의 업무를 수행할 수 있지만, 직원들을 미래의 전문가로 양성할 수 있을까요? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! ‘주니어는 어떻게 시니어가 될까요?’: Zerodha CTO 카일라시 나드(Kailash Nadh), AI, 일자리 및 소프트웨어의 미래에 대해 이야기하다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "앤트로픽, 업무용 AI '클로드 듀엣' 한국 출시",
-        "enTitle": "앤트로픽, 업무용 AI '클로드 듀엣' 한국 출시",
-        "date": "2026-12-11",
-        "originalDate": "2026-12-10",
-        "sourceName": "연합뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rbzIwZWwtRHhGYmR0YVg3RnR2bEl6SDROazljT0hrQi1XbUhreGo5MFJCSmhEY0w3U1YzSUxKZFhOWWVPT0J0NEQwc0RuZ1haNWg5YjFYOGZuSk3SAWBBVV95cUxQTC1nYU9CYkw4Z0ZUZjEtaXFaR2RMQWVMb25FeTA4Tks5TW1wZUw3SWx4WGk4ZlFjV3F3QlVDN3dEYURZQVJPS25LR215d1lsLUFBNTZHeFpJZERNR0RCejE?oc=5",
+        "koTitle": "구글 올해의 검색어 1위 '제미나이'…챗GPT·클로드도 상위권",
+        "enTitle": "구글 올해의 검색어 1위 '제미나이'…챗GPT·클로드도 상위권",
+        "date": "2026-12-12",
+        "originalDate": "2026-12-12",
+        "sourceName": "전남일보|진일보",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QU0NmUnFVejFtd0hpNjFQUUwtQllET2JQRFN5N09ON1JMQWRndklpMFZjMWI4RElFTFEzZTVxVEpBNjhfWFdwZ0hvaUdIdVBsbXpIN1dFeGdlNU1tZ0tTR0tORE5KbGhjODRsU3JzMA?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽, 업무용 AI '클로드 듀엣' 한국 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 구글 올해의 검색어 1위 '제미나이'…챗GPT·클로드도 상위권 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "앤트로픽 AI 클로드, 올해 베트남 구글트렌드 4위…챗GPT 앞질러",
-        "enTitle": "앤트로픽 AI 클로드, 올해 베트남 구글트렌드 4위…챗GPT 앞질러",
-        "date": "2026-12-11",
+        "koTitle": "AI로 후기 쓰고 조회수 늘리고…'자동수익' 부업에 소비자 피해 우려",
+        "enTitle": "AI로 후기 쓰고 조회수 늘리고…'자동수익' 부업에 소비자 피해 우려",
+        "date": "2026-12-12",
         "originalDate": "2026-12-11",
-        "sourceName": "인사이드비나",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tQ2pJd0JFQVJkVVBmYjlTMFItT1FKa3VXQ0lRTFJKM2ZLSVVQUlRUaktxUHBfQTNDdjNrN0tOYzN2ZGNHSnpJb0VtMVc1dTNSYUlzVmJQRWVSaThIVUhpLXBBMzNvSjhiTTJlYg?oc=5",
+        "sourceName": "뉴스핌",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ndE44Y0F5MExBRTRZdWtkcWZtUDR1RW1KMzE1bmlfOWQtX0s2YUF2cjc0YlY1MVRBMmNoLWNWcTVXR1JPZzNVS2lNamJyWUNwSF9sVURQZE1jUmlX?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽 AI 클로드, 올해 베트남 구글트렌드 4위…챗GPT 앞질러 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! AI로 후기 쓰고 조회수 늘리고…'자동수익' 부업에 소비자 피해 우려 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "앤트로픽, AI 에이전트 ‘클로드 듀엣’ 韓 출시",
-        "enTitle": "앤트로픽, AI 에이전트 ‘클로드 듀엣’ 韓 출시",
-        "date": "2026-12-11",
-        "originalDate": "2026-12-11",
-        "sourceName": "Chosunbiz",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDhabU52SFBMNmwyRElYUXZHR2JXRFNnRjRuOHRrcVgtMXlxcmFXcEp2bWwyYTYweU1CcWRQc3lua2R4SFNDdkhfcGZibk84UkdXV0JxMnZXVFNSb3lIX3kyQmFCX2luZGtZcVkyWFFpdElXVllZVUU3NW1NWlYydWhR0gGWAUFVX3lxTE55eVl1WWxkSWlOVWhIVDNyNVBhbmJGUm9INlFoZy1ZZ1RMWWhFYmFudGlCMnVCTTBnOFNsTWM2WTRFVU4xSlZTakpMdHZteG1CVjZIMzBEZXVaemV4TURzbVhweXV6Q3RTVG9jc0tOczJJMGcxX19TM2g1aVlaWWZwNVZzLXZRcHMxYlE1bnR3dVNvc1o2UQ?oc=5",
+        "koTitle": "챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 젠슨 황 등 AI 거물 대해부",
+        "enTitle": "챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 젠슨 황 등 AI 거물 대해부",
+        "date": "2026-12-12",
+        "originalDate": "2026-12-12",
+        "sourceName": "뉴스클레임",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YMnRDOUR6S0pvRmxRU2VJRHpyOHQ5bDZ0ZGdnS0RMZjhzUjhFbDVCYTBQTFFuUHRfOU5FczNGWDFZWDVwNVE0ODJsRzRpMEF0cGJLSHFUdm9KVHlMdFJ4R2ZqZjU0QjhIX3JjYWUzbzXSAXRBVV95cUxOQjZPVEVGcXdvRUttdFFDaGY1eHVZaVdTcTZCTFdHNjlmMEJtUFRWck9ZSmlMQ2tJRWV2UC1hQm8xUUxQYjFYeGJQeWVoT0xpa2tKUHNzNFlJbGI4M2t1R2VONm9USl9HMk5IQmJvQzlPMEpQUA?oc=5",
         "isRepublished": false,
         "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽, AI 에이전트 ‘클로드 듀엣’ 韓 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 챗GPT 클로드 제미나이 그록 딥시크 AI전쟁… 올트먼 아모데이 머스크 젠슨 황 등 AI 거물 대해부 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
