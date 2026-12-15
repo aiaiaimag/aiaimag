@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-14
+ * 최신 업데이트: 2026-12-16
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "2027년 일자리의 미래를 결정지을 수 있는 9가지 AI 관련 직업",
-        "enTitle": "9 AI Jobs That Could Define The Future Of Work In 2027",
-        "date": "2026-12-14",
-        "originalDate": "2026-12-14",
-        "sourceName": "Forbes",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0lzNzNtU3JhUGVsR0ZoSHFJV0haZ2J2QWtlTng4M1o4eTYtTkY5NWxMZ1ZOZ0RGRE41dmFzNHVxT2x3dVhnUHNhemZTbXJIczhTdTlIQXlITG9XTFBhMnpidDd2bDAyeUlKNm9VbmowRmlTaUpyLXB2ZE5SRjdkSHpKUVI5QklqQVJHSGM2RF9wb1RQdzVaaWMzXzVDYl9jZ0dPdkFxcWU3Rlk?oc=5",
+        "koTitle": "2027년 구직자 서밋, AI 기반 구직 시장의 중심에 인간을 두다",
+        "enTitle": "2027 Job Seeker Summit Puts Humans at the Center of an AI-Driven Job Market",
+        "date": "2026-12-16",
+        "originalDate": "2026-12-15",
+        "sourceName": "The Detroit News",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEEwTTctbVJfNk1CY2h0aWVBTmt6RV9pc2s3d3padlBaeGdjMWZ5czhpNU1FemN6ai1zOFV5TWFnMmktSkdwaUc0TWRPeDdLN2UwTVNGandjV1BweTF0clBIV1A2Um5za1pJdWdjU25EbXdBdHNCbmZpOTFGaF92bUZhb041WnFOWXNJeDk1QlNRUEE5YnBVQXllY3VlN0kxQ2YwakxWcEJGUW95UE1BblRCSTlTcE9BMzNscDdyWXd0Vi01bkFIQk5DUQ?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래를 결정지을 수 있는 9가지 AI 관련 직업 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "analysis": "글로벌 AI 트렌드 체크! 2027년 구직자 서밋, AI 기반 구직 시장의 중심에 인간을 두다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "최고의 경제학자이자 미래학자인 제이슨 쉥커(Jason Schenker)의 '로봇을 위한 일자리'가 아마존 베스트셀러 1위에 올랐습니다.",
-        "enTitle": "Top-Ranked Economist and Futurist Jason Schenker’s Jobs for Robots Becomes a #1 Amazon Bestseller",
-        "date": "2026-12-14",
-        "originalDate": "2026-12-13",
-        "sourceName": "Bergen Record",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZVFCbVhTXzRuNnI4bUFJUUFEcXJJUEVKZ095LXR2RFBBV2dpN2NvWUtmSTd2WWZJWllKYktwcHdQQ1p1cUFJclhMQnpwODgyeG5pWDMyeHR2Sll1NHNhMVNaVFdlcUtZUjFRbExpRjZnSjFrdU1ETmx2SlFncDVFRXN0RzBvOWUyRjBUd1U4aEp5cHZaSnZNMUctbDhUVXlLT3NrRTVoeFBSellIWlU5aWVSaEQtWWx6UENBMmU4bHh2N3M0LS0yX09NamlqOElDVDQyZWVyN2t2VmZGNnd6VWpRUmxKRVZv?oc=5",
+        "koTitle": "AI의 영향을 받는 직업군",
+        "enTitle": "The jobs in the AI line of fire",
+        "date": "2026-12-16",
+        "originalDate": "2026-12-15",
+        "sourceName": "Bangkok Post",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2pOTmpWd3ZaQ19FNUlUMFFWUEd1akQ5b3NpQlc0ejc2bDhzajJabjNELXg1bkhkcmdTUXB4dGN5NG9zUjhWbmVrekI0VXo1cEZpeUdnbW1BZWVBVTV4LVp5V2J2QXB1aXJLTXhaek9iMXQ1ZGhVaWRGTGpQMzl0bXBLUQ?oc=5",
         "isRepublished": false,
-        "viralRate": "96%",
-        "analysis": "글로벌 AI 트렌드 체크! 최고의 경제학자이자 미래학자인 제이슨 쉥커(Jason Schenker)의 '로봇을 위한 일자리'가 아마존 베스트셀러 1위에 올랐습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! AI의 영향을 받는 직업군 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "AI 시대에 지속 가능한 커리어를 선택하는 방법은 무엇인가요?",
-        "enTitle": "How to choose a sustainable career in the age of AI?",
-        "date": "2026-12-14",
+        "koTitle": "버넘이 AI의 노동 세계 정복을 무시한다면, 우리는 신자유주의에서 완전한 디스토피아로 나아가게 될 것입니다 | 개비 힌슬리프",
+        "enTitle": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
+        "date": "2026-12-16",
         "originalDate": "2026-12-14",
-        "sourceName": "Vietnam.vn",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2RDbTg2YmloSnZzbkJuV3RHbGVRcFI3U1hXcTVILXpibUhLRW81bk5ZdGVrQ09Ob0FwUHJNWjBJcHpLXzRGRjNpZUJBSmp6YmxuUUJRR1RMR2RuTVNnNm1ia0paMzdCNHl6NHUxWW0wRjNfald3clpXY2s0cWlOTWhTNnl2WlhETlJ0S1BXWTVQQQ?oc=5",
+        "sourceName": "The Guardian",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUXZKWnhQZU95WmgxeldwS0hzdG9MVjVzSXRMT3RLRlhIYkM4X1lLSGlQWXZUT1pPeWpSU0JOLWFJR1QtX3JaVVVwUjJCN1JLWEg4N0FLdGtWalZ6cGJCeGdaTC1oMmFvY3hGNVBjQ0c3TlNuZ1M4c3Ztb2xXR2U2V0pDZXNIWnhBOTZyWG0ybUJaUXAyNmtWWWc5MFFZcS12b0pJNW9B?oc=5",
         "isRepublished": false,
-        "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! AI 시대에 지속 가능한 커리어를 선택하는 방법은 무엇인가요? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "93%",
+        "analysis": "글로벌 AI 트렌드 체크! 버넘이 AI의 노동 세계 정복을 무시한다면, 우리는 신자유주의에서 완전한 디스토피아로 나아가게 될 것입니다 | 개비 힌슬리프 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "클로드·제미나이·GPT 등 멀티모달 LLM, 유방암 병리 판독 한계",
-        "enTitle": "클로드·제미나이·GPT 등 멀티모달 LLM, 유방암 병리 판독 한계",
-        "date": "2026-12-14",
-        "originalDate": "2026-12-13",
-        "sourceName": "메디칼업저버",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VRU5iRlo1cEJyYzhQRUc5aUtMZFpXaVc3NWxRRno3T3VhZmtfcUl1bkdjZnBFa3lzOUp5M1FNOTZPSzNXWWU4UzdRSU84REhKN0h3UXZ4ZHhOdUwyWjdiSVJMZVV3V3ZEdkY4?oc=5",
+        "koTitle": "카카오, 카카오톡서 '톡톡박사' 공개…5000만 이용자 기반 AI 생활 서비스",
+        "enTitle": "카카오, 카카오톡서 '톡톡박사' 공개…5000만 이용자 기반 AI 생활 서비스",
+        "date": "2026-12-16",
+        "originalDate": "2026-12-15",
+        "sourceName": "국제뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kb1pDY1B5SUhoR2c3UGEwLXpGUkR2TXRNUEJ6a01BYVBYVGN4ZkYxVzlsbXowTlhTdGNISWFaVl9Xai02ODZCbXBXX2dKMzdaeWhZMV9HRTRveG5qcGVKRWF6Z21EZmVaYlZnM2h3?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 클로드·제미나이·GPT 등 멀티모달 LLM, 유방암 병리 판독 한계 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 카카오, 카카오톡서 '톡톡박사' 공개…5000만 이용자 기반 AI 생활 서비스 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "챗GPT 추천 산길서 7.6m 추락…제미나이·클로드 쓴 등산객도 조난",
-        "enTitle": "챗GPT 추천 산길서 7.6m 추락…제미나이·클로드 쓴 등산객도 조난",
-        "date": "2026-12-14",
-        "originalDate": "2026-12-14",
-        "sourceName": "뉴시스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4aDRqa0xiLUJwbXlXUDExTzRPczlHYzBkN2doRFdOLXNlVVZzOGxBUDVLazFOQUFGaFliamtESFNqdzFNekdBOVZRTnJKQUZlNkdzZEJkVXVVR0tsWkRLVNIBeEFVX3lxTFA4OG9ac0o1M1htOGU0VFRYaTQ1X3Z3OHdSbHR6S0ZydUpWam5BZkVyUzJrV0dpUXFvX0c3bUdueENDbE1CdUNaZmtwR0pXV1ZWRUZYQTlkUXhCb3RqUmlNYU9JXzNPb0NpTVNEMFRJNmhtYnlXWGNPWg?oc=5",
+        "koTitle": "전 국민 무료 AI 서비스 '모두의 AI' 정식 출시‥공공서비스도 이용",
+        "enTitle": "전 국민 무료 AI 서비스 '모두의 AI' 정식 출시‥공공서비스도 이용",
+        "date": "2026-12-16",
+        "originalDate": "2026-12-15",
+        "sourceName": "MBC 뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15Y0NBMjVIR3FvWXZhY0JBay1idEp4MUhWZlFTc3dXWExMdFEwRFJVV0ptOVVCaEprcUg2WGlQSWpTYnRHbk10a1BSbzhkbWYwcjdaV01BTGtWOE1qV3Zqc296N3VHckw5V3J3ODk0bUE2MTVKT2fSAXZBVV95cUxNVnV5VFg1V20xRjhhSnNoTFlmQnQ0Q2J5dnB3WkgtM25ZU2hhcjhueDY0VjVUWkhLSERhRmlyUkZmdmhvZTdMbGpESVZfRXo3alluR0JkMFh6RlpLeGxPOHhDTG9sS191dnUwZS04TWtBdU9GVHRB?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 챗GPT 추천 산길서 7.6m 추락…제미나이·클로드 쓴 등산객도 조난 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 전 국민 무료 AI 서비스 '모두의 AI' 정식 출시‥공공서비스도 이용 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "전국민 무료 AI 서비스 '모두의 AI' 공개‥내일 정식 출시",
-        "enTitle": "전국민 무료 AI 서비스 '모두의 AI' 공개‥내일 정식 출시",
-        "date": "2026-12-14",
-        "originalDate": "2026-12-14",
-        "sourceName": "MBC 뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XaXJ6RG04SEp2LVBVcm9OSW1qS2tKYm5FZkl6WWxFTDc1bmFydkUwbHR6R01Gb2tKNHk3dWtpclZLLTZFMkl3TG95bGlGWXBDVURWa1RsSkZJSy1TYmdfWHNqalRodzlsSk5YSDZGLTB1X0RDQmfSAXZBVV95cUxQYllrQTdNZXg1NDctTTQxaGp2RkF4bWdnRUxYT0VCU3hVUjFZbnVtcDBqZ1g5aHNKX01FdmdlYl9qUkhMRFBDazdLbWw1UXRaWU40cG03UC1LcVRsbElPTl9LQXIwaVNYRHNKZjZWSWZhd3BhOFpR?oc=5",
+        "koTitle": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시: 개념부터 서비스별 비교·반응까지 총정리 🤖",
+        "enTitle": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시: 개념부터 서비스별 비교·반응까지 총정리 🤖",
+        "date": "2026-12-16",
+        "originalDate": "2026-12-15",
+        "sourceName": "뉴닉",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nX0dmQ0RZS0M3bHlEU0tTU3Bjc0Z5dndKNnh1TjB2MHVJTVFWekRZMEJSa3NaZ3ZwRFZ5cE5JZXZNaWJZd0pabVo1VzNlaXBaYl9n?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 전국민 무료 AI 서비스 '모두의 AI' 공개‥내일 정식 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 전 국민 무료 AI 서비스 ‘모두의 AI’ 출시: 개념부터 서비스별 비교·반응까지 총정리 🤖 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
