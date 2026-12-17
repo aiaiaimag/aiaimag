@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-16
+ * 최신 업데이트: 2026-12-17
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "어떤 목적을 위해 학생을 모집하나요? AI, 일자리의 미래, 그리고 대학이 제공해야 하는 학위",
-        "enTitle": "Recruiting students for what? AI, the future of work, and the degrees universities need to offer",
-        "date": "2026-12-16",
-        "originalDate": "2026-12-15",
-        "sourceName": "ICEF Monitor",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSjNqeTFUaHJabDVHeC04R0lqV0dEWjA2N1FQX3FfQXpvdW9pZ0xSdlBONl9GejhjelJFRHhSaGl5WmZSU2VVUXRpTVNXd29UdU00cE11VzZZcHRRUWx0RmtnQ1hucGNnbk5jNlFDS0NtWWpKM1AxcEZTU1ZsV0pnYnFhSE5nbDJqQW1UUGlHWmdya05SVlQycDYxRW5wNEpxUGV4QVVqQ2d2YVd4RkhPU0M1OVpZTVM3eWpyRFhCdTdFRHk2Vmc?oc=5",
+        "koTitle": "트럼프 행정부, AI 및 일자리 추적을 위한 SI 인력 허브(SI Workforce Hub) 개설",
+        "enTitle": "Trump administration launches SI Workforce Hub to track AI and jobs",
+        "date": "2026-12-17",
+        "originalDate": "2026-12-16",
+        "sourceName": "Quartz",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42SkJUYXdFZHJDcEY2RDQ5MzhyR25xQlQ3WEszaWlOMTh5N09ONjRMTWZBZXZPMlNmWWVRbXRaVlAtU0VGUXBJMm5DN3JlQlIyS1NwSlBoT191ZXNWZm1Jb3RYLWtnT1hycEphMHNfcmhOZV8yUmc?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 어떤 목적을 위해 학생을 모집하나요? AI, 일자리의 미래, 그리고 대학이 제공해야 하는 학위 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "98%",
+        "analysis": "글로벌 AI 트렌드 체크! 트럼프 행정부, AI 및 일자리 추적을 위한 SI 인력 허브(SI Workforce Hub) 개설 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "2027년 구직자 서밋, AI 주도형 구직 시장의 중심에 인간을 두다",
-        "enTitle": "2027 Job Seeker Summit Puts Humans at the Center of an AI-Driven Job Market",
-        "date": "2026-12-16",
-        "originalDate": "2026-12-15",
-        "sourceName": "The Detroit News",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEEwTTctbVJfNk1CY2h0aWVBTmt6RV9pc2s3d3padlBaeGdjMWZ5czhpNU1FemN6ai1zOFV5TWFnMmktSkdwaUc0TWRPeDdLN2UwTVNGandjV1BweTF0clBIV1A2Um5za1pJdWdjU25EbXdBdHNCbmZpOTFGaF92bUZhb041WnFOWXNJeDk1QlNRUEE5YnBVQXllY3VlN0kxQ2YwakxWcEJGUW95UE1BblRCSTlTcE9BMzNscDdyWXd0Vi01bkFIQk5DUQ?oc=5",
+        "koTitle": "AI와 일의 미래: 인공지능이 직업을 변화시키는 방식",
+        "enTitle": "AI and the Future of Work: How Artificial Intelligence Is Changing Jobs",
+        "date": "2026-12-17",
+        "originalDate": "2026-12-16",
+        "sourceName": "WageIndicator",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaG5rV0JGenA1dEt3X3Z2SVR0WGVDQmMwRmdPbWMwd2VPaWQ0N3J0WlM1cjZ1UW1XV0pmNDY4UTZKVG5vSml4R0NPSDNfQzVOazNmT0tGeDlKazdjT1FZb1lSTHRVVDVqbG1CZ1hNNjhVZk1ISUJpck8zbVVJa1E2eTVKSkJ1QllSNUdwU2VNSQ?oc=5",
         "isRepublished": false,
         "viralRate": "93%",
-        "analysis": "글로벌 AI 트렌드 체크! 2027년 구직자 서밋, AI 주도형 구직 시장의 중심에 인간을 두다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! AI와 일의 미래: 인공지능이 직업을 변화시키는 방식 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "AI의 영향을 받는 직업군",
-        "enTitle": "The jobs in the AI line of fire",
-        "date": "2026-12-16",
-        "originalDate": "2026-12-15",
-        "sourceName": "Bangkok Post",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX2pOTmpWd3ZaQ19FNUlUMFFWUEd1akQ5b3NpQlc0ejc2bDhzajJabjNELXg1bkhkcmdTUXB4dGN5NG9zUjhWbmVrekI0VXo1cEZpeUdnbW1BZWVBVTV4LVp5V2J2QXB1aXJLTXhaek9iMXQ1ZGhVaWRGTGpQMzl0bXBLUQ?oc=5",
+        "koTitle": "AI에 대한 근로자들의 우려가 일자리 상실을 넘어 실존적 공포로 커지고 있습니다.",
+        "enTitle": "Workers' fears about AI grow beyond job loss to existential dread",
+        "date": "2026-12-17",
+        "originalDate": "2026-12-16",
+        "sourceName": "Quartz",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ta2txcTlQMDUtRnF3R0NLcFY4ZTIybkNkblQwQVBfSVZlU00ydndhQ3RyV0c4T05pU255X0tEa2YzTDg3SnhSRXBhM2pJRFZtTWthbkNvLTM2dGNRMW9IOHMzbTZaeklmU3kzMlZNV0ZwdmNRNkE?oc=5",
         "isRepublished": false,
         "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! AI의 영향을 받는 직업군 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! AI에 대한 근로자들의 우려가 일자리 상실을 넘어 실존적 공포로 커지고 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "한투운용, 내년 투자전략 공개…AI 수익화·휴머노이드 주목",
-        "enTitle": "한투운용, 내년 투자전략 공개…AI 수익화·휴머노이드 주목",
-        "date": "2026-12-16",
-        "originalDate": "2026-12-16",
-        "sourceName": "매일일보",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xaHZKR3ItSDlOQkd3NFN0Xzc3bnZVVW44elVzZjZjX2tKR1J0bnNjOE1iOTZmazlBVGhFaVZlUGNGdUxQTlBDd1oxNGlxX0F3WkV1XzZ0ckxyZGR2T0UzcW5FUlI?oc=5",
+        "koTitle": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
+        "enTitle": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
+        "date": "2026-12-17",
+        "originalDate": "2026-12-17",
+        "sourceName": "연합뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNWTAwVmMtdDExRTVDaG5GSTA0Rk5iVWdaQTFwTmFaVG9OczZTMXJJVDhIeFp1WDF5bUJMdzgwTm0wVjdVYkp4S01kcmhnZ0ZCOHJhZTNiT1oxWTDSAWBBVV95cUxPWXZYcHQyOVFrZkxodlRLUGFSLWdRQ1RVTDNreTFVaE1qY1RkYTlCWDNIVG5BM3V6RnpHUUVQLVBqMFZOYnBPOU1jX3Q5UFYyWWFPYlpmQlpWcEVKeTg0Tko?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 한투운용, 내년 투자전략 공개…AI 수익화·휴머노이드 주목 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "[AI 트렌드] KT 컨소시엄, ‘모두의 AI’ 이음큐브 정식 출시…TV·전화로 누구나 AI 이용 外",
-        "enTitle": "[AI 트렌드] KT 컨소시엄, ‘모두의 AI’ 이음큐브 정식 출시…TV·전화로 누구나 AI 이용 外",
-        "date": "2026-12-16",
-        "originalDate": "2026-12-15",
-        "sourceName": "베이비뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95SWJNNEpvSkxEbmVvc1A3V1BTSmQ3UFl2N05CZ2c4eFE3Zk1BVUlCNHNXRUQteExSTUYzRkpkNWVheE9wSGlXd2xmUElURmVrdjdjbFFHV2h4WGFHV3V1aXN2cVQ5ZHZGZ09BdA?oc=5",
+        "koTitle": "AI통번역으로 건설현장 외국인 근로자와 대화…구독서비스 출시",
+        "enTitle": "AI통번역으로 건설현장 외국인 근로자와 대화…구독서비스 출시",
+        "date": "2026-12-17",
+        "originalDate": "2026-12-17",
+        "sourceName": "매일경제 마켓",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56Yno1anhzQWE2TEItYzVGUUNzQ29kUlVReS1jbzZMX180LWdzdnhFNFFtVzNud2FRbzFKU3Q4OGZIaDhGaGVVS2M1WmZpeTNGLWc?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! [AI 트렌드] KT 컨소시엄, ‘모두의 AI’ 이음큐브 정식 출시…TV·전화로 누구나 AI 이용 外 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! AI통번역으로 건설현장 외국인 근로자와 대화…구독서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "전 국민 무료 ‘모두의 AI’ 출시… KTX 예매 등 공공서비스 연동 강점",
-        "enTitle": "전 국민 무료 ‘모두의 AI’ 출시… KTX 예매 등 공공서비스 연동 강점",
-        "date": "2026-12-16",
+        "koTitle": "구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위",
+        "enTitle": "구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위",
+        "date": "2026-12-17",
         "originalDate": "2026-12-16",
-        "sourceName": "주간동아",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RU3BvdTgxSUlzMTU5TTZFSjBzdlVBT3M5anp3dTkyc2hPY3lDWnBPT19JenFRMzJnbzVoT3NiZkdicUlTcFVGMldoOExiN2xTNVNmOW5wN2ZFdXZWZ2ZYOUJLejJ0QlBB?oc=5",
+        "sourceName": "전자신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcEdtSXF2NkZQV1FpaU5oUzRGWEJfU3RxOWNzWmQ3Y3hZZEtQbFN1WDg0OXZtNkZNWXF0QTJ4UXBPSFMzMlRwT0stNGFldw?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 전 국민 무료 ‘모두의 AI’ 출시… KTX 예매 등 공공서비스 연동 강점 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! 구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
