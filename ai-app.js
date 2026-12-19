@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-18
+ * 최신 업데이트: 2026-12-19
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "AI job apocalypse, or worker shortage? Our newly elected leaders should plan for both",
-        "enTitle": "AI job apocalypse, or worker shortage? Our newly elected leaders should plan for both",
-        "date": "2026-12-18",
-        "originalDate": "2026-12-17",
-        "sourceName": "Fortune",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNazZqeTBrdFVLYk1xRmZ4ZjV0LW50dlVrU25fcVZJV29CdXhhdWtzSEh3bG1OTWFuZFcxSFRRaWNlYUY5aERLanl5eGtvaWNrbEpXMDB5dVFiM3p1WjZWQWVNUnZ1YlRYVjdTVmxOOFhDS1BGNUt2a3E2bXRydXQ0anpHN1ozaDJWbzY1MHY2R0VTOVlpVjZOaGpzbw?oc=5",
-        "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "글로벌 AI 트렌드 체크! AI job apocalypse, or worker shortage? Our newly elected leaders should plan for both 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
-        "isTopPick": true
-    },
-    {
-        "rank": 2,
-        "koTitle": "The impact of AI on jobs by 2032",
-        "enTitle": "The impact of AI on jobs by 2032",
-        "date": "2026-12-18",
-        "originalDate": "2026-12-17",
-        "sourceName": "World Economic Forum",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkhPSWl3Y1U3ZDJwLTJhOHNDaE53SGpZdUVpVGRKMW8tWWJZZUxGSzk4UTY5eHdDbkNuZXVqSHpxZ0RScjdNQjR1OE9mbmQ3TFpodnVxa0Y0am9hUVNMRFJwLXQ1bkhKUVNVSE9nVHp3YlVTRFFhOTRld3oyUEQ1ZDltRURfdFRHY19YTllwcFM5clloWU45a1dqa2R3U1puR1dMNGJwN3F4UVk?oc=5",
-        "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "글로벌 AI 트렌드 체크! The impact of AI on jobs by 2032 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
-    },
-    {
-        "rank": 3,
-        "koTitle": "More Jobs Created Than Lost by 2032: Future Work Report Says Human Skills Still Matter",
+        "koTitle": "2032년까지 사라지는 일자리보다 더 많은 일자리가 창출될 것: 미래 일자리 보고서에 따르면 여전히 인간의 기술이 중요하다고 합니다.",
         "enTitle": "More Jobs Created Than Lost by 2032: Future Work Report Says Human Skills Still Matter",
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "originalDate": "2026-12-18",
         "sourceName": "Hope 103.2",
         "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDlPbVNtd2tPXzhYVUdxVVVmN2o3ZjR0VVBCY2V3Y1BLY1haYzhyZmdZX2J4SHU3aVNkYjNsemwyUm92Q2xqZjk1YkQ5WXNNRW42Zi1fdDJfLWx2UkpFZGVJSjdtNkdnUkUzTWRtTWxEN0VlMGN0a3hTa2lMd0ZQd2NTa3h6U0VEZ09KTG9DM2JWamRDYWxCQmhtRTdzbG8yTm1wS0x1dmZzRUFPTUN2eEtGS01KUQ?oc=5",
         "isRepublished": false,
-        "viralRate": "93%",
-        "analysis": "글로벌 AI 트렌드 체크! More Jobs Created Than Lost by 2032: Future Work Report Says Human Skills Still Matter 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 사라지는 일자리보다 더 많은 일자리가 창출될 것: 미래 일자리 보고서에 따르면 여전히 인간의 기술이 중요하다고 합니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "isTopPick": true
+    },
+    {
+        "rank": 2,
+        "koTitle": "일의 미래: 사이버 공간에서 커리어를 쌓기 위한 비법 파헤치기",
+        "enTitle": "Future of work: Cracking the code to careers in cyberspace",
+        "date": "2026-12-19",
+        "originalDate": "2026-12-18",
+        "sourceName": "Irish Examiner",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WQ1dFTk5uVnlYTTJQVGJoVVdRSGVVVzNJS0h6VkxjdFU1SUVTUC1EaEZWVzY3QjlJLU5qNGp5OGgzN1I3amxKYjFubV9vanRONUFMNEFkNkNEN1E5bkxOTk1JY2l2Q09wVC03V2RlcUpydw?oc=5",
+        "isRepublished": false,
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! 일의 미래: 사이버 공간에서 커리어를 쌓기 위한 비법 파헤치기 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+    },
+    {
+        "rank": 3,
+        "koTitle": "2032년까지 AI가 일자리에 미치는 영향",
+        "enTitle": "The impact of AI on jobs by 2032",
+        "date": "2026-12-19",
+        "originalDate": "2026-12-17",
+        "sourceName": "World Economic Forum",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkhPSWl3Y1U3ZDJwLTJhOHNDaE53SGpZdUVpVGRKMW8tWWJZZUxGSzk4UTY5eHdDbkNuZXVqSHpxZ0RScjdNQjR1OE9mbmQ3TFpodnVxa0Y0am9hUVNMRFJwLXQ1bkhKUVNVSE9nVHp3YlVTRFFhOTRld3oyUEQ1ZDltRURfdFRHY19YTllwcFM5clloWU45a1dqa2R3U1puR1dMNGJwN3F4UVk?oc=5",
+        "isRepublished": false,
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 AI가 일자리에 미치는 영향 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "AI 노출 큰 美 산업 생산성 가속… 신입 취업문은 좁아져",
-        "enTitle": "AI 노출 큰 美 산업 생산성 가속… 신입 취업문은 좁아져",
-        "date": "2026-12-18",
-        "originalDate": "2026-12-17",
-        "sourceName": "디지털데일리",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tVmdjYm9NcXlvOGNkcWRqNm5rNjMwRTdQRzJWXzR5V0JUcmQycEdHTEFRYVNQX05jUVdmLVFsZGdnNHJfT0VTOXVXSU85aHRVNVFiYUVHOUNOMDE0VmNUS0lpS2o?oc=5",
+        "koTitle": "구글, 고효율 AI ’제미나이 헬륨’ 출시…코딩 비용 최대 30% ↓",
+        "enTitle": "구글, 고효율 AI ’제미나이 헬륨’ 출시…코딩 비용 최대 30% ↓",
+        "date": "2026-12-19",
+        "originalDate": "2026-12-18",
+        "sourceName": "연합뉴스TV",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xTTZUSkk2bi1LQnhzVU1kbXhTN3BvZXpiclhqRFF6czMxUzV4M3ZNZEhBdUVWU0kwMXFCZTUzNV94VnJBM1NWdUdhNWZQN2NMTzFZYUNiZTR4UVd5MG9Md2h1bWpkQlU?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! AI 노출 큰 美 산업 생산성 가속… 신입 취업문은 좁아져 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 구글, 고효율 AI ’제미나이 헬륨’ 출시…코딩 비용 최대 30% ↓ 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "“챗GPT·제미나이·클로드 보다 모두의 AI가 좋은 이유”…17년 만에 돌아온 ‘옴니아2’의 추억",
-        "enTitle": "“챗GPT·제미나이·클로드 보다 모두의 AI가 좋은 이유”…17년 만에 돌아온 ‘옴니아2’의 추억",
-        "date": "2026-12-18",
-        "originalDate": "2026-12-17",
-        "sourceName": "주간경향",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EZXc0bUxQZVdiRmlnanIyLXQxVWlpaVBQM3hGWl8xM0huRDc0M05ER0RkWi1kNFZkTzlGMTQ0ak5VWE1sM3R2Qmc3U3RIWElCaXV4VXBJcnk1czBJZ0E?oc=5",
+        "koTitle": "[약국에서 바로 쓰는 AI] ChatGPT dot으로 식약처 공지 요약받기",
+        "enTitle": "[약국에서 바로 쓰는 AI] ChatGPT dot으로 식약처 공지 요약받기",
+        "date": "2026-12-19",
+        "originalDate": "2026-12-18",
+        "sourceName": "약사공론",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uVGZ1cDJZOVF5NUFvQThMRnVaNmNaQ2xhS2ludUU4TllZNVVhTUZ1czNtRl9WeXBXZi1maFo3Q1dVN1p1Qmh5ck9vb3M0SF80M2RMckJPUUZTVFBqMFpTSDlRUmNzMkpaOW13bA?oc=5",
         "isRepublished": false,
         "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! “챗GPT·제미나이·클로드 보다 모두의 AI가 좋은 이유”…17년 만에 돌아온 ‘옴니아2’의 추억 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! [약국에서 바로 쓰는 AI] ChatGPT dot으로 식약처 공지 요약받기 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "[영상] 자율주행 택시부터 생활 로봇까지…대한민국 최초 ‘AI 도시’ 원주가 달라진다",
-        "enTitle": "[영상] 자율주행 택시부터 생활 로봇까지…대한민국 최초 ‘AI 도시’ 원주가 달라진다",
-        "date": "2026-12-18",
-        "originalDate": "2026-12-17",
-        "sourceName": "강원일보",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kdjgyOWhLOGpEdEJkTE5McVBQTjNNa0VtcHBuSW1od092akNCTHAwSm9IbElWMzlrQUdjVkFxeFJ1dHB5QUdLSndVZmJRbjRONlRqc2p5b1k3SU0?oc=5",
+        "koTitle": "구글, 코딩 비용 최대 30% 줄인 `제미나이 헬륨` 출시",
+        "enTitle": "구글, 코딩 비용 최대 30% 줄인 `제미나이 헬륨` 출시",
+        "date": "2026-12-19",
+        "originalDate": "2026-12-18",
+        "sourceName": "디지털데일리",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DMWFOTUk3QmdDcFl1QzE1U21UNlZ4Y3lYUEVMMmdzNXRqczdkZlVMNFc3am04Z1FSNndFM2VBLTRET3pZNnRDZHRHVnRORmVuS05XNGRDcjl4NkpEbGx2eGRaWTY?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! [영상] 자율주행 택시부터 생활 로봇까지…대한민국 최초 ‘AI 도시’ 원주가 달라진다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 구글, 코딩 비용 최대 30% 줄인 `제미나이 헬륨` 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
