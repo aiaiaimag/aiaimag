@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-19
+ * 최신 업데이트: 2026-12-20
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "2032년까지 사라지는 일자리보다 더 많은 일자리가 창출될 것: 미래 일자리 보고서에 따르면 여전히 인간의 기술이 중요하다고 합니다.",
-        "enTitle": "More Jobs Created Than Lost by 2032: Future Work Report Says Human Skills Still Matter",
-        "date": "2026-12-19",
-        "originalDate": "2026-12-18",
-        "sourceName": "Hope 103.2",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDlPbVNtd2tPXzhYVUdxVVVmN2o3ZjR0VVBCY2V3Y1BLY1haYzhyZmdZX2J4SHU3aVNkYjNsemwyUm92Q2xqZjk1YkQ5WXNNRW42Zi1fdDJfLWx2UkpFZGVJSjdtNkdnUkUzTWRtTWxEN0VlMGN0a3hTa2lMd0ZQd2NTa3h6U0VEZ09KTG9DM2JWamRDYWxCQmhtRTdzbG8yTm1wS0x1dmZzRUFPTUN2eEtGS01KUQ?oc=5",
+        "koTitle": "우주비행사가 일자리의 미래에 대해 알려주는 것",
+        "enTitle": "What Astronauts Can Teach Us About the Future of Jobs",
+        "date": "2026-12-20",
+        "originalDate": "2026-12-20",
+        "sourceName": "The New Indian Express",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVAxdlRBUFFpdy1Sc00wYjFlYnp3ZUdpVjJQakVvNDM3LUtXY2FnN19jVGJQUlozUVN1VHQwZDhEZjFDM3hvVWVLWk90dDhoZW1JS3djSE1yQmJma2lLSTIyVEczOU03X0RrZ084UDNZLWh0T3hZeUtnbXF6NEo2VGlVNm5CejNUTi1wcGs2U3BWT0VRWlZkNW5hQzIwMHg4ekI0TVp6Qm1scnRrRjc5VVVtSHPSAcIBQVVfeXFMTmNTMEVDTjc5WnZza0QyNjdLM1FRU2oxbGFualZVLXU2SFVqSXVUelVxbFdpZ2tZRUlOc0psMGVVU2FKOV9qT3h2ZWlyQkV1Z0Z1SnVwXzh1WW5HLVhvMXN1MzRteFFyZE5lOHZaaXltRTdsckllNm1SeGZsWXloSy02SmszYloxVGVjQ2V2S1pLU0hfRGQxa25teEo0TTNMTDFTS05TZ2JyTnlzVWw3c0RxSG9wRFh5eDBCRWxmNXhYbEE?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 사라지는 일자리보다 더 많은 일자리가 창출될 것: 미래 일자리 보고서에 따르면 여전히 인간의 기술이 중요하다고 합니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! 우주비행사가 일자리의 미래에 대해 알려주는 것 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "일의 미래: 사이버 공간에서 커리어를 쌓기 위한 비법 파헤치기",
-        "enTitle": "Future of work: Cracking the code to careers in cyberspace",
-        "date": "2026-12-19",
-        "originalDate": "2026-12-18",
-        "sourceName": "Irish Examiner",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WQ1dFTk5uVnlYTTJQVGJoVVdRSGVVVzNJS0h6VkxjdFU1SUVTUC1EaEZWVzY3QjlJLU5qNGp5OGgzN1I3amxKYjFubV9vanRONUFMNEFkNkNEN1E5bkxOTk1JY2l2Q09wVC03V2RlcUpydw?oc=5",
+        "koTitle": "IT 일자리에 대한 기대가 무너지고 있습니다. 인도 학생들은 AI가 자신들을 대체할 것이라고 우려하고 있습니다.",
+        "enTitle": "IT jobs promise ‘feels broken: Indian students fear AI is replacing them",
+        "date": "2026-12-20",
+        "originalDate": "2026-12-19",
+        "sourceName": "The Tribune",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmdRandnYzJJS2loMExlUFV0Z0VGY2RZTzRRTmZUSlA4Y01jZkI0UE4zMHlINHhDYk5IUXg3c0Z6RXdZUXgwai1UMXJjb0dTUmZiNXdxa05vNi1PTnJmOXRzamFSQ29zMF9EWnJwR1pIc0pMSmRVYklmeFR6TGZIQVhNeXRTMWVFZ1pRZUZrZ3ZkZjNYRElQaDVVR0IyUFpnNmMtZENSbXB4RFlfYmRXbkJIczhuT21rUDYtMVh3M19HQdIBxgFBVV95cUxNQXFoUTRGMVdhN1RfSXlsLWlZS1ZFQ0VZYl9NYW1rS1pWX19qcFRwUVlXazVPZHFNRlZxVmtVdDM5eVlKRkFHUS1BSGpXTWh5VjhjTUdCempkdUZ3TGZWN3ZxVlpGWnpILXZUdndLclJxYzBqM2FIMXVSNFRmNEJ4Z25jaW9Pa0pDd0JkUXB5T2YxN3ByRXRsb2lOaDF6Y0h0WkhreDZtSXY4MTZqdTdNRGJwSzJ2VkFoSFJzSmxZSUs5NlNYY1E?oc=5",
         "isRepublished": false,
         "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 일의 미래: 사이버 공간에서 커리어를 쌓기 위한 비법 파헤치기 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! IT 일자리에 대한 기대가 무너지고 있습니다. 인도 학생들은 AI가 자신들을 대체할 것이라고 우려하고 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "2032년까지 AI가 일자리에 미치는 영향",
-        "enTitle": "The impact of AI on jobs by 2032",
-        "date": "2026-12-19",
-        "originalDate": "2026-12-17",
-        "sourceName": "World Economic Forum",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkhPSWl3Y1U3ZDJwLTJhOHNDaE53SGpZdUVpVGRKMW8tWWJZZUxGSzk4UTY5eHdDbkNuZXVqSHpxZ0RScjdNQjR1OE9mbmQ3TFpodnVxa0Y0am9hUVNMRFJwLXQ1bkhKUVNVSE9nVHp3YlVTRFFhOTRld3oyUEQ1ZDltRURfdFRHY19YTllwcFM5clloWU45a1dqa2R3U1puR1dMNGJwN3F4UVk?oc=5",
+        "koTitle": "2032년까지 사라지는 일자리보다 더 많은 일자리가 창출될 것: 미래 일자리 보고서에 따르면 여전히 인간의 기술이 중요하다고 합니다.",
+        "enTitle": "More Jobs Created Than Lost by 2032: Future Work Report Says Human Skills Still Matter",
+        "date": "2026-12-20",
+        "originalDate": "2026-12-18",
+        "sourceName": "Hope 103.2",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDlPbVNtd2tPXzhYVUdxVVVmN2o3ZjR0VVBCY2V3Y1BLY1haYzhyZmdZX2J4SHU3aVNkYjNsemwyUm92Q2xqZjk1YkQ5WXNNRW42Zi1fdDJfLWx2UkpFZGVJSjdtNkdnUkUzTWRtTWxEN0VlMGN0a3hTa2lMd0ZQd2NTa3h6U0VEZ09KTG9DM2JWamRDYWxCQmhtRTdzbG8yTm1wS0x1dmZzRUFPTUN2eEtGS01KUQ?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 AI가 일자리에 미치는 영향 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "90%",
+        "analysis": "글로벌 AI 트렌드 체크! 2032년까지 사라지는 일자리보다 더 많은 일자리가 창출될 것: 미래 일자리 보고서에 따르면 여전히 인간의 기술이 중요하다고 합니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "구글, 고효율 AI ’제미나이 헬륨’ 출시…코딩 비용 최대 30% ↓",
-        "enTitle": "구글, 고효율 AI ’제미나이 헬륨’ 출시…코딩 비용 최대 30% ↓",
-        "date": "2026-12-19",
-        "originalDate": "2026-12-18",
-        "sourceName": "연합뉴스TV",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xTTZUSkk2bi1LQnhzVU1kbXhTN3BvZXpiclhqRFF6czMxUzV4M3ZNZEhBdUVWU0kwMXFCZTUzNV94VnJBM1NWdUdhNWZQN2NMTzFZYUNiZTR4UVd5MG9Md2h1bWpkQlU?oc=5",
+        "koTitle": "대국민 인공지능(AI) 서비스 '모두의 AI' 와 살아본 하루 \"내가 받을 수 있는 혜택을 찾아주니 정말 살맛난다\"",
+        "enTitle": "대국민 인공지능(AI) 서비스 '모두의 AI' 와 살아본 하루 \"내가 받을 수 있는 혜택을 찾아주니 정말 살맛난다\"",
+        "date": "2026-12-20",
+        "originalDate": "2026-12-19",
+        "sourceName": "국민뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YSU91YWxJY1BWTXFHV1FweE5RN0ZqSHZkWHVnR3gwLWFKLUlySFpoSkVwS0tVUE9tMTV5V3ZYSUp6S1VNYWpqR2FB?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 구글, 고효율 AI ’제미나이 헬륨’ 출시…코딩 비용 최대 30% ↓ 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! 대국민 인공지능(AI) 서비스 '모두의 AI' 와 살아본 하루 \"내가 받을 수 있는 혜택을 찾아주니 정말 살맛난다\" 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "[약국에서 바로 쓰는 AI] ChatGPT dot으로 식약처 공지 요약받기",
-        "enTitle": "[약국에서 바로 쓰는 AI] ChatGPT dot으로 식약처 공지 요약받기",
-        "date": "2026-12-19",
-        "originalDate": "2026-12-18",
-        "sourceName": "약사공론",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uVGZ1cDJZOVF5NUFvQThMRnVaNmNaQ2xhS2ludUU4TllZNVVhTUZ1czNtRl9WeXBXZi1maFo3Q1dVN1p1Qmh5ck9vb3M0SF80M2RMckJPUUZTVFBqMFpTSDlRUmNzMkpaOW13bA?oc=5",
+        "koTitle": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+        "enTitle": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+        "date": "2026-12-20",
+        "originalDate": "2026-12-19",
+        "sourceName": "AI타임스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSTZsal9HWTJtOXRreDZDR3hObDhzMV9abnFYSnFxUDBLUG5JUGl1bnctRFJqWDNpNW1qcEQxTVlsQ2RzVjJHSWlnRmExSUZob0Vrc1dZU245bVpKVkRoVnNyR3FYaXRxUHc?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! [약국에서 바로 쓰는 AI] ChatGPT dot으로 식약처 공지 요약받기 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "구글, 코딩 비용 최대 30% 줄인 `제미나이 헬륨` 출시",
-        "enTitle": "구글, 코딩 비용 최대 30% 줄인 `제미나이 헬륨` 출시",
-        "date": "2026-12-19",
-        "originalDate": "2026-12-18",
-        "sourceName": "디지털데일리",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DMWFOTUk3QmdDcFl1QzE1U21UNlZ4Y3lYUEVMMmdzNXRqczdkZlVMNFc3am04Z1FSNndFM2VBLTRET3pZNnRDZHRHVnRORmVuS05XNGRDcjl4NkpEbGx2eGRaWTY?oc=5",
+        "koTitle": "[네이버 버드] 네이버 밖으로 향하는 AI…새 수익모델 가능성은",
+        "enTitle": "[네이버 버드] 네이버 밖으로 향하는 AI…새 수익모델 가능성은",
+        "date": "2026-12-20",
+        "originalDate": "2026-12-20",
+        "sourceName": "블로터",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ia2RabXdxS2d0SmdYWkpvYy10WFhNLV9tbGluMGk0cEt4cGFLV2dWblZHSGJVWGd4WjVSaHhZRUJHck9rVm5ZZTl4dm4tNFgzcWN1em1MaG9nY3A4YlAtbVJ0alo3RFdF0gFsQVVfeXFMUGFuYV9QaGNQeUdpclRXQ3dRTTZDRTFuQVBIeGxsSXlDUWFWbXB4a010RU5ZNDhVOGtQSEN2ZGthS1NaQkRNeHNpUGtibW05OXQxZ2w3RXFfSjYxNV9Vbk56OTF4SGkwSF9NWnYy?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 구글, 코딩 비용 최대 30% 줄인 `제미나이 헬륨` 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! [네이버 버드] 네이버 밖으로 향하는 AI…새 수익모델 가능성은 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
