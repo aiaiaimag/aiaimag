@@ -1,41 +1,41 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-20
+ * 최신 업데이트: 2026-12-21
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "우주비행사가 일자리의 미래에 대해 알려주는 것",
-        "enTitle": "What Astronauts Can Teach Us About the Future of Jobs",
-        "date": "2026-12-20",
+        "koTitle": "빌 게이츠, AI가 일자리를 없앨 수 있다고 경고. 재교육의 의미는 무엇인가?",
+        "enTitle": "Bill Gates Warns AI Can End Jobs. What’s The Point Of Reskilling?",
+        "date": "2026-12-21",
         "originalDate": "2026-12-20",
-        "sourceName": "The New Indian Express",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVAxdlRBUFFpdy1Sc00wYjFlYnp3ZUdpVjJQakVvNDM3LUtXY2FnN19jVGJQUlozUVN1VHQwZDhEZjFDM3hvVWVLWk90dDhoZW1JS3djSE1yQmJma2lLSTIyVEczOU03X0RrZ084UDNZLWh0T3hZeUtnbXF6NEo2VGlVNm5CejNUTi1wcGs2U3BWT0VRWlZkNW5hQzIwMHg4ekI0TVp6Qm1scnRrRjc5VVVtSHPSAcIBQVVfeXFMTmNTMEVDTjc5WnZza0QyNjdLM1FRU2oxbGFualZVLXU2SFVqSXVUelVxbFdpZ2tZRUlOc0psMGVVU2FKOV9qT3h2ZWlyQkV1Z0Z1SnVwXzh1WW5HLVhvMXN1MzRteFFyZE5lOHZaaXltRTdsckllNm1SeGZsWXloSy02SmszYloxVGVjQ2V2S1pLU0hfRGQxa25teEo0TTNMTDFTS05TZ2JyTnlzVWw3c0RxSG9wRFh5eDBCRWxmNXhYbEE?oc=5",
+        "sourceName": "Forbes",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaV9ZTUJsY0N3RkYxVzR1bjhrVFdkUjJWTHJ2Z3o1ZFJNSm9IeVFkS2xadDJ2T0djUU9JcDFHZE9vLUVaNmFoZ2ZTekUzRE12V0FOSlMwb2lnNVFxMEE5OVU4elN3ZXBmc3h6a2ZyQzFCd09PTnRLUGIzUU5HeEdRNE1qUmNsYzFuMlpmdWQtdS15Z19Xd09qZ1NIaFYtYlM4MkkxSEVvQkhSbTU3X3IzSFVRdzRKUQ?oc=5",
         "isRepublished": false,
-        "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! 우주비행사가 일자리의 미래에 대해 알려주는 것 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "96%",
+        "analysis": "글로벌 AI 트렌드 체크! 빌 게이츠, AI가 일자리를 없앨 수 있다고 경고. 재교육의 의미는 무엇인가? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "IT 일자리에 대한 기대가 무너지고 있습니다. 인도 학생들은 AI가 자신들을 대체할 것이라고 우려하고 있습니다.",
-        "enTitle": "IT jobs promise ‘feels broken: Indian students fear AI is replacing them",
-        "date": "2026-12-20",
-        "originalDate": "2026-12-19",
-        "sourceName": "The Tribune",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWmdRandnYzJJS2loMExlUFV0Z0VGY2RZTzRRTmZUSlA4Y01jZkI0UE4zMHlINHhDYk5IUXg3c0Z6RXdZUXgwai1UMXJjb0dTUmZiNXdxa05vNi1PTnJmOXRzamFSQ29zMF9EWnJwR1pIc0pMSmRVYklmeFR6TGZIQVhNeXRTMWVFZ1pRZUZrZ3ZkZjNYRElQaDVVR0IyUFpnNmMtZENSbXB4RFlfYmRXbkJIczhuT21rUDYtMVh3M19HQdIBxgFBVV95cUxNQXFoUTRGMVdhN1RfSXlsLWlZS1ZFQ0VZYl9NYW1rS1pWX19qcFRwUVlXazVPZHFNRlZxVmtVdDM5eVlKRkFHUS1BSGpXTWh5VjhjTUdCempkdUZ3TGZWN3ZxVlpGWnpILXZUdndLclJxYzBqM2FIMXVSNFRmNEJ4Z25jaW9Pa0pDd0JkUXB5T2YxN3ByRXRsb2lOaDF6Y0h0WkhreDZtSXY4MTZqdTdNRGJwSzJ2VkFoSFJzSmxZSUs5NlNYY1E?oc=5",
+        "koTitle": "우주비행사로부터 배울 수 있는 일자리의 미래에 대한 교훈",
+        "enTitle": "What Astronauts Can Teach Us About the Future of Jobs",
+        "date": "2026-12-21",
+        "originalDate": "2026-12-20",
+        "sourceName": "The New Indian Express",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcVAxdlRBUFFpdy1Sc00wYjFlYnp3ZUdpVjJQakVvNDM3LUtXY2FnN19jVGJQUlozUVN1VHQwZDhEZjFDM3hvVWVLWk90dDhoZW1JS3djSE1yQmJma2lLSTIyVEczOU03X0RrZ084UDNZLWh0T3hZeUtnbXF6NEo2VGlVNm5CejNUTi1wcGs2U3BWT0VRWlZkNW5hQzIwMHg4ekI0TVp6Qm1scnRrRjc5VVVtSHPSAcIBQVVfeXFMTmNTMEVDTjc5WnZza0QyNjdLM1FRU2oxbGFualZVLXU2SFVqSXVUelVxbFdpZ2tZRUlOc0psMGVVU2FKOV9qT3h2ZWlyQkV1Z0Z1SnVwXzh1WW5HLVhvMXN1MzRteFFyZE5lOHZaaXltRTdsckllNm1SeGZsWXloSy02SmszYloxVGVjQ2V2S1pLU0hfRGQxa25teEo0TTNMTDFTS05TZ2JyTnlzVWw3c0RxSG9wRFh5eDBCRWxmNXhYbEE?oc=5",
         "isRepublished": false,
         "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! IT 일자리에 대한 기대가 무너지고 있습니다. 인도 학생들은 AI가 자신들을 대체할 것이라고 우려하고 있습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 우주비행사로부터 배울 수 있는 일자리의 미래에 대한 교훈 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
         "koTitle": "2032년까지 사라지는 일자리보다 더 많은 일자리가 창출될 것: 미래 일자리 보고서에 따르면 여전히 인간의 기술이 중요하다고 합니다.",
         "enTitle": "More Jobs Created Than Lost by 2032: Future Work Report Says Human Skills Still Matter",
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "originalDate": "2026-12-18",
         "sourceName": "Hope 103.2",
         "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDlPbVNtd2tPXzhYVUdxVVVmN2o3ZjR0VVBCY2V3Y1BLY1haYzhyZmdZX2J4SHU3aVNkYjNsemwyUm92Q2xqZjk1YkQ5WXNNRW42Zi1fdDJfLWx2UkpFZGVJSjdtNkdnUkUzTWRtTWxEN0VlMGN0a3hTa2lMd0ZQd2NTa3h6U0VEZ09KTG9DM2JWamRDYWxCQmhtRTdzbG8yTm1wS0x1dmZzRUFPTUN2eEtGS01KUQ?oc=5",
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "대국민 인공지능(AI) 서비스 '모두의 AI' 와 살아본 하루 \"내가 받을 수 있는 혜택을 찾아주니 정말 살맛난다\"",
-        "enTitle": "대국민 인공지능(AI) 서비스 '모두의 AI' 와 살아본 하루 \"내가 받을 수 있는 혜택을 찾아주니 정말 살맛난다\"",
-        "date": "2026-12-20",
-        "originalDate": "2026-12-19",
-        "sourceName": "국민뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YSU91YWxJY1BWTXFHV1FweE5RN0ZqSHZkWHVnR3gwLWFKLUlySFpoSkVwS0tVUE9tMTV5V3ZYSUp6S1VNYWpqR2FB?oc=5",
+        "koTitle": "이미 ‘돈 내는 고객’ 생겼다…韓 AI 서비스 수익화 속도",
+        "enTitle": "이미 ‘돈 내는 고객’ 생겼다…韓 AI 서비스 수익화 속도",
+        "date": "2026-12-21",
+        "originalDate": "2026-12-20",
+        "sourceName": "이데일리",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOclhXZENzcnhURXAwV2h3dHRwdnhONHoyb1laZWZoSmVLQXpFYkthU2dXLVR3azFOQXVkS1dtenRoSkoxeEw3TEx6NUlWa21HNkI5QjRWMTZrTHlfQzVSclVjWVRpZ0N6YXVVM01jOEo5NjF3VHhxZWxfY0tNRllSMw?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 대국민 인공지능(AI) 서비스 '모두의 AI' 와 살아본 하루 \"내가 받을 수 있는 혜택을 찾아주니 정말 살맛난다\" 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "99%",
+        "analysis": "2030을 위한 AI 실무 팁! 이미 ‘돈 내는 고객’ 생겼다…韓 AI 서비스 수익화 속도 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
-        "enTitle": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
-        "date": "2026-12-20",
-        "originalDate": "2026-12-19",
-        "sourceName": "AI타임스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qSTZsal9HWTJtOXRreDZDR3hObDhzMV9abnFYSnFxUDBLUG5JUGl1bnctRFJqWDNpNW1qcEQxTVlsQ2RzVjJHSWlnRmExSUZob0Vrc1dZU245bVpKVkRoVnNyR3FYaXRxUHc?oc=5",
+        "koTitle": "블루파머스, 소상공인 대상 ‘AI 미디어 콘텐츠’ 서비스 출시",
+        "enTitle": "블루파머스, 소상공인 대상 ‘AI 미디어 콘텐츠’ 서비스 출시",
+        "date": "2026-12-21",
+        "originalDate": "2026-12-21",
+        "sourceName": "한국일보",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IcEV4VHV3OHRwUWVheWNuWDZwb2k2bVNWNGVhMnlTUGllMFhkSklqcFpldHVnMkhBS1JkdGZCWlJrWWIzTjdwcnVIVWd6cXIzSHZiYUJ1OGpuc1lsSTJwMFFwWXAxeFpXOUxMU0tn0gFzQVVfeXFMTjVhSDQ3ckNxSFFnaFFTOW03YmN1dk9WUkxpMjZuZklxN2JaVnRCUU0tTlFPaVkyall1QWJQMl9RdzJ3bWdSWW94X3A1RVZkcUZFTjZpUEtOSkU5ZUJjdW1XXzRncGlVV25laW1HN2pueDBMYw?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "99%",
+        "analysis": "2030을 위한 AI 실무 팁! 블루파머스, 소상공인 대상 ‘AI 미디어 콘텐츠’ 서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "[네이버 버드] 네이버 밖으로 향하는 AI…새 수익모델 가능성은",
-        "enTitle": "[네이버 버드] 네이버 밖으로 향하는 AI…새 수익모델 가능성은",
-        "date": "2026-12-20",
-        "originalDate": "2026-12-20",
-        "sourceName": "블로터",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ia2RabXdxS2d0SmdYWkpvYy10WFhNLV9tbGluMGk0cEt4cGFLV2dWblZHSGJVWGd4WjVSaHhZRUJHck9rVm5ZZTl4dm4tNFgzcWN1em1MaG9nY3A4YlAtbVJ0alo3RFdF0gFsQVVfeXFMUGFuYV9QaGNQeUdpclRXQ3dRTTZDRTFuQVBIeGxsSXlDUWFWbXB4a010RU5ZNDhVOGtQSEN2ZGthS1NaQkRNeHNpUGtibW05OXQxZ2w3RXFfSjYxNV9Vbk56OTF4SGkwSF9NWnYy?oc=5",
+        "koTitle": "미래에셋운용, 신한은행과 퇴직연금 AI 일임서비스 출시",
+        "enTitle": "미래에셋운용, 신한은행과 퇴직연금 AI 일임서비스 출시",
+        "date": "2026-12-21",
+        "originalDate": "2026-12-21",
+        "sourceName": "글로벌이코노믹",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2RlR1R3em1uXzJxNHVWcTdpLTJ3bEdFQ1NKRTZkN3RWSEV1dkNsZkhmUlNqY283ZndRWmROQmNaenBPTVVLVzJrRDdPSzZOREQ2Rkc2Q3ByTFRSdXdMTHJrZXl4Qk54c0pxbnBvRzlndW5RanZnOEhUOXN0ZUpCZ1o3QWo?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! [네이버 버드] 네이버 밖으로 향하는 AI…새 수익모델 가능성은 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! 미래에셋운용, 신한은행과 퇴직연금 AI 일임서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
