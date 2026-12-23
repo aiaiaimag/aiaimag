@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-22
+ * 최신 업데이트: 2026-12-23
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "백악관의 새로운 AI 일자리 허브에서는 대규모 해고가 없을 것으로 보입니다. 스탠퍼드대 데이터에 따르면 젊은 근로자의 임금이 19% 뒤처진 것으로 나타났습니다.",
-        "enTitle": "The White House's new AI jobs hub sees no mass layoffs. Stanford data shows young workers 19% behind",
-        "date": "2026-12-22",
-        "originalDate": "2026-12-21",
-        "sourceName": "Fortune",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtdkpDZ0NoSlNJWGVLa18yTE50c2xXWkpTTmVDbHRVRDI2T3h4NVl3Q04wN0Rqc0NFMFBmdVByV01iRkg2RXdIR01kQzczVjZGZXZRMGJZcHZ6UXlham9ZV3g5Z3dwelFudUpIdjlyb1huLXJoZHlRMEYxYw?oc=5",
+        "koTitle": "2026년, AI는 업무 방식을 변화시켰습니다. 하지만 대부분의 사람들이 예상했던 것과는 다릅니다.",
+        "enTitle": "AI changed work in 2026 – just not how most predicted",
+        "date": "2026-12-23",
+        "originalDate": "2026-12-22",
+        "sourceName": "The Guardian",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05bWZ1UUluU1hTbjU4VFRNRDBTclREVUVaeTVHMWR6MTBJaF9lbklRdlFiWVJaeEtLMGdXUjRUUnpRSmo5aDNFWDBVZ3h1ejNzTGplMTVSaklGWk1fNkFpQVdTTDNhSHZKV0t0bDBWUS1NOUw1djN6dWM4TQ?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "글로벌 AI 트렌드 체크! 백악관의 새로운 AI 일자리 허브에서는 대규모 해고가 없을 것으로 보입니다. 스탠퍼드대 데이터에 따르면 젊은 근로자의 임금이 19% 뒤처진 것으로 나타났습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "97%",
+        "analysis": "글로벌 AI 트렌드 체크! 2026년, AI는 업무 방식을 변화시켰습니다. 하지만 대부분의 사람들이 예상했던 것과는 다릅니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "미국 Workforce Hub가 AI의 일자리 영향력을 추적합니다",
-        "enTitle": "US Workforce Hub Tracks AI’s Impact on Jobs",
-        "date": "2026-12-22",
-        "originalDate": "2026-12-21",
-        "sourceName": "TechRepublic",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oZXlMZEZoU3huSU9XTWpLZVREMWRKODNXd0hRMi1lNWNqY0J4MXZ2RTEyU3dKUmJPdzN0aFZIMlc0dGM2YUNHM3N4aE00SUNyYVVZTzBmSVdTZEZ5dzJ6Q2tZNkNZWVR2M09kUjY5U2NTMURJaFItdHF4cw?oc=5",
+        "koTitle": "일자리의 미래: AI 기반 인력에서 인간의 기술이 중요한 이유",
+        "enTitle": "The future of jobs: Why human skills matter in an AI-driven workforce",
+        "date": "2026-12-23",
+        "originalDate": "2026-12-22",
+        "sourceName": "safety4sea",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanlfNG5tbDhNT0p1aGRsVXFSTmZrOXYwM2ctU0RFTUFTY0ZJMFh3bU5XcUVzTXp6dzIyUDBZRGYtaG1ZNnktSHhNam5aU1Rfc25DNkMzdUNRUDczczV5SXlzVjBzUUxzWlJkRi1GTnpGZTZobm9USTVpWlJvQW1MYmV4UjJfRzRMRlRTakM0SUcxQTV0MFd2YmkwNA?oc=5",
         "isRepublished": false,
         "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! 미국 Workforce Hub가 AI의 일자리 영향력을 추적합니다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 일자리의 미래: AI 기반 인력에서 인간의 기술이 중요한 이유 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "세계경제포럼, AI가 글로벌 고용에 미치는 영향에 대한 '2027년 일자리의 미래' 보고서 발표",
-        "enTitle": "World Economic Forum Releases Future of Jobs Report 2027 on AI's Impact on Global Employment",
-        "date": "2026-12-22",
-        "originalDate": "2026-12-21",
-        "sourceName": "Benzinga",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb2NoNWlXalV2MkhZam8zajNuWlBJaUFmV1dGcmhEOE1YLWJkRWtqNjNZMHYwS1BQdkZxZnAzOWlBemU2c0d2V3M0ZWhVNl8zTHFvLTlCZjFmQmZfbVZJRFBaM3pfMXRNaXhsOFJCM21mb24wUUpqanRMU2ZlTThEaUY1RnVjd0UyWGVLaEZGR2pLMzlZZ2FmZFBVbFdvYkkzSnFFbXZYZEZIQTQ5YnhDWGhrZjB1bjU2LVdLZXY1Tm1lT2s?oc=5",
+        "koTitle": "2026년 AI와 일자리: 사라지고 있는 직업과 새롭게 떠오르고 있는 직업은 무엇인가요?",
+        "enTitle": "AI And Jobs In 2026: Which Professions Are Being Disrupted And Which Are Emerging?",
+        "date": "2026-12-23",
+        "originalDate": "2026-12-22",
+        "sourceName": "News18",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMno4SFNqRFUxbThqRjllQWhWaVdleW1HQ1lTWWFxLXZiY3o3d0pJaW5PRnpyQlhZZlkxUXA3UUtxQ3lqZjd3MG0weGtYeThRWWpSMkVsYjZuSnJvUGJJZDFqM2dxVmN1RXk4SDZuSU12MW1UcmxwYkgzLVlJYV9xaDFGYVZka2lvUnFscnRxSmlETUxaeGJKclc3N2NzOUs1SlhsNmNJY2swbHPSAbABQVVfeXFMUHVsRGlwZGVZVFgxcTQ3M05zTHFZd1dfVjh5dUExTWtEdjRZS1d5R3JGQ0hXaWk1VGpERjQ2ZzRIRDVKQTJTQk5RaEREY1JmWjlBZlBhV01WRlhFWFJ1RXhLZDBzU1lZLV9ta3ZFdWdkcXJJWmFLT3hMNllkS2tFcFBldVB5YXhLbUtFT0RZR0dqVW5ZZTdwSGNCRWFHMkJOLUxBbm1oZjAwdjRWUUVyZWk?oc=5",
         "isRepublished": false,
         "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! 세계경제포럼, AI가 글로벌 고용에 미치는 영향에 대한 '2027년 일자리의 미래' 보고서 발표 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 2026년 AI와 일자리: 사라지고 있는 직업과 새롭게 떠오르고 있는 직업은 무엇인가요? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "앤트로픽, 클로드 오퍼스·소넷 5.6 공개…성능 높이고 가격 동결",
-        "enTitle": "앤트로픽, 클로드 오퍼스·소넷 5.6 공개…성능 높이고 가격 동결",
-        "date": "2026-12-22",
-        "originalDate": "2026-12-22",
+        "koTitle": "로앤컴퍼니 법률 AI ‘슈퍼로이어’, 챗봇 클로드에서도 쓴다… 연동 기능 출시",
+        "enTitle": "로앤컴퍼니 법률 AI ‘슈퍼로이어’, 챗봇 클로드에서도 쓴다… 연동 기능 출시",
+        "date": "2026-12-23",
+        "originalDate": "2026-12-23",
         "sourceName": "Chosunbiz",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGEwcEh3RzdmbVNtYlI5SVFaWGxBWmE3X2FTWG0walBFWVZYTkZEeGczNlhia3hremlSbmR4MWdXSnpmdDZueGI2bDFIeGhrSUw2cHFLcDlkLUpoNUVNU3MxZ3FTdV9Fb0UtZ2RQR1UwWTEyUXJFWmxDN0JsRmt6QjJ30gGWAUFVX3lxTE1rdC1pRnBDbnkxSFI0T0pXX05HOWFETFFvUUFRR2hvQ0l5MkhIRmxJd2lvVkF3RzVydzN3SzdIMlZYX3hiOHNvNzRPUmc5WThsMnZfdjlfWjQ5ZC1sQUVVYVh3MXQ5Y25qUDVnSHhjS3lYRVZkN1pYRXZieV9SNzhQS2xETnhldjlBaFFxVWR1c0lKbzVoZw?oc=5",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYTN4LTIzSkt6QWVJcjI2ckpDeEo2RjltcUtPQWM3SVB2OGFja0xuRFlxQ0VHbmV6Mm91aU1DZ2VTUEFuc1UtQl9IY01qdjcweEs4bnJUMWN5dW85WFlUUEc4aDJyYU1DM0dvc0xGcHJMZnd0WExkOVY5LTNHcG9nTzN3d9IBlwFBVV95cUxPdmlCeXpFWGxMeVR3YkFSS0wtemRIZkJTdHhYM3VJNTFOaWFtWWx1c0VNaW5wWUUyRHpjYUdrUkpsZEREYi1Cb3A3NE90SFg5elBiTElUd0Rlc3Vib1FfMUdSRm56bHd2RmR3S0xnbzdKUFZrS01ERWZkeGpOaGF3akhZUDUtdGJFV3dONTFEV1BMckc4eGNZ?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽, 클로드 오퍼스·소넷 5.6 공개…성능 높이고 가격 동결 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 로앤컴퍼니 법률 AI ‘슈퍼로이어’, 챗봇 클로드에서도 쓴다… 연동 기능 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "키움증권, AI 조건검색 자동답변 서비스 출시",
-        "enTitle": "키움증권, AI 조건검색 자동답변 서비스 출시",
-        "date": "2026-12-22",
-        "originalDate": "2026-12-22",
-        "sourceName": "코리아리포트",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQelRBdExqVjFSaEY5dHFMS0l0RDJSZ29hbzdhb2Y0SVExY3pCd0dNaTFnVVY4Y1VUb1k0cmxxdTJXUXRBUEhIQWdzQjZ4YXhUc1VNanBFRUNPXzhPRURfMjJ0Ty1JZW9SNUo5N1ViYUM?oc=5",
+        "koTitle": "트레멘더스랩스, AI 사진 정리 앱 '퍼플트리' 출시…포토북 제작 지원",
+        "enTitle": "트레멘더스랩스, AI 사진 정리 앱 '퍼플트리' 출시…포토북 제작 지원",
+        "date": "2026-12-23",
+        "originalDate": "2026-12-23",
+        "sourceName": "전자신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zLU1mMl84RWV4Y0wxazlmbG1XcmlxTUtwdkplSXduLVZ1eGw4SGdsRklBdVI0NmNuY3lTTGJ0cU5MMzVuT0NOazlEUDg0UQ?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 키움증권, AI 조건검색 자동답변 서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 트레멘더스랩스, AI 사진 정리 앱 '퍼플트리' 출시…포토북 제작 지원 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "코오롱베니트, 스마트홈·모바일 앱에 AI 에이전트 적용 서비스 출시",
-        "enTitle": "코오롱베니트, 스마트홈·모바일 앱에 AI 에이전트 적용 서비스 출시",
-        "date": "2026-12-22",
-        "originalDate": "2026-12-21",
-        "sourceName": "AI타임스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1INlgwck1mdlVpTzRqTjNhZ1p3X2RRLWpZVG4yTFJoNDdEVHFpN0F5UFhmUEJHNXYxNDRhNFEwanEwdHc5MDdRMDJSRnQtbTJYWkN1cUhRaGdCVFpETm1iVGRZa3ZWaUtXTkE?oc=5",
+        "koTitle": "트레멘더스랩스, AI 사진 정리 앱 '퍼플트리' 출시",
+        "enTitle": "트레멘더스랩스, AI 사진 정리 앱 '퍼플트리' 출시",
+        "date": "2026-12-23",
+        "originalDate": "2026-12-23",
+        "sourceName": "IT조선",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NOHhQajFQRTU0Wm1tZC1oOER5TDZaWUYyVnR3SV9LYzZYUjJQUG5qRmtMMzFuZWNlM1dFTTYwMWVLMTA2OWRSWmdZOGZvd2w0dTBjVUtpZ3c2b3o0YmtvVWRUMV95UV9Cd19wS284NnTSAXRBVV95cUxQdEo0WlhpcTV1TkFWemJRTTlkTlJLNWdBa0s2d3lfYmdIQXEyQ3NYTXJneFBfLUk1ajNUbl9nRHlYLWZxRElwLXlLVVY1MlJ5aUxiV1c3LVRfMzVwMXE0aW1fVklGSTkyOU5paXpMbmZkYWd5NA?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 코오롱베니트, 스마트홈·모바일 앱에 AI 에이전트 적용 서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 트레멘더스랩스, AI 사진 정리 앱 '퍼플트리' 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
