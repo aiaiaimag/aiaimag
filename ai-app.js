@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-24
+ * 최신 업데이트: 2026-12-25
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "AI와 일자리의 미래: WEF 2027년 전망은 이야기의 절반에 불과합니다",
-        "enTitle": "AI and the future of jobs: The WEF 2027 forecast tells only half the story",
-        "date": "2026-12-24",
-        "originalDate": "2026-12-23",
-        "sourceName": "Firstpost",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQW5HNXRCcGtPT2ZiQ29SNXJQRmROQUZITHlab3JieDlTOXJwMjlTOERfS3hWc0tWVUpTeUdKM2ZZLUMzQ0hpTExrQWNvbWJJU2RGREVZVHNwOGNURG5yQkt4QWhVOVd2aTE3ZUpsTEJzLUlBVEYxckJSN3lWQ3o1RnU1UXU1MjU0dG1OeTBFdV9QZFRkS3h5eW1iLTVqMHhTTDhQT0l6VkcyeDJodm5ZSXV0S3lhblI5QVlYeTZB0gHDAUFVX3lxTE82SWIyS0RCMXBGbG5uekFDOXdtOTV3VFFrUV9laUlEMkV1Q1VDblYybTYzbGdyVHYzRk1HTHljNldidWxmZEJSWEFXUnBNY3RmeHlxU0lpVDY1azRMc002Wm00RGpzRDRkZXhPLWhrYm9pVXVKd0xMb19KWnl2Zk0zcUE5OWZTOThYdnJsRkphR1dWTndQMU96UHU1Z241djlEb2FwVEpsZHBXTDhtc2tlMjFEV3kyaWFIOXNJOGRZNnFxMA?oc=5",
+        "koTitle": "2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것",
+        "enTitle": "Future of Jobs Report 2027: What Employers Want From Graduates",
+        "date": "2026-12-25",
+        "originalDate": "2026-12-24",
+        "sourceName": "UC Today",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREJtMnhpNFVRN092cXRwaWJIM01Tb0x2OHBHMm5EbDd1VjRNR0p2QXhsb1RzRnVJd083bHdvamtyY0tmYktGeTNaZUVFaUVadTNqVVVDVmtaVWJlZ3E2RlAzQ0VyMlZaaWxkdjdDMzJOQ3lNR2hsTklLSjBfellxZmRUZTJORDVF?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! AI와 일자리의 미래: WEF 2027년 전망은 이야기의 절반에 불과합니다 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "AI는 2026년에 업무 방식을 변화시켰지만, 대부분의 사람들이 예측한 방식과는 달랐습니다.",
-        "enTitle": "AI changed work in 2026 – just not how most predicted",
-        "date": "2026-12-24",
-        "originalDate": "2026-12-22",
-        "sourceName": "The Guardian",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05bWZ1UUluU1hTbjU4VFRNRDBTclREVUVaeTVHMWR6MTBJaF9lbklRdlFiWVJaeEtLMGdXUjRUUnpRSmo5aDNFWDBVZ3h1ejNzTGplMTVSaklGWk1fNkFpQVdTTDNhSHZKV0t0bDBWUS1NOUw1djN6dWM4TQ?oc=5",
+        "koTitle": "호주의 AI 예측에 따르면 초기 경력 성과가 저조한 것으로 나타났습니다.",
+        "enTitle": "Australia’s AI forecast shows weaker early-career outcomes",
+        "date": "2026-12-25",
+        "originalDate": "2026-12-24",
+        "sourceName": "Quasa.io",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVFZbHR5bUNpNVNzc3hJNFlzOVVUaFZ2V255NFNWOHBrQV9rTzRZSFhyam50bmJXZ2FweEM3QnhNSDQ4V0k5OGt4dXpucVA4SFJMc0c2SjBjaGRCWGwxVDViMFcwZFNUd3VJcFBsd0RBRktsVE9hZnpWS0JpU0tpTUhpTVRWdjBrc0pIWTl3U2tVQ1pFSEJN?oc=5",
         "isRepublished": false,
-        "viralRate": "94%",
-        "analysis": "글로벌 AI 트렌드 체크! AI는 2026년에 업무 방식을 변화시켰지만, 대부분의 사람들이 예측한 방식과는 달랐습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! 호주의 AI 예측에 따르면 초기 경력 성과가 저조한 것으로 나타났습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "일자리의 미래: AI 기반 인력에서 인간의 역량이 중요한 이유",
-        "enTitle": "The future of jobs: Why human skills matter in an AI-driven workforce",
-        "date": "2026-12-24",
-        "originalDate": "2026-12-22",
-        "sourceName": "safety4sea",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanlfNG5tbDhNT0p1aGRsVXFSTmZrOXYwM2ctU0RFTUFTY0ZJMFh3bU5XcUVzTXp6dzIyUDBZRGYtaG1ZNnktSHhNam5aU1Rfc25DNkMzdUNRUDczczV5SXlzVjBzUUxzWlJkRi1GTnpGZTZobm9USTVpWlJvQW1MYmV4UjJfRzRMRlRTakM0SUcxQTV0MFd2YmkwNA?oc=5",
+        "koTitle": "영국, 조기 AI 일자리 지원 제안. 세부 사항은 봄에 발표 예정",
+        "enTitle": "Britain proposes early AI job help; details await spring",
+        "date": "2026-12-25",
+        "originalDate": "2026-12-24",
+        "sourceName": "Quasa.io",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbk4xb3YwbHI0dW4wb0VVd1NsLUVKMm9QNG9xQWFzaldCQ2FhQnZQdVBPUk9aQ05hak5IZzVlU2FiaUs2NEczN1g1V2hDYWFId1htbG9SUmZZSjR2cmlSdlVyN0IyS3RXc2ZNNEtMX3V0TFJlZFBHT1ViZU94Rml4UzdzZy1FaWtrTWpOMDhveEx6dTBMX0hKNjNONF8?oc=5",
         "isRepublished": false,
-        "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! 일자리의 미래: AI 기반 인력에서 인간의 역량이 중요한 이유 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! 영국, 조기 AI 일자리 지원 제안. 세부 사항은 봄에 발표 예정 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -53,8 +53,8 @@ const generalTrendingData = [
         "rank": 1,
         "koTitle": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
         "enTitle": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
-        "date": "2026-12-24",
-        "originalDate": "2026-12-23",
+        "date": "2026-12-25",
+        "originalDate": "2026-12-24",
         "sourceName": "요즘IT",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oSk9Lb0VwdnFuZUNhYWhGc1B4SG5IV2N4ZjU5MGlCTHZ4SDl0UnRaU0d4SjdxWHF5WGxZQXE3MXBXTDdpcG1remRQbFFNa1hMTHVzcUxESjhsQQ?oc=5",
         "isRepublished": false,
@@ -64,28 +64,28 @@ const generalTrendingData = [
     },
     {
         "rank": 2,
-        "koTitle": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨",
-        "enTitle": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨",
-        "date": "2026-12-24",
-        "originalDate": "2026-12-23",
-        "sourceName": "연합뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bnZoUGJ6MEFXM0UwRW81VDV0SzRXRzk4d21aVzkzWkpGS2dkVGJqNFptN1BqY1Q0RnBnQ1pjVmxkVlF3MFEyMXM2V0RxeU5rS0ZUM1pXOTFDTjjSAWBBVV95cUxNUjFBZnF4Sm96RjktdHo4TnRLMWJudE5CeFJkVjVXeThLeXh2cmt3allJcVNxVGZ0QzhlRTE4dWpFaThvSmtOMDRwdjZ0OGhMSjlacVZXLTBTWTlyWXRVWnI?oc=5",
+        "koTitle": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시",
+        "enTitle": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시",
+        "date": "2026-12-25",
+        "originalDate": "2026-12-24",
+        "sourceName": "아주경제",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9neXlRZmlsWDhzS3RkTTRXbFd6R0x1aUd1OXg4WmtFMk4xeTM3cnY0SnlWdnJFR2FZbDlINzh4d1AteGtaYU9uMThxRXlzd0lOYXpSVFNZWjFxZw?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 예보, 생성형 AI 안내 서비스 '예솜AI' 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만",
-        "enTitle": "네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만",
-        "date": "2026-12-24",
-        "originalDate": "2026-12-24",
-        "sourceName": "연합뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XdXlKOG4tR3pNOEFwdGlzQmxhYV9NTnVKSGpjOFd6ZGFDc1Exa2wza0lBQWFXM1I4c01HVjZtNWljSUEyaWJqbG1xWU5xVW1oeHRjX0JWcUpHWEHSAWBBVV95cUxQdml6dDg5amFYdU41UWRtelRWY2FfRy1GTEdBMDdnSElVMi1wYnFaOE1jX2wzQUluYXJyZmxLT0VVbF9rWmFDUmVkQlNkZWFfX3kwbkhOQ0R2eDVha3dBMkM?oc=5",
+        "koTitle": "앤트로픽 클로드, 회계 AI 평가 1위…구글 제미나이 제쳤다",
+        "enTitle": "앤트로픽 클로드, 회계 AI 평가 1위…구글 제미나이 제쳤다",
+        "date": "2026-12-25",
+        "originalDate": "2026-12-25",
+        "sourceName": "이데일리",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3VObUFwajh2OXBGb2RWSHVZWkV4Vjh6dmM0UGJWeF9sMy1Sb1IyVnM4YjdYdTZXdThHQldhUVkxNFVINnBka19fcGtFQ1ZfTllhMTVjYVpscVNPQTNXSWQybEQ0M2wxNVpZTTA3N29sQlhWS3VrUzM4MDBLVXktMA?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽 클로드, 회계 AI 평가 1위…구글 제미나이 제쳤다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
