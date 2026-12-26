@@ -1,7 +1,7 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-25
+ * 최신 업데이트: 2026-12-26
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
@@ -10,37 +10,37 @@ const aiNewsData = [
         "rank": 1,
         "koTitle": "2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것",
         "enTitle": "Future of Jobs Report 2027: What Employers Want From Graduates",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "originalDate": "2026-12-24",
         "sourceName": "UC Today",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREJtMnhpNFVRN092cXRwaWJIM01Tb0x2OHBHMm5EbDd1VjRNR0p2QXhsb1RzRnVJd083bHdvamtyY0tmYktGeTNaZUVFaUVadTNqVVVDVmtaVWJlZ3E2RlAzQ0VyMlZaaWxkdjdDMzJOQ3lNR2hsTklLSjBfellxZmRUZTJORDVF?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
+        "viralRate": "91%",
         "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "호주의 AI 예측에 따르면 초기 경력 성과가 저조한 것으로 나타났습니다.",
+        "koTitle": "호주의 AI 예측에 따르면 초반 경력 성과가 저조한 것으로 나타났습니다.",
         "enTitle": "Australia’s AI forecast shows weaker early-career outcomes",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "originalDate": "2026-12-24",
         "sourceName": "Quasa.io",
         "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVFZbHR5bUNpNVNzc3hJNFlzOVVUaFZ2V255NFNWOHBrQV9rTzRZSFhyam50bmJXZ2FweEM3QnhNSDQ4V0k5OGt4dXpucVA4SFJMc0c2SjBjaGRCWGwxVDViMFcwZFNUd3VJcFBsd0RBRktsVE9hZnpWS0JpU0tpTUhpTVRWdjBrc0pIWTl3U2tVQ1pFSEJN?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! 호주의 AI 예측에 따르면 초기 경력 성과가 저조한 것으로 나타났습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "90%",
+        "analysis": "글로벌 AI 트렌드 체크! 호주의 AI 예측에 따르면 초반 경력 성과가 저조한 것으로 나타났습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
         "koTitle": "영국, 조기 AI 일자리 지원 제안. 세부 사항은 봄에 발표 예정",
         "enTitle": "Britain proposes early AI job help; details await spring",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "originalDate": "2026-12-24",
         "sourceName": "Quasa.io",
         "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbk4xb3YwbHI0dW4wb0VVd1NsLUVKMm9QNG9xQWFzaldCQ2FhQnZQdVBPUk9aQ05hak5IZzVlU2FiaUs2NEczN1g1V2hDYWFId1htbG9SUmZZSjR2cmlSdlVyN0IyS3RXc2ZNNEtMX3V0TFJlZFBHT1ViZU94Rml4UzdzZy1FaWtrTWpOMDhveEx6dTBMX0hKNjNONF8?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
+        "viralRate": "90%",
         "analysis": "글로벌 AI 트렌드 체크! 영국, 조기 AI 일자리 지원 제안. 세부 사항은 봄에 발표 예정 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
-        "enTitle": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
-        "date": "2026-12-25",
-        "originalDate": "2026-12-24",
-        "sourceName": "요즘IT",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oSk9Lb0VwdnFuZUNhYWhGc1B4SG5IV2N4ZjU5MGlCTHZ4SDl0UnRaU0d4SjdxWHF5WGxZQXE3MXBXTDdpcG1remRQbFFNa1hMTHVzcUxESjhsQQ?oc=5",
+        "koTitle": "네이버 AI 비서 ‘버드’, 출시 8일 만에 앱마켓 1위…메타 앱 제치고 돌풍",
+        "enTitle": "네이버 AI 비서 ‘버드’, 출시 8일 만에 앱마켓 1위…메타 앱 제치고 돌풍",
+        "date": "2026-12-26",
+        "originalDate": "2026-12-25",
+        "sourceName": "위런치",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jaW11WWdmQ09RODd2bWxUc0M4clhuZjVkelFDb2xseUNhLXFLWTBwUVpIem00Y00tQmZUR3VEdGNpNkQ1elB4c0JVbUJrVE1HOXJaUXBaR1k5UWFVbWpnMkNLTjM?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 네이버 AI 비서 ‘버드’, 출시 8일 만에 앱마켓 1위…메타 앱 제치고 돌풍 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시",
-        "enTitle": "예보, 생성형 AI 안내 서비스 '예솜AI' 출시",
-        "date": "2026-12-25",
-        "originalDate": "2026-12-24",
-        "sourceName": "아주경제",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9neXlRZmlsWDhzS3RkTTRXbFd6R0x1aUd1OXg4WmtFMk4xeTM3cnY0SnlWdnJFR2FZbDlINzh4d1AteGtaYU9uMThxRXlzd0lOYXpSVFNZWjFxZw?oc=5",
+        "koTitle": "[그래픽] AI 비서 9종 비교…내 생활에 맞는 서비스는",
+        "enTitle": "[그래픽] AI 비서 9종 비교…내 생활에 맞는 서비스는",
+        "date": "2026-12-26",
+        "originalDate": "2026-12-25",
+        "sourceName": "뉴시스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xVEhZZ2lna0pKNTJiNjJLWHJFczhDOW5IRXBacXo5Y3c2OTVNMVpVay0yUTBiOGxXYjR4UzZlZ1JZNmw3WkpoOTdsU184MGlOLUhGUDA0ejhLdTVETktlcw?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 예보, 생성형 AI 안내 서비스 '예솜AI' 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "98%",
+        "analysis": "2030을 위한 AI 실무 팁! [그래픽] AI 비서 9종 비교…내 생활에 맞는 서비스는 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "앤트로픽 클로드, 회계 AI 평가 1위…구글 제미나이 제쳤다",
-        "enTitle": "앤트로픽 클로드, 회계 AI 평가 1위…구글 제미나이 제쳤다",
-        "date": "2026-12-25",
+        "koTitle": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+        "enTitle": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+        "date": "2026-12-26",
         "originalDate": "2026-12-25",
-        "sourceName": "이데일리",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3VObUFwajh2OXBGb2RWSHVZWkV4Vjh6dmM0UGJWeF9sMy1Sb1IyVnM4YjdYdTZXdThHQldhUVkxNFVINnBka19fcGtFQ1ZfTllhMTVjYVpscVNPQTNXSWQybEQ0M2wxNVpZTTA3N29sQlhWS3VrUzM4MDBLVXktMA?oc=5",
+        "sourceName": "AI타임스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwX0tKbXlWOEdRdFhGRVZ3WXNEc2hPT3R4MzMySFk5d0lMZTdkUGNMSHZjd3dSSUlBUU9JNU4tbnVQdmcwZ29UUGthMnZSTkJUZGZWN2l0SU96Q0N3bVUyaDRvUFh3YlpjbXc?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 앤트로픽 클로드, 회계 AI 평가 1위…구글 제미나이 제쳤다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! 클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
