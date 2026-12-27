@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-26
+ * 최신 업데이트: 2026-12-27
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
+        "koTitle": "AI에 적응하시나요? 인간을 잊지 마세요!",
+        "enTitle": "Adapting to AI? Just don’t forget the humans!",
+        "date": "2026-12-27",
+        "originalDate": "2026-12-26",
+        "sourceName": "Luxembourg Times",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnRDdUtUQklTTDZma2Vta0gyQkFHbVVPM0xuamg0ZEx4dHRfek1vVlROTkxtQ1kxdFlIdEVPRmJSZDA1UkZMRXpMVDFoejV4SkJXMnlfRWpndkp0cXlDemxyaXNVMU1NRVhxWTJ3aURQZWE2ZTFxRkE1VW9lMVozNVRUaDltZEJVRDdoT1NpZ2IyMjA4WXBnaDZ2dkV3d29NeWc?oc=5",
+        "isRepublished": false,
+        "viralRate": "90%",
+        "analysis": "글로벌 AI 트렌드 체크! AI에 적응하시나요? 인간을 잊지 마세요! 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "isTopPick": true
+    },
+    {
+        "rank": 2,
         "koTitle": "2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것",
         "enTitle": "Future of Jobs Report 2027: What Employers Want From Graduates",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "originalDate": "2026-12-24",
         "sourceName": "UC Today",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREJtMnhpNFVRN092cXRwaWJIM01Tb0x2OHBHMm5EbDd1VjRNR0p2QXhsb1RzRnVJd083bHdvamtyY0tmYktGeTNaZUVFaUVadTNqVVVDVmtaVWJlZ3E2RlAzQ0VyMlZaaWxkdjdDMzJOQ3lNR2hsTklLSjBfellxZmRUZTJORDVF?oc=5",
         "isRepublished": false,
         "viralRate": "91%",
-        "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
-        "isTopPick": true
+        "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
-        "rank": 2,
-        "koTitle": "호주의 AI 예측에 따르면 초반 경력 성과가 저조한 것으로 나타났습니다.",
+        "rank": 3,
+        "koTitle": "호주의 AI 예측에 따르면 초기 경력 성과가 저조한 것으로 나타났습니다.",
         "enTitle": "Australia’s AI forecast shows weaker early-career outcomes",
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "originalDate": "2026-12-24",
         "sourceName": "Quasa.io",
         "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeVFZbHR5bUNpNVNzc3hJNFlzOVVUaFZ2V255NFNWOHBrQV9rTzRZSFhyam50bmJXZ2FweEM3QnhNSDQ4V0k5OGt4dXpucVA4SFJMc0c2SjBjaGRCWGwxVDViMFcwZFNUd3VJcFBsd0RBRktsVE9hZnpWS0JpU0tpTUhpTVRWdjBrc0pIWTl3U2tVQ1pFSEJN?oc=5",
         "isRepublished": false,
         "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! 호주의 AI 예측에 따르면 초반 경력 성과가 저조한 것으로 나타났습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
-    },
-    {
-        "rank": 3,
-        "koTitle": "영국, 조기 AI 일자리 지원 제안. 세부 사항은 봄에 발표 예정",
-        "enTitle": "Britain proposes early AI job help; details await spring",
-        "date": "2026-12-26",
-        "originalDate": "2026-12-24",
-        "sourceName": "Quasa.io",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbk4xb3YwbHI0dW4wb0VVd1NsLUVKMm9QNG9xQWFzaldCQ2FhQnZQdVBPUk9aQ05hak5IZzVlU2FiaUs2NEczN1g1V2hDYWFId1htbG9SUmZZSjR2cmlSdlVyN0IyS3RXc2ZNNEtMX3V0TFJlZFBHT1ViZU94Rml4UzdzZy1FaWtrTWpOMDhveEx6dTBMX0hKNjNONF8?oc=5",
-        "isRepublished": false,
-        "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! 영국, 조기 AI 일자리 지원 제안. 세부 사항은 봄에 발표 예정 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 호주의 AI 예측에 따르면 초기 경력 성과가 저조한 것으로 나타났습니다. 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "네이버 AI 비서 ‘버드’, 출시 8일 만에 앱마켓 1위…메타 앱 제치고 돌풍",
-        "enTitle": "네이버 AI 비서 ‘버드’, 출시 8일 만에 앱마켓 1위…메타 앱 제치고 돌풍",
-        "date": "2026-12-26",
-        "originalDate": "2026-12-25",
-        "sourceName": "위런치",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jaW11WWdmQ09RODd2bWxUc0M4clhuZjVkelFDb2xseUNhLXFLWTBwUVpIem00Y00tQmZUR3VEdGNpNkQ1elB4c0JVbUJrVE1HOXJaUXBaR1k5UWFVbWpnMkNLTjM?oc=5",
+        "koTitle": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+        "enTitle": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+        "date": "2026-12-27",
+        "originalDate": "2026-12-26",
+        "sourceName": "연합뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tWXJCZlhyWFFQQXkzSVpERGdndFBXUEhuOWp6b19YR1M5UTA0dWJoRjdKTWhTb2Jnd003MXZoUHkxVmJhQWJhOHdja1BDUlV4UERnd2wxVFcxdEnSAWBBVV95cUxQUG9lZkVtNFBLSjEtX0JuanFFZzdscjZZOEtqUi1EUmFyaFZrakhoanJiNkFKOXJPQTE0RVNyYTFNSEtieEl1d1ZtOGtSV1lOZnFlX25VLWhsMDYwcnY0aUk?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 네이버 AI 비서 ‘버드’, 출시 8일 만에 앱마켓 1위…메타 앱 제치고 돌풍 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "[그래픽] AI 비서 9종 비교…내 생활에 맞는 서비스는",
-        "enTitle": "[그래픽] AI 비서 9종 비교…내 생활에 맞는 서비스는",
-        "date": "2026-12-26",
-        "originalDate": "2026-12-25",
-        "sourceName": "뉴시스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xVEhZZ2lna0pKNTJiNjJLWHJFczhDOW5IRXBacXo5Y3c2OTVNMVpVay0yUTBiOGxXYjR4UzZlZ1JZNmw3WkpoOTdsU184MGlOLUhGUDA0ejhLdTVETktlcw?oc=5",
+        "koTitle": "클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나",
+        "enTitle": "클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나",
+        "date": "2026-12-27",
+        "originalDate": "2026-12-26",
+        "sourceName": "이데일리",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2VwcURZRGpPMVhhVkFPNXcxYlFPOVhEa3RMcXVXeU1acGlGS2t0Q3ByaWg1R245YWdELW8tTmNtV2dySkhDMFZ0WGtYYm5PdC1mby1vQTBOYmFjNWdlRFFRS3JQaEEzV0ZDNXkyWGMtOGl5Sl94TU1HeVBObjk3WA?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! [그래픽] AI 비서 9종 비교…내 생활에 맞는 서비스는 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "99%",
+        "analysis": "2030을 위한 AI 실무 팁! 클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
-        "enTitle": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
-        "date": "2026-12-26",
-        "originalDate": "2026-12-25",
-        "sourceName": "AI타임스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwX0tKbXlWOEdRdFhGRVZ3WXNEc2hPT3R4MzMySFk5d0lMZTdkUGNMSHZjd3dSSUlBUU9JNU4tbnVQdmcwZ29UUGthMnZSTkJUZGZWN2l0SU96Q0N3bVUyaDRvUFh3YlpjbXc?oc=5",
+        "koTitle": "북한 해커, 美 챗GPT·제미나이로 무장…가상자산 5350억원 털었다",
+        "enTitle": "북한 해커, 美 챗GPT·제미나이로 무장…가상자산 5350억원 털었다",
+        "date": "2026-12-27",
+        "originalDate": "2026-12-27",
+        "sourceName": "한국경제",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NWEh4UXpmMEE3aTNsQTRYamgyeW9Dd0E4ZWFBc3FabDUyMzNSaXMyckpWN0lUVXcySzl2TnNIbmszRW1QUW15RW9LN1hBM0hERmRyY01ORFBCdw?oc=5",
         "isRepublished": false,
         "viralRate": "97%",
-        "analysis": "2030을 위한 AI 실무 팁! 클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 북한 해커, 美 챗GPT·제미나이로 무장…가상자산 5350억원 털었다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
