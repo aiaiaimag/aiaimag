@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-28
+ * 최신 업데이트: 2026-12-29
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "AI에 적응하시나요? 인간을 잊지 마세요!",
-        "enTitle": "Adapting to AI? Just don’t forget the humans!",
-        "date": "2026-12-28",
-        "originalDate": "2026-12-26",
-        "sourceName": "Luxembourg Times",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnRDdUtUQklTTDZma2Vta0gyQkFHbVVPM0xuamg0ZEx4dHRfek1vVlROTkxtQ1kxdFlIdEVPRmJSZDA1UkZMRXpMVDFoejV4SkJXMnlfRWpndkp0cXlDemxyaXNVMU1NRVhxWTJ3aURQZWE2ZTFxRkE1VW9lMVozNVRUaDltZEJVRDdoT1NpZ2IyMjA4WXBnaDZ2dkV3d29NeWc?oc=5",
+        "koTitle": "Mistral AI의 바이브 코딩 및 생산성 도구 해킹됨",
+        "enTitle": "Mistral AI’s vibe coding and productivity tools hacked",
+        "date": "2026-12-29",
+        "originalDate": "2026-12-28",
+        "sourceName": "SC Media",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWpQVmdWQkt4T3VzdzNkZWY3TGQweVFCTDcxODVJcEhXU2YxNzVkQTJSMHRuTXVoQlcyaXFFc0ZrQmZqT0hkVHQxNkJBYkdOdVhVUDY0ZDg4T1JaX3Z6eWFvN3AxMXVSRzBNWFl6d0Iza3l3aFlaVGN4aVpaZGRGMHplVWZTcEFNRVE?oc=5",
         "isRepublished": false,
-        "viralRate": "88%",
-        "analysis": "글로벌 AI 트렌드 체크! AI에 적응하시나요? 인간을 잊지 마세요! 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "97%",
+        "analysis": "글로벌 AI 트렌드 체크! Mistral AI의 바이브 코딩 및 생산성 도구 해킹됨 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "AI로 인한 일자리 감소에 대한 전문가의 예측 상위 20가지 이상",
-        "enTitle": "Top 20+ Predictions from Experts on AI Job Loss",
-        "date": "2026-12-28",
-        "originalDate": "2026-12-25",
-        "sourceName": "AIMultiple",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LckFPekg2eWZXd2JuN19Bam5tNWV2WmtqOWVTbDJFT0lMNF9MSVpQUjZzZkkwaEJrZ0lmaHhYZ3FZRFVUcTJuVWx3?oc=5",
+        "koTitle": "AI는 업무를 더 수월하게 만들 수 있지만, 일자리를 덜 안정적으로 만들지는 않을까요?",
+        "enTitle": "AI may make work easier, but will it make jobs less secure?",
+        "date": "2026-12-29",
+        "originalDate": "2026-12-28",
+        "sourceName": "Focus Malaysia",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjN1TVA4SFNfVS1KUGRRWG5pUC1JemF0VGRyZVpROVROakZqVUM4cmQ3UHExQ3R2ZmQxV3ZSVWpNMGN0RkFJRGs4UnlnWWNyVjZWemNzMFdoLVIwRkVrUC15T1MzeE9zN2FPX2dwc2k4N0lHQzMwaXFxQ2hSa0otZUxrLWF0SWlPUV9V?oc=5",
         "isRepublished": false,
-        "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! AI로 인한 일자리 감소에 대한 전문가의 예측 상위 20가지 이상 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! AI는 업무를 더 수월하게 만들 수 있지만, 일자리를 덜 안정적으로 만들지는 않을까요? 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것",
-        "enTitle": "Future of Jobs Report 2027: What Employers Want From Graduates",
-        "date": "2026-12-28",
-        "originalDate": "2026-12-24",
-        "sourceName": "UC Today",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREJtMnhpNFVRN092cXRwaWJIM01Tb0x2OHBHMm5EbDd1VjRNR0p2QXhsb1RzRnVJd083bHdvamtyY0tmYktGeTNaZUVFaUVadTNqVVVDVmtaVWJlZ3E2RlAzQ0VyMlZaaWxkdjdDMzJOQ3lNR2hsTklLSjBfellxZmRUZTJORDVF?oc=5",
+        "koTitle": "일의 미래: 2035년에 어떤 커리어가 '안정적'일까요? 학위뿐만 아니라 스킬이 중요한 이유",
+        "enTitle": "Future of work: What makes a career ‘safe’ in 2035? Why skills, not just degree titles, will decide",
+        "date": "2026-12-29",
+        "originalDate": "2026-12-28",
+        "sourceName": "Education Times",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNENHV1ZCMS1Va3R6N3owMENianNfcnh1SkhTMjZob085WHphR0V6dG9VSXJDRGg2a2ZLbFJoTkVTdTYxTVUtVEgwNFd4eFBEaFl1V1U1b0IzRklRRDJuTFlYR0FHTXJKMWNuOHhSSGQ3ZXhMQkpCVmJiSE1LTDhnaDBQQmltS2hmVHJOU0Fob0tXWlk1bUFNa1hTS2t4em5NQUNTZUhMcDJkS003cW9qdkVuTk5fMnlMU05yZGhIcHNnLWRrcW1YTWNKZVZWbjd0dVFaLTR1LVVQQVYzMEpJdjFYbVQ0aVZKc2FnWkZtSTTSAfYBQVVfeXFMUDRFaDU5dnBkN25UV21wdVZFcks4SkY5TUlNYmVCZEZ2XzhzaHN6TGt6VXlKUmU0cG8yOU9qMDlybnQ2S3ZYeDlJeFN0QmtGS2h4OEJVU0lPSjlUVXVzRFowR3dON2sxVU5YbXExd0dzOWRMbG5rUUUyMG85eWEyQXh6R3BTb1FzRmRqbGszaGplaTFSWm42RGRERWxPeVZpQVVFamJZWE9ITWQxTVktSVRlWGgxbkZUZXdHZldwNUZJZ1hTVjdSQTkzQWxlbEQ1STNMazdKX2lGVG8zWTdoLUF5Vm9aS3lVNWVKeWlhUHZqaHJKb0hn?oc=5",
         "isRepublished": false,
-        "viralRate": "89%",
-        "analysis": "글로벌 AI 트렌드 체크! 2027년 일자리의 미래 보고서: 고용주가 졸업생에게 원하는 것 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! 일의 미래: 2035년에 어떤 커리어가 '안정적'일까요? 학위뿐만 아니라 스킬이 중요한 이유 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "인티큐브, 금융권 대형 사업 수주·AI 서비스 출시…AX 기업 도약",
-        "enTitle": "인티큐브, 금융권 대형 사업 수주·AI 서비스 출시…AX 기업 도약",
-        "date": "2026-12-28",
-        "originalDate": "2026-12-27",
-        "sourceName": "전자신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0a0VaVlJ5dWtvckNBcWZxUkZjZXVyUEhvQlNxendaelZHSnhsU2RUVGZ3VHRHVWt4WXRHVUVLZzNoUlVpNURUNWhqWDlyZw?oc=5",
+        "koTitle": "'악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란",
+        "enTitle": "'악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란",
+        "date": "2026-12-29",
+        "originalDate": "2026-12-28",
+        "sourceName": "연합뉴스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nVzEwZFI1YzZpZmNaTFdPNG45aF9tbDdfamNscVdXT0dVNWlFb2k1N0pQLUI1Q2kwaXNjRXhJWXMwRU5hVzJyN2FQeVJJZXpQc2FuaXJWRlpjb2fSAWBBVV95cUxQUGEtSjVTdHhWOW5BMUpSZHRxMTd5akdLaXJibm5UMUxyY0dEV0I3TEJuU2Q4M01sRW12Ym1vRnkwa0JjdmRUdzFWNkdmellzdURtUXp0eUtMWkRRaU00LVc?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 인티큐브, 금융권 대형 사업 수주·AI 서비스 출시…AX 기업 도약 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! '악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "문체부, 내년 7대 사회문화 트렌드 발표…AI·가족·경제생활 등",
-        "enTitle": "문체부, 내년 7대 사회문화 트렌드 발표…AI·가족·경제생활 등",
-        "date": "2026-12-28",
-        "originalDate": "2026-12-28",
-        "sourceName": "KBS 뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rRDdKZ0NlaC1mTTd3b3JkdlVLWU04ZTZnUWhTVzdjcVg4andDN0dPeGNzUGxxbU1hMmVCWVdRZ0h2VDRqTDNUX3RTbnRYRl91VzFSZVBZNXZSUnM?oc=5",
+        "koTitle": "오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망",
+        "enTitle": "오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망",
+        "date": "2026-12-29",
+        "originalDate": "2026-12-29",
+        "sourceName": "AI타임스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85ei1ZVzhEZFc3aGtNRkJSbWRiNUI0VG42UlNWZnJsQy1KUi1VeldpajZqZjVJelNnc2haaGV1djFDVVFZdFpYT1ZsTEdRTWVKVDBBdFpiNE5xaDN4czdDd25ENnpqU2ZkX0E?oc=5",
         "isRepublished": false,
         "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 문체부, 내년 7대 사회문화 트렌드 발표…AI·가족·경제생활 등 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 오픈AI, 내년 광고 수익으로 무료 사용자 전체 비용 충당 전망 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "출시 8개월 만에 1억뷰…한국투자증권, AI 투자정보 서비스 이용 확대",
-        "enTitle": "출시 8개월 만에 1억뷰…한국투자증권, AI 투자정보 서비스 이용 확대",
-        "date": "2026-12-28",
+        "koTitle": "AI 무역 업무 OS 글로브페이스, 글로벌 서비스 출시",
+        "enTitle": "AI 무역 업무 OS 글로브페이스, 글로벌 서비스 출시",
+        "date": "2026-12-29",
         "originalDate": "2026-12-28",
-        "sourceName": "매일일보",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pMWlPSUhaYVFMTUltbVpGWWlpdVhYdlJtSlZfVWhiT1d6bS1XZC1lYWZWVF9ybm9qb3M3NC1ZUGd6UzJOTUNxQXl0cHdSaDdlLWFVZmtsTFUwVGRhQnBKM0RMSUI?oc=5",
+        "sourceName": "와우테일",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mak5ZMmdfYVlzSG9uQndNTlRiamxEbXJUeUEtdVpoQVoxR2Vxal8wZmFvM056WVpOS0dTRFZfalpIS0ZON2lIYkZld2ZsdXM?oc=5",
         "isRepublished": false,
         "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 출시 8개월 만에 1억뷰…한국투자증권, AI 투자정보 서비스 이용 확대 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! AI 무역 업무 OS 글로브페이스, 글로벌 서비스 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
