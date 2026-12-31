@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-30
+ * 최신 업데이트: 2026-12-31
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "2027년 인력 설계: 사람, AI 및 업무의 미래",
-        "enTitle": "Designing The Workforce Of 2027: People, AI And The Future Of Work",
-        "date": "2026-12-30",
-        "originalDate": "2026-12-29",
-        "sourceName": "BW People",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOHBtSUk3NkVmRlFOb2RRRTBtQzNvc29iSHNINERWX19zdmxDYXMwMm1SWnp6X0NfZzI5V0RYVzgwcWhwUy1PV2lJLWthbHp6XzdVZXhYV1E4MHpJMU42WlFWdUVhZzZMbkFYdEN2TFJnNjk1dHJxMmxtY0o5NENUVVlwYTF3SGtNTVB6SWdxWTNSWjlFTmRKOFZFTHlheWVvbTZvTEln?oc=5",
+        "koTitle": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+        "enTitle": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+        "date": "2026-12-31",
+        "originalDate": "2026-12-30",
+        "sourceName": "The Atlantic",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRFRZTVNqNEtSVm1NeWN4dWstaVpMODFabXM3THEtcVdSdGFOMV9BdWNENDlCOEUyTnI1UUtZeUM3YnhPbkFDZUhyN0R2Z19CVmFPM2h3NG5Jb2dScjBWekVtX1I5Q0Zpbm1DemdGODh2Y09ab2V3?oc=5",
         "isRepublished": false,
-        "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! 2027년 인력 설계: 사람, AI 및 업무의 미래 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "97%",
+        "analysis": "글로벌 AI 트렌드 체크! Workers Aren’t Ready for What’s About to Happen to Their Jobs 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "Mistral AI의 바이브 코딩 및 생산성 도구 해킹됨",
-        "enTitle": "Mistral AI’s vibe coding and productivity tools hacked",
-        "date": "2026-12-30",
-        "originalDate": "2026-12-28",
-        "sourceName": "SC Media",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeWpQVmdWQkt4T3VzdzNkZWY3TGQweVFCTDcxODVJcEhXU2YxNzVkQTJSMHRuTXVoQlcyaXFFc0ZrQmZqT0hkVHQxNkJBYkdOdVhVUDY0ZDg4T1JaX3Z6eWFvN3AxMXVSRzBNWFl6d0Iza3l3aFlaVGN4aVpaZGRGMHplVWZTcEFNRVE?oc=5",
+        "koTitle": "Meta AI Chief Wang’s Leaked Remarks: What They Mean for the Future of Jobs",
+        "enTitle": "Meta AI Chief Wang’s Leaked Remarks: What They Mean for the Future of Jobs",
+        "date": "2026-12-31",
+        "originalDate": "2026-12-30",
+        "sourceName": "Around Prague",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRG84Y2gwODB1Wk42ZGJxaGJWQ2UzR2hjOHVKck5ScVBYeWttTzZUV2p1NEhEaE51QVZxdVF3WDdjak05X0JLczRuTWZneDNtQVRFOHljamtIOXE2NzkxVTFtbHNFT2p4NFZoTzhlVzA4MU1RVWhfSjNIV1hLWTVsUFlYTXFxNklnUmlVOWNIMFRtdXdocjlxd1RNTU1pcV9JNlR1bDdUOFNuN3M?oc=5",
         "isRepublished": false,
-        "viralRate": "95%",
-        "analysis": "글로벌 AI 트렌드 체크! Mistral AI의 바이브 코딩 및 생산성 도구 해킹됨 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "92%",
+        "analysis": "글로벌 AI 트렌드 체크! Meta AI Chief Wang’s Leaked Remarks: What They Mean for the Future of Jobs 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "AI로 인한 일자리 감소에 대한 전문가의 예측 상위 20+",
-        "enTitle": "Top 20+ Predictions from Experts on AI Job Loss",
-        "date": "2026-12-30",
-        "originalDate": "2026-12-25",
-        "sourceName": "AIMultiple",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LckFPekg2eWZXd2JuN19Bam5tNWV2WmtqOWVTbDJFT0lMNF9MSVpQUjZzZkkwaEJrZ0lmaHhYZ3FZRFVUcTJuVWx3?oc=5",
+        "koTitle": "'AI is changing everything. But it's my generation that will pay the price'",
+        "enTitle": "'AI is changing everything. But it's my generation that will pay the price'",
+        "date": "2026-12-31",
+        "originalDate": "2026-12-30",
+        "sourceName": "The Herald",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXBGZkU3ZzdiSWFBVjQyYUljSmJmX2ZWOHNQNUVOVXFTZlhmX1hOSnYxQlZSSTVTVEFkOTZONzlUNjFZRmxwNFRsRXhUODZyZFVSMnF1ZGZzUnluR1B2d3RhSElEbFk0eVpsZERPYWdFQTc1SGoyTHp5NlFuNjN2cDhMNVBuRHpUSXY2WHRKRmxWTlpEMXdWREMyMzg3U01hRXJpcExVdmk?oc=5",
         "isRepublished": false,
-        "viralRate": "89%",
-        "analysis": "글로벌 AI 트렌드 체크! AI로 인한 일자리 감소에 대한 전문가의 예측 상위 20+ 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "90%",
+        "analysis": "글로벌 AI 트렌드 체크! 'AI is changing everything. But it's my generation that will pay the price' 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "사람인 AI 취업 서비스 사용량 급증…“AI로 구직자 어려움 해소”",
-        "enTitle": "사람인 AI 취업 서비스 사용량 급증…“AI로 구직자 어려움 해소”",
-        "date": "2026-12-30",
-        "originalDate": "2026-12-30",
-        "sourceName": "전자신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqNkJkaEZFbHI5azBJN0dwWWsyXzJlUTMwNHlhTklESnktQ0lPcEtmc1cwRklHVy01VEhwWU1KaW54aU44czA5WmFqczRhdw?oc=5",
+        "koTitle": "원하는 직업까지 몇 년?…AI가 취업·이직 '로드맵' 짜준다",
+        "enTitle": "원하는 직업까지 몇 년?…AI가 취업·이직 '로드맵' 짜준다",
+        "date": "2026-12-31",
+        "originalDate": "2026-12-31",
+        "sourceName": "뉴시스",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yLWNFWWJYUHBxeTRuVlJQcllYNXRQMFlkYlJqTV83UUQwSW5zRUQ4emU0Z25fQ3pKTUt3eHhTd2NwcGZaNU9lWldLRjZNY2IwUnp1U0x2T2pFZEI5M19CSdIBeEFVX3lxTE9xU3lsRDRZNlNsajhiQk05Qm02dl9MdFVHYVRseHBZdEFidkpGZnp3WlM1bGVJNHd4WUtOVkljczU4LXdVaDVEUGcxZHpzZkUzdHNQeFNqS3liQVpudk0wVmtSaUt1M0dfV3pmLTV4eWo5RUo3U3JwXw?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 사람인 AI 취업 서비스 사용량 급증…“AI로 구직자 어려움 해소” 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 원하는 직업까지 몇 년?…AI가 취업·이직 '로드맵' 짜준다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
-        "enTitle": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\"",
-        "date": "2026-12-30",
+        "koTitle": "제논, 개인용 AI 에이전트 베타 서비스 공개…내년 2월 정식 출시",
+        "enTitle": "제논, 개인용 AI 에이전트 베타 서비스 공개…내년 2월 정식 출시",
+        "date": "2026-12-31",
         "originalDate": "2026-12-30",
-        "sourceName": "연합뉴스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLQWF4NWZmNThZaXBXN3poWTVveXgzdmdiOG41bldFMm5LM3VPRnhpMFBjbW5mOW5zSXdVOF9jOUZZTVROWW1uaU1XVV9keWE0VS1pZnB3SEtKWEXSAWBBVV95cUxNZlRFSlFPY1d0cWtmT2xrRHZER3I1cG5sVGdUYzlzblh5Ujl2dVRJd1N5VW8tX3llSWlJSE1jX0tkTWVLdVZkdGNBdFV2R3EwUzRyWnZiNUdYbWgxMVFOY2Q?oc=5",
+        "sourceName": "전자신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OcVpZalJwZjRSclpnNE1CdWpCQU1pT0I5NXJiY0ZiZERHVnBxY2h2dG1HWWkwTnlOakpFWEk3MlFIZ1FsdWN4NnRORGdEQQ?oc=5",
         "isRepublished": false,
         "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! [경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\" 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 제논, 개인용 AI 에이전트 베타 서비스 공개…내년 2월 정식 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "사람인, AI 취업 서비스 사용량 172% 증가…수시채용 확산 영향",
-        "enTitle": "사람인, AI 취업 서비스 사용량 172% 증가…수시채용 확산 영향",
-        "date": "2026-12-30",
-        "originalDate": "2026-12-30",
-        "sourceName": "뉴스핌",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MN3JqSWk4V1F0X0RtQ2xEVWk0Ymg3TnRPTmd1Unc1Rklwei1OZG9iWXlVTENkVG82cUQxWnhLREEwcVJ3cENnb3A0Y1UxV2tQbUZrQ2M5dXRlRkYt?oc=5",
+        "koTitle": "새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표",
+        "enTitle": "새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표",
+        "date": "2026-12-31",
+        "originalDate": "2026-12-31",
+        "sourceName": "전자신문",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SME4tZmtHLW5DbUxoRUxMeVI5bUxaZnFtRGt3WW9RVlp1aG43WUJOWkFPakplYmdmU0MtanotOFNhTk5ObXhaYW52a0lQdw?oc=5",
         "isRepublished": false,
         "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 사람인, AI 취업 서비스 사용량 172% 증가…수시채용 확산 영향 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "analysis": "2030을 위한 AI 실무 팁! 새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
