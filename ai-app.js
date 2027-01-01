@@ -1,47 +1,47 @@
 /**
  * AI 이슈 큐레이터 - 데이터 매니저 (Brand & Influencer Edition)
  * 코다리 부장 & 뿌리 제작 🫡
- * 최신 업데이트: 2026-12-31
+ * 최신 업데이트: 2027-01-01
  */
 
 // ─── 📰 AI 핵심 이슈 TOP 3 ── 코다리 선별, 카드뉴스 터질 가능성 기준 ───
 const aiNewsData = [
     {
         "rank": 1,
-        "koTitle": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
-        "enTitle": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
-        "date": "2026-12-31",
-        "originalDate": "2026-12-30",
-        "sourceName": "The Atlantic",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRFRZTVNqNEtSVm1NeWN4dWstaVpMODFabXM3THEtcVdSdGFOMV9BdWNENDlCOEUyTnI1UUtZeUM3YnhPbkFDZUhyN0R2Z19CVmFPM2h3NG5Jb2dScjBWekVtX1I5Q0Zpbm1DemdGODh2Y09ab2V3?oc=5",
+        "koTitle": "'AI와 미래의 일자리' 시리즈 — 대학이 학생들을 미래에 대비해 준비시키는 방법",
+        "enTitle": "The ‘AI and Future of Work’ Series — How the University is preparing students for what is next",
+        "date": "2027-01-01",
+        "originalDate": "2026-12-31",
+        "sourceName": "The Cavalier Daily",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGFyR2EwcXM5VHM0a2lONU91QUk3MkMwUGtRdlRqRFFxcjk1bjJVWXdzdi1IZzdTekxFS1FfSkZxTE45d3JjdWJzb2RDWmE3NWxVRnJBSy0wTTdtdnZwTE9LY0hiRHZKNjU1dk5sR3RoM25vcXdvdDV3Zks3bW1vNzFiTXRGbW5oVy00OGY5TWtNSE0wbERseFBKeTY3VTN3VDBPZFNKM3BVc2ljSTdoVG5MS3loeEZ1dVcybm5WeHd1MzFzMDduZEo4SFZZSVJQeXc?oc=5",
         "isRepublished": false,
-        "viralRate": "97%",
-        "analysis": "글로벌 AI 트렌드 체크! Workers Aren’t Ready for What’s About to Happen to Their Jobs 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
+        "viralRate": "95%",
+        "analysis": "글로벌 AI 트렌드 체크! 'AI와 미래의 일자리' 시리즈 — 대학이 학생들을 미래에 대비해 준비시키는 방법 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다.",
         "isTopPick": true
     },
     {
         "rank": 2,
-        "koTitle": "Meta AI Chief Wang’s Leaked Remarks: What They Mean for the Future of Jobs",
-        "enTitle": "Meta AI Chief Wang’s Leaked Remarks: What They Mean for the Future of Jobs",
-        "date": "2026-12-31",
-        "originalDate": "2026-12-30",
-        "sourceName": "Around Prague",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRG84Y2gwODB1Wk42ZGJxaGJWQ2UzR2hjOHVKck5ScVBYeWttTzZUV2p1NEhEaE51QVZxdVF3WDdjak05X0JLczRuTWZneDNtQVRFOHljamtIOXE2NzkxVTFtbHNFT2p4NFZoTzhlVzA4MU1RVWhfSjNIV1hLWTVsUFlYTXFxNklnUmlVOWNIMFRtdXdocjlxd1RNTU1pcV9JNlR1bDdUOFNuN3M?oc=5",
+        "koTitle": "순위: 2032년까지 가장 빠르게 증가하고 감소할 직업",
+        "enTitle": "Ranked: The Fastest-Growing and Shrinking Jobs by 2032",
+        "date": "2027-01-01",
+        "originalDate": "2026-12-31",
+        "sourceName": "Visual Capitalist",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmRaRE9YT3RNdGhhUWdyeVppcE1ubTBLcmlRZlM2ZHJDcVVVV0R1NU9tU0ZuUWNoRXJJanYtQi1OaGxsRmFSUFgtM0ZReTdEVFRYWHNrWEd3UHc2RFphMTFSZE4tcG44MTVsNlRLYUp1RVEtNFdWWm1JRHhDTlhianlMQ05IYjAxQTNF?oc=5",
         "isRepublished": false,
-        "viralRate": "92%",
-        "analysis": "글로벌 AI 트렌드 체크! Meta AI Chief Wang’s Leaked Remarks: What They Mean for the Future of Jobs 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "viralRate": "94%",
+        "analysis": "글로벌 AI 트렌드 체크! 순위: 2032년까지 가장 빠르게 증가하고 감소할 직업 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     },
     {
         "rank": 3,
-        "koTitle": "'AI is changing everything. But it's my generation that will pay the price'",
-        "enTitle": "'AI is changing everything. But it's my generation that will pay the price'",
-        "date": "2026-12-31",
-        "originalDate": "2026-12-30",
-        "sourceName": "The Herald",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTXBGZkU3ZzdiSWFBVjQyYUljSmJmX2ZWOHNQNUVOVXFTZlhmX1hOSnYxQlZSSTVTVEFkOTZONzlUNjFZRmxwNFRsRXhUODZyZFVSMnF1ZGZzUnluR1B2d3RhSElEbFk0eVpsZERPYWdFQTc1SGoyTHp5NlFuNjN2cDhMNVBuRHpUSXY2WHRKRmxWTlpEMXdWREMyMzg3U01hRXJpcExVdmk?oc=5",
+        "koTitle": "인도 기업의 2027년 목표: 채용, 고용 증가; AI를 통해 더 큰 가치 창출",
+        "enTitle": "India Inc's 2027 target: Hire, higher; create greater value with AI",
+        "date": "2027-01-01",
+        "originalDate": "2027-01-01",
+        "sourceName": "The Economic Times",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeURqX1MxX0pEcjZYaGJHY1cxZkhydUk2enVXZmdSSDhjdXd4c3lFMDNlWllkNklLZlFhLWZONWQxSDM4eU5GS0RDTlI5aGhxb20td04zaEwxOXd4ZlpaRGIxMnNEMHlPbjlBZmN0bWM3UlRjNGgweWx1ZV9NLTU3WVltT0dQR2V2ZFBUOEZZdkV2eEtDbGlvV3FnNFVTN1lMRTl0TndoUHcwSWFCeVVlUGt1SkNKVTN3bktuOTg3bTV1NlVqNjA4VDBEVnFOWTkxM0hSTmNsN1DSAd4BQVVfeXFMTmhKODZ2TC1TblE0UEhVOUhlQmhfUEFiaExrMDczNlBPd3pGNFUxZkhDUWtKZHlneVhMdi1vZ0dRT01yWnAxMnNTemZ3bDg4Y3hmcmNRSU9nVE1ORGU3UlkyeGNQQU9XSEZ2TWpLMDJ0bDAtdWVkU0d2SUNNUU1ob0x2VFBvb3ZqWHRRejgyTHFVZmRQaXlXelNlYUhqWTdGVzBXZUQtWkRvaUI2b0FGbk1raF9mR0RDTzJYU1dqdTg0NVNqaFBNdlFZZ0ZoUHI0THFwdlVibGNUTlRmUDV3?oc=5",
         "isRepublished": false,
         "viralRate": "90%",
-        "analysis": "글로벌 AI 트렌드 체크! 'AI is changing everything. But it's my generation that will pay the price' 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
+        "analysis": "글로벌 AI 트렌드 체크! 인도 기업의 2027년 목표: 채용, 고용 증가; AI를 통해 더 큰 가치 창출 소식은 현재 북미권에서 화제입니다. 우리에게 어떤 기회가 될지 분석이 필요합니다."
     }
 ];
 
@@ -51,41 +51,41 @@ const aiNewsData = [
 const generalTrendingData = [
     {
         "rank": 1,
-        "koTitle": "원하는 직업까지 몇 년?…AI가 취업·이직 '로드맵' 짜준다",
-        "enTitle": "원하는 직업까지 몇 년?…AI가 취업·이직 '로드맵' 짜준다",
-        "date": "2026-12-31",
+        "koTitle": "네이버·카카오, AI 투자 결실 맺나…내년 수익화 시험대",
+        "enTitle": "네이버·카카오, AI 투자 결실 맺나…내년 수익화 시험대",
+        "date": "2027-01-01",
         "originalDate": "2026-12-31",
-        "sourceName": "뉴시스",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yLWNFWWJYUHBxeTRuVlJQcllYNXRQMFlkYlJqTV83UUQwSW5zRUQ4emU0Z25fQ3pKTUt3eHhTd2NwcGZaNU9lWldLRjZNY2IwUnp1U0x2T2pFZEI5M19CSdIBeEFVX3lxTE9xU3lsRDRZNlNsajhiQk05Qm02dl9MdFVHYVRseHBZdEFidkpGZnp3WlM1bGVJNHd4WUtOVkljczU4LXdVaDVEUGcxZHpzZkUzdHNQeFNqS3liQVpudk0wVmtSaUt1M0dfV3pmLTV4eWo5RUo3U3JwXw?oc=5",
+        "sourceName": "서울경제TV",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Oc25sQ0xfd0VhSnpHR2Z5NkJZdFBZX1IwcmM1MENuUEJGLUk4c2ZDRm5FZTQ4NmNqSWY5RXZHOWtfbVoxUC1YcVBCUFBoUU92Z1pBTjVPNzFDQS1tVlpsT2dlMjU?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 원하는 직업까지 몇 년?…AI가 취업·이직 '로드맵' 짜준다 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! 네이버·카카오, AI 투자 결실 맺나…내년 수익화 시험대 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Hot Issue"
     },
     {
         "rank": 2,
-        "koTitle": "제논, 개인용 AI 에이전트 베타 서비스 공개…내년 2월 정식 출시",
-        "enTitle": "제논, 개인용 AI 에이전트 베타 서비스 공개…내년 2월 정식 출시",
-        "date": "2026-12-31",
-        "originalDate": "2026-12-30",
-        "sourceName": "전자신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OcVpZalJwZjRSclpnNE1CdWpCQU1pT0I5NXJiY0ZiZERHVnBxY2h2dG1HWWkwTnlOakpFWEk3MlFIZ1FsdWN4NnRORGdEQQ?oc=5",
+        "koTitle": "﻿새해 첫 순위표는 '주머니에 들어가는 AI'﻿ [정원훈의 AI 트렌드]",
+        "enTitle": "﻿새해 첫 순위표는 '주머니에 들어가는 AI'﻿ [정원훈의 AI 트렌드]",
+        "date": "2027-01-01",
+        "originalDate": "2026-12-31",
+        "sourceName": "IT조선",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuMUNUOTJ6UXltVklQQ1Q5MHFvdUJ2VGZHTDdwX1h5X0h4bHd3U0hDMThNVkIyVnZwbVUya3dxNTFaVFFoWlc5dV92bWxuZFh0NnNHY0t5VXc4QV9RLW1Zb2N2dlk4akdTWWFtZkZ5MkvSAXRBVV95cUxQdkoxN1lkVEFKUXR4MmZDV0lDOTdQVl9laWlVMjJDT1A1aG5CNzQ3SThub2h6MHh4UFBmS0FoUDU5R0VvMjZnTWRkVG9Gd1pzSjhhMU44bXRCd2FPbGRqNktkYXhnRWVRbU4zY2dDMnVPSTZJMQ?oc=5",
         "isRepublished": false,
-        "viralRate": "99%",
-        "analysis": "2030을 위한 AI 실무 팁! 제논, 개인용 AI 에이전트 베타 서비스 공개…내년 2월 정식 출시 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! ﻿새해 첫 순위표는 '주머니에 들어가는 AI'﻿ [정원훈의 AI 트렌드] 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Life & Money"
     },
     {
         "rank": 3,
-        "koTitle": "새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표",
-        "enTitle": "새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표",
-        "date": "2026-12-31",
+        "koTitle": "AI로 더 좁아진 청년 취업문…지원 늘린다지만 ’고심’",
+        "enTitle": "AI로 더 좁아진 청년 취업문…지원 늘린다지만 ’고심’",
+        "date": "2027-01-01",
         "originalDate": "2026-12-31",
-        "sourceName": "전자신문",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SME4tZmtHLW5DbUxoRUxMeVI5bUxaZnFtRGt3WW9RVlp1aG43WUJOWkFPakplYmdmU0MtanotOFNhTk5ObXhaYW52a0lQdw?oc=5",
+        "sourceName": "연합뉴스TV",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55UllTSF9HNENpVXdWYjdjV2JyVE9mR1VNeHN1cjVERjNZWHhTNHRfNXVjVXJoQjFSb25vTEo3Qk1UTThZTHZjRFg2REU4SFh3dF9uc2dmY2RYNnVPdG1VVExYNlBVUnM?oc=5",
         "isRepublished": false,
-        "viralRate": "98%",
-        "analysis": "2030을 위한 AI 실무 팁! 새해 화두는 '신뢰할 수 있는 AI'...NIA, 12대 AI·디지털 트렌드 발표 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
+        "viralRate": "97%",
+        "analysis": "2030을 위한 AI 실무 팁! AI로 더 좁아진 청년 취업문…지원 늘린다지만 ’고심’ 관련 소식입니다. 이 기술을 어떻게 내 업무나 수익에 연결할지 고민해볼 시점입니다.",
         "category": "Tech & Service"
     }
 ];
